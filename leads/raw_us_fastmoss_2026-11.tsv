@@ -836,7 +836,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7494947729947265345	Circe Boutique I		Circe Boutique	Bath & Body Care	Beauty & Personal Care	11574.25	697	22.57	53.19	1068	29	102	4.6	local_shop
 7495587798932621899	WABOTE-PIBLAN			Bath & Body Care	Beauty & Personal Care	11538	249	-33.14	-43.41	10	33	98	4.5	local_shop
 7494942109438477969	BeauLuxe Cosmetics			Skincare	Beauty & Personal Care	26701.9	1921	0	0	10	1	2	0	local_shop
-7495119209362721626	dnelsonenterprises		D Nelson Enterprises LLC	Skincare	Beauty & Personal Care	13132.53	572	-23.05	-25.71	20	82	361	4.8	local_shop
+7495119209362721626	dnelsonenterprises		D Nelson Enterprises LLC	Food Supplements	Beauty & Personal Care	14657.14	445	-16.79	-8.81	20	70	361	4.8	local_shop
 7494856774311970530	The Tallowed Truth			Bath & Body Care	Beauty & Personal Care	11421	464	112.6	119.91	799	1	1	4.8	local_shop
 7494354000999188166	SkinAura Labs			Bath & Body Care	Beauty & Personal Care	11375	521	-36.28	-13.46	488	1	25	4.4	local_shop
 7494316970236675326	ViTalush			Bath & Body Care	Beauty & Personal Care	11374.94	205	130.47	159.49	6	5	23	4.6	local_shop
@@ -1213,7 +1213,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7494395631261615454	Petite Lingerie			Makeup	Beauty & Personal Care	14415.1	2237	563.67	539.14	73	2	5	4.3	local_shop
 7494929582744307084	BBBOB WOW			Makeup	Beauty & Personal Care	14384.45	1568	129.04	102.06	32	11	13	4.4	local_shop
 7495866693722409118	velourbeauty		LASH OPCO, LLC	Makeup	Beauty & Personal Care	14302.9	721	9.08	30.85	2741	23	45	4.4	local_shop
-7495410625505037016	therahmanstore		therahmanstore	Makeup	Health	14205.5	1184	19.92	45.45	4051	11	660	4.5	local_shop
+7495410625505037016	therahmanstore		therahmanstore	Food Supplements	Health	14399.55	574	27.56	23.44	4051	68	660	4.5	local_shop
 7495469934912571937	Runway Rogue		Model Next Door Beauty, LLC	Makeup	Beauty & Personal Care	14055.6	559	24.09	49.87	424	52	89	4.4	local_shop
 7494718448232531062	The Real Deal Beauty			Makeup	Beauty & Personal Care	13992	861	7.35	12.7	21	7	10	3.9	local_shop
 7495273871148681319	Gissmar Beauty		Gissmar Beauty	Makeup	Beauty & Personal Care	13967.99	847	268.26	307.21	71	38	34	4.3	local_shop
@@ -1489,7 +1489,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7494480570701546751	CTKCLIP.SHOP			Skincare	Beauty & Personal Care	14759.42	528	112.77	121.85	180	12	15	4.9	local_shop
 7495330998224128541	Contour Dermatology		Contour Dermatology and Cosmetic Surgery Center, APC	Skincare	Beauty & Personal Care	14685	129	133.88	101.56	157	14	28	4.7	local_shop
 7495948304225897070	Lucky King JJ		DESIGNS FOR HEALTH INC	Skincare	Beauty & Personal Care	14680.91	1813	-77.58	-68.39	13180	7	17	4.5	local_shop
-7495200366449756189	goop store			Skincare	Womenswear & Underwear	14642.9	288	5.78	16.6	607	16	47	4.4	local_shop
+7495200366449756189	goop store			Women's Tops	Womenswear & Underwear	17624.25	64	0	0	607	4	47	4.4	local_shop
 7494641473656358885	DThappystroe			Skincare	Beauty & Personal Care	14412	1201	384.74	477.4	6	2	5	3.6	local_shop
 7496000644429089608	Omic.Skincare		Mitchell Cosmetics Distribution LLC	Skincare	Beauty & Personal Care	14275.69	404	51.33	68.33	620	11	26	4.5	local_shop
 7495018275004582893	Angellift		California Incorporators, LLC	Skincare	Beauty & Personal Care	14002.97	110	88.72	124.49	56	4	5	4.1	local_shop
@@ -3043,7 +3043,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7495892984079485844	Proteinized		Patriot Choice LLC	Staples & Cooking Essentials	Food & Beverages	13699	791	-26.78	-5.38	705	9	9	4.4	local_shop
 7494305629134357534	Don Beto's			Staples & Cooking Essentials	Food & Beverages	12958.62	782	38.89	31.21	6	14	145	4.4	local_shop
 7495119123775261573	Leanzas Spicy Seafood Boil Seasoning		Leanzas Spicy Seafood Boil Seasoning	Staples & Cooking Essentials	Food & Beverages	11731.5	1188	-34.68	-13.54	401	3	5	4.7	local_shop
-7495056621208832447	Blue Co Health		Drip Co LLC	Staples & Cooking Essentials	Health	11722.98	275	-9.76	7	1107	6	19	4.7	local_shop
+7495056621208832447	Blue Co Health		Drip Co LLC	Food Supplements	Health	12092	368	-34.13	-27.42	1107	3	19	4.7	local_shop
 7495009895306332745	TheWineSavant	TheWineSavant	Mark Sanders LLC	Staples & Cooking Essentials	Food & Beverages	11619.88	377	48336.35	37600	173	21	1039	4.5	local_shop
 7496022479224671033	petespasta		Pete's Pasta	Staples & Cooking Essentials	Food & Beverages	10666.34	724	12.25	2.26	2066	12	18	4.2	local_shop
 7495085798331746789	Spicy Organic LLC		Spicy Organic LLC	Staples & Cooking Essentials	Food & Beverages	10027.54	860	-11.47	-0.23	1297	49	105	4.6	local_shop
@@ -3214,7 +3214,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7495363829333854455	Yulabra		FULL RISE INC.	Women's Shoes	Shoes	43415.47	8793	36.12	67.81	1705	37	73	4.6	local_shop
 8657063446247871289	SK-socks			Women's Underwear	Womenswear & Underwear	13379.7	1932	-39.21	-19.9	24	209	464	4.2	local_shop
 7495212798772480381	Constantly Varied Gear		Zanagraphics Inc.	Women's Bottoms	Womenswear & Underwear	61188.53	1497	41.93	76.53	1163	189	779	4.8	local_shop
-7496260382973856130	FeelinGirl Shapewear		ELITE COLLECTIONS LLC	Women's Underwear	Womenswear & Underwear	13261.26	691	5704.12	17175	147	22	52	4.4	local_shop
+7496260382973856130	FeelinGirl Shapewear		ELITE COLLECTIONS LLC	Women's Tops	Womenswear & Underwear	14192.66	449	0	0	147	7	52	4.4	local_shop
 7496039349735492460	FAJAS REINA 1		Olga varieties	Women's Underwear	Womenswear & Underwear	13104.5	125	362.89	111.86	4	9	13	4.6	local_shop
 7495287062709832144	doublesoul			Men's Underwear	Menswear & Underwear	21035.04	1125	1630.99	1839.66	908	27	70	4.7	local_shop
 7494271761346102981	Deqdh-Bras			Women's Underwear	Womenswear & Underwear	12869.08	680	114.4	121.5	33	31	47	3.7	local_shop
@@ -3426,7 +3426,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7496126106507709073	BlueMoment Denim Co.		HealthHitch E-commerce Inc	Women's Bottoms	Womenswear & Underwear	11625.44	382	-12.88	0.79	633	9	34	4.5	local_shop
 7495298029896567151	PrettyGarden	PrettyGarden	Mapoo International Limited	Women's Tops	Womenswear & Underwear	1526926.1	59415	4.91	10.51	26100	173	400	4.6	local_shop
 7494828047423407910	OLADA			Women's Tops	Womenswear & Underwear	29608.83	2012	298.58	243.93	186	65	625	4.3	local_shop
-7496271795415451674	CSB			Women's Bottoms	Womenswear & Underwear	11255.5	169	491.62	604.17	261	32	332	4.8	local_shop
+7496271795415451674	CSB			Women's Tops	Womenswear & Underwear	17916.99	323	406.85	447.46	261	62	332	4.8	local_shop
 7494273127245972995	GoodSpiritBoutique			Women's Bottoms	Womenswear & Underwear	11253	389	7.14	19.69	15	21	267	4.9	local_shop
 7494253913488983758	BreezeBeyond			Women's Tops	Womenswear & Underwear	182870.49	8296	236.54	264.98	1117	317	1182	4.4	local_shop
 7495250577009576798	JESKHI		jessani & khimani llc	Women's Bottoms	Womenswear & Underwear	11149.8	858	72.82	85.31	604	1	1	4.4	local_shop
@@ -3439,8 +3439,8 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 8656646270220866043	Senyo Denim Limited			Women's Bottoms	Womenswear & Underwear	10744.29	468	26.7	16.42	348	56	84	4.3	local_shop
 7496264614102206992	NextGen Fitness Clothing LLC			Women's Bottoms	Womenswear & Underwear	10578.87	139	-13.76	-24.86	4	39	80	4.7	local_shop
 7495825304591698854	Toxic Jeans Colombianos USA		AZ TOP DEALS LLC	Women's Bottoms	Womenswear & Underwear	10557.83	188	61.36	64.91	13	41	56	4.9	local_shop
-7495723800626891100	My Violet		FOXBLOOD INC	Women's Bottoms	Womenswear & Underwear	10533.45	172	68.34	95.45	21	25	137	4.9	local_shop
-7495155515446430347	GOLD HINGE	GOLD HINGE	GOLD HINGE	Women's Bottoms	Womenswear & Underwear	10459.6	170	17.04	17.24	484	57	305	4.8	local_shop
+7495723800626891100	My Violet		FOXBLOOD INC	Women's Tops	Womenswear & Underwear	21713.9	339	182.33	208.18	21	47	137	4.9	local_shop
+7495155515446430347	GOLD HINGE	GOLD HINGE	GOLD HINGE	Women's Tops	Womenswear & Underwear	19842	287	64.43	55.14	484	57	305	4.8	local_shop
 7494918255023392585	Hanzelink			Women's Bottoms	Womenswear & Underwear	10452.74	351	892.47	588.24	7	9	41	4.5	local_shop
 7495530857907128947	GUESS	GUESS	Guess, Inc.	Women's Bottoms	Womenswear & Underwear	10379.2	114	0	0	89	2	42	4.7	local_shop
 7494977982033069163	Luxury-DF			Women's Bottoms	Womenswear & Underwear	10342	95	0	0	1	2	9	5	local_shop
@@ -3956,14 +3956,14 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7495290206962223751	MzPoke			Women's Suits & Overalls	Womenswear & Underwear	19987	3060	571.83	254.58	1	11	15	5	local_shop
 8656186393096655564	LAMA LAB			Women's Suits & Overalls	Womenswear & Underwear	18876.75	1283	-47.98	-13.25	153	31	91	3.9	local_shop
 8657262328211935742	BaiYi Chic gial			Women's Suits & Overalls	Womenswear & Underwear	18100.05	536	-14.25	13.08	109	6	46	4.1	local_shop
-8658285826093322575	Joiselle			Women's Suits & Overalls	Womenswear & Underwear	17625.85	507	2774.78	2314.29	33	23	83	4	local_shop
+8658285826093322575	Joiselle			Women's Tops	Womenswear & Underwear	18858.58	474	2116.86	1796	33	40	83	4	local_shop
 7494807060079740427	JeanSoft			Women's Suits & Overalls	Womenswear & Underwear	17162.04	585	193.33	207.89	63	19	77	4	local_shop
 7494892436435928844	YGJKOLKL			Women's Suits & Overalls	Toys & Hobbies	17050.08	672	0	0	68	4	23	4	local_shop
 7494769479483819209	YYC			Women's Suits & Overalls	Womenswear & Underwear	16388.49	674	1471.59	1334.04	46	19	504	4.2	local_shop
 7494838784948339891	Roxyra			Women's Suits & Overalls	Womenswear & Underwear	15407.5	1045	1646.88	1641.67	90	6	10	3.8	local_shop
 8654535076805578795	Yinos Fashion3			Women's Suits & Overalls	Womenswear & Underwear	15406.35	559	10.75	0.9	44	12	56	4.1	local_shop
 7494356273718527336	pz sho llc			Women's Suits & Overalls	Womenswear & Underwear	15262.61	432	941.11	928.57	33	21	150	4.4	local_shop
-8651448764010435017	Silk&Vibe			Women's Suits & Overalls	Womenswear & Underwear	14956.82	601	1080.26	1078.43	12	23	841	4	local_shop
+8651448764010435017	Silk&Vibe			Women's Tops	Womenswear & Underwear	19094.71	818	94.7	95.23	12	62	841	4	local_shop
 7494995930295534623	HBYA US			Men's Suits & Overalls	Menswear & Underwear	63534.79	1988	0	0	64	201	1679	4.5	local_shop
 8657946547967463873	TrendVibe Kiddos			Women's Suits & Overalls	Womenswear & Underwear	14469.95	1071	852.76	900.93	18	14	84	3.9	local_shop
 8656886583649275943	Finjani-Fashion			Women's Suits & Overalls	Womenswear & Underwear	14431.24	635	47.04	67.55	140	3	12	4.2	local_shop
@@ -3977,10 +3977,10 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7495975099984152697	Clis Store			Women's Suits & Overalls	Womenswear & Underwear	12250.5	370	407.69	249.06	4	65	30	5	local_shop
 7494924438905914826	ZELVYRA			Women's Suits & Overalls	Womenswear & Underwear	12061.43	505	0	0	32	4	141	4.6	local_shop
 7494768089873024889	Dia LLC			Costume Jewelry & Accessories	Fashion Accessories	68284.07	6664	144.68	163.92	878	7	174	4.1	local_shop
-7494857255477412903	Rose Form			Women's Suits & Overalls	Womenswear & Underwear	11235.13	328	599.68	741.03	36	10	182	4	local_shop
+7494857255477412903	Rose Form			Women's Tops	Womenswear & Underwear	14997.3	641	2803.98	3461.11	36	19	182	4	local_shop
 8655745541081436735	GGB Wear			Women's Suits & Overalls	Womenswear & Underwear	11104.48	455	-49.53	-45.11	959	8	10	4.3	local_shop
-7494797495913252024	CandyLabToy  Shop			Women's Suits & Overalls	Womenswear & Underwear	10885.11	348	0	0	23	27	3273	4.2	local_shop
-7494918282126853333	Alpine Stride			Women's Suits & Overalls	Womenswear & Underwear	10827.69	634	0	0	37	9	1063	4	local_shop
+7494797495913252024	CandyLabToy  Shop			Women's Tops	Womenswear & Underwear	17459.44	754	0	0	23	86	3273	4.2	local_shop
+7494918282126853333	Alpine Stride			Women's Tops	Womenswear & Underwear	20813.84	488	0	0	37	7	1063	4	local_shop
 8657845596591723282	Liora Cove			Women's Suits & Overalls	Womenswear & Underwear	10561.26	945	820.37	551.72	122	5	274	4.2	local_shop
 8661279633293742362	Serin Knit			Women's Suits & Overalls	Womenswear & Underwear	10503.73	365	0	0	22	2	41	4.3	local_shop
 7494963398048319341	Tiantongcai Trading			Women's Suits & Overalls	Womenswear & Underwear	10353.76	371	0	0	12	7	94	5	local_shop
@@ -6710,7 +6710,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7494660940261066176	StreetBuy			Men's Suits & Overalls	Menswear & Underwear	41039.27	1583	561.29	525.69	198	113	1945	4.5	local_shop
 7494664610605401612	Aoqta Fashion			Sport & Outdoor Clothing	Sports & Outdoor	10388.24	534	-11.06	-14.15	122	12	92	4.6	local_shop
 7494338289152460356	CatchHalo			Sport & Outdoor Clothing	Sports & Outdoor	10351.7	633	101.14	139.77	497	17	30	4.5	local_shop
-7494898943859001149	ZPS			Sport & Outdoor Clothing	Menswear & Underwear	10313.21	141	0	0	3	11	129	4.3	local_shop
+7494898943859001149	ZPS			Men's Tops	Menswear & Underwear	13123.25	153	0	0	3	8	129	4.3	local_shop
 7494723398836651143	Sunny Peak			Sport & Outdoor Clothing	Sports & Outdoor	10275.69	129	15055.88	2480	44	45	1663	4.1	local_shop
 7494718320199370700	The Vibe Archive			Sport & Outdoor Clothing	Sports & Outdoor	10198.07	230	9.49	6.48	21	14	99	4.6	local_shop
 8661840253519500276	Zanna			Sport & Outdoor Clothing	Sports & Outdoor	10154.12	545	0	0	7	26	113	4.1	local_shop
@@ -7752,7 +7752,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7495317665100696330	The Kozi Affair			Men's Bottoms	Menswear & Underwear	13947	393	0	0	0	7	9	2.4	local_shop
 7494815799280043962	Areant.us			Men's Bottoms	Menswear & Underwear	13434.89	433	193.21	196.58	97	8	11	4.4	local_shop
 8659322778169806933	Exactly Colorful			Men's Bottoms	Menswear & Underwear	11703.01	197	0	0	8	16	365	2.7	local_shop
-7494597427825771979	Avsellz			Men's Bottoms	Menswear & Underwear	11453.4	147	697.59	716.67	7	3	5	4.7	local_shop
+7494597427825771979	Avsellz			Men's Tops	Menswear & Underwear	12434.4	158	2220.5	1655.56	7	6	5	4.7	local_shop
 7494795671578117732	Exploring Trends 4			Men's Bottoms	Menswear & Underwear	11388.32	400	36.71	37.93	22	2	6	4.8	local_shop
 7494975044592896919	UNIONBAY			Men's Bottoms	Menswear & Underwear	11274.05	370	14.52	36.03	466	22	180	4.7	local_shop
 7494898272966445034	COOLGYM US			Men's Bottoms	Menswear & Underwear	10985.67	352	453.35	433.33	18	8	15	4.1	local_shop
@@ -7783,7 +7783,7 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7494615315796559848	MY'S Suits			Men's Suits & Overalls	Menswear & Underwear	10428.1	169	79.71	103.61	45	6	6	4.5	local_shop
 8657220604242334525	Luxe Mens Wear			Men's Suits & Overalls	Menswear & Underwear	10263.78	345	1761.74	1816.67	95	16	758	4.4	local_shop
 8647643357089797304	SOVIRO			Men's Suits & Overalls	Menswear & Underwear	10148.37	269	2467.39	2141.67	6	7	137	4.6	local_shop
-7494838889503753650	Perdura			Men's Suits & Overalls	Menswear & Underwear	10048.39	473	0	0	21	6	145	3.5	local_shop
+7494838889503753650	Perdura			Men's Tops	Menswear & Underwear	11933.01	757	0	0	21	18	145	3.5	local_shop
 8656957774690226411	Fashion-Zorvin Men			Men's Sleepwear & Loungewear	Menswear & Underwear	99599.44	3360	3981.28	3040.19	52	304	785	4	local_shop
 8657298160965555158	Nordix Apparel			Men's Sleepwear & Loungewear	Menswear & Underwear	98198.47	4853	1016.8	1310.76	176	138	371	4.4	local_shop
 8655165101608177899	Lazeon Co.			Men's Sleepwear & Loungewear	Menswear & Underwear	66451.45	2820	76.46	57.28	127	146	1015	4.1	local_shop
@@ -11613,3 +11613,635 @@ seller_id	shop_name	brand_name	company_name	ranked_in	main_category	gmv	units	gm
 7495120722278451788	KPOP EXCHANGE		KPOP EXCHANGE	Video & Music	Books, Magazines & Audio	57780.61	2497	79.58	101.7	234	194	250	4.9	local_shop
 7495294185729985030	VcVinyl		Valued Collector LLC	Video & Music	Books, Magazines & Audio	40121.82	4153	-13.86	-4.75	12	65	42	4.9	local_shop
 7495657068582045886	Fat Beats	Fat Beats	FAT BEATS BUYER LLC	Video & Music	Books, Magazines & Audio	27264.37	765	191.05	229.74	161	38	203	4.7	local_shop
+7495057096165329630	sakoon nutrition		Nabula usa	Food Supplements	Health	17570.5	601	110.24	103.73	776	13	16	4.5	local_shop
+7495359637152238102	Dr. Eric Berg DC	Dr. Eric Berg	The Health and Wellness Center, Inc.	Food Supplements	Health	17456.2	654	-6.07	-2.68	3194	33	58	4.7	local_shop
+7494134582188672100	vH Essentials			Food Supplements	Health	17424.59	1714	135.83	191	573	6	7	4.6	local_shop
+7494916831779653217	TOPLUX Personal health Store			Food Supplements	Health	17267.88	1192	4344.76	7846.67	12	10	15	4.5	local_shop
+7494491271923205451	DNA Mushrooms			Food Supplements	Health	17074.1	627	-40.23	-10.68	8	14	21	4.8	local_shop
+7495976093467445553	Fatty15		Seraphina Therapeutics, Inc	Food Supplements	Health	17035.06	154	18.98	54	898	4	8	4.7	local_shop
+7494265711960360370	Femology			Food Supplements	Health	16975.71	567	110.36	184.92	20	3	3	4.8	local_shop
+7495777155715467663	Veladya Organica		Veladya Organica LLC	Food Supplements	Health	16957.8	656	20.43	35.82	60	14	14	4.7	local_shop
+7495402706216586217	BIGVITA - Health		LUNA INC	Food Supplements	Health	16734.3	434	-35.84	-32.61	5732	3	13	4.4	local_shop
+7495947264376277401	livehumann	livehumann	Human Power of N Company	Food Supplements	Health	16688.9	382	-33.05	-24.8	5636	9	8	4.6	local_shop
+7494693667489417082	SiverianGlow			Food Supplements	Health	16657.68	279	194.24	253.16	247	46	379	4.5	local_shop
+7494441234320558315	Pure for Men		906 CMVI Holdings	Food Supplements	Health	16628.64	608	-3.64	7.8	999	9	14	4.5	local_shop
+7494959533336266416	UnitChoice Shop			Food Supplements	Health	16505.92	635	0	0	5	3	4	4.4	local_shop
+7494213357289506384	KR LABS			Food Supplements	Health	16375.85	539	34.24	44.89	194	8	5	4.7	local_shop
+7496196466245535823	Vital Spark			Food Supplements	Health	16234.52	1736	-59.2	-50.78	344	9	7	4.5	local_shop
+7495818690341079244	The Tren Twins		FERAL SUPPS	Food Supplements	Health	15710.55	419	10.68	18.7	44	6	5	4.7	local_shop
+7494298000018867448	Rootation			Food Supplements	Health	15702.31	383	0	0	15	1	1	4.4	local_shop
+7494721369838159650	MCCOLLUM grer			Food Supplements	Health	15699.56	385	3714.28	2650	6	30	45	3.9	local_shop
+7495723001161615845	Merca Latino USA		Gifter company llc	Food Supplements	Health	15691.74	631	-70.88	-70.53	449	35	142	4.6	local_shop
+7494765747947210632	AVELIA RESET			Food Supplements	Health	15685.01	397	0	0	13	6	11	4.9	local_shop
+7494644735485445286	Host Defense Mushrooms			Food Supplements	Health	15598.4	572	2.59	1.96	1205	6	11	4.7	local_shop
+7496012968600570054	Nootropics Depot			Food Supplements	Health	15555.32	460	1560.47	1740	286	92	133	4.9	local_shop
+7496130017152306015	BLACKSTONE LABS			Food Supplements	Health	15376.75	378	-14.89	-20.42	15	35	38	4.8	local_shop
+7494613097575843737	TRINEH LLC SHOP			Food Supplements	Health	15265.44	595	-16.17	-6.3	69	3	3	4.3	local_shop
+7494249501625189809	Marlie store1			Food Supplements	Health	15220.66	350	90.95	110.84	84	12	85	4.5	local_shop
+7496183083296197460	Prime Labs Nutrition			Food Supplements	Health	15088.66	597	-43.13	-41.07	571	12	32	4.4	local_shop
+7495055747049883986	Prime Natural		Prime cosmetics LLC	Food Supplements	Health	15029.89	641	-3.51	14.46	813	4	16	4.5	local_shop
+7494766563581724387	EQEQ			Food Supplements	Health	15019	698	-64.79	-64.77	3	8	47	3.7	local_shop
+7495187863611280357	Earth Harmony		Earth Harmony Naturals LLC	Food Supplements	Health	14947.6	740	-48.61	-42.86	2830	11	14	4.6	local_shop
+7494303790969947397	Biostime Shop US			Food Supplements	Health	14781.57	912	38.74	53.54	3569	7	9	4.1	local_shop
+7495294334039788380	sonohealth		Aviarre Inc.	Food Supplements	Health	14707.2	892	-15.34	9.45	1401	3	5	4.6	local_shop
+7495202433723435766	Plantsbasically		Plantsbasically LLC	Food Supplements	Health	14666.99	299	112.57	119.85	50	2	2	4.2	local_shop
+7496237219536734231	Habit ONE		Alovira Corp.	Food Supplements	Health	14661.98	649	-55.2	-25.14	1428	3	8	4.6	local_shop
+7495454787881109632	swiyie-healthy		FEIYU TECHNOLOGY INC	Food Supplements	Health	14643.17	826	-25.56	-12.87	2756	8	11	4.3	local_shop
+7495830198569830875	Kaya Naturals		Kaya Naturals LLC	Food Supplements	Health	14623.12	1904	48.66	107.63	3202	49	61	4.6	local_shop
+7496009668224846743	Alpha Health supplements		Spark Naturals LLC	Food Supplements	Health	14495.5	354	30.95	63.13	529	3	4	4.5	local_shop
+7495671885745784914	Sirdika Wellness		Miracoland LLC	Food Supplements	Health	14484.98	558	-65.14	-63.07	237	6	19	4.2	local_shop
+7494403782673335383	Garden of Life			Food Supplements	Health	14333	472	-5.59	-2.88	1008	13	13	4.8	local_shop
+7495651745344031716	Nutrivein		New Era Real Estate Solutions LLC	Food Supplements	Health	14298	780	-16.43	14.54	1152	10	25	4.6	local_shop
+7496218072743709141	VYHTHY CA			Food Supplements	Health	14290.58	762	216.45	264.59	16	23	25	4.5	local_shop
+7495739698083170641	Optify		Function Nutrition	Food Supplements	Health	14289.9	598	-18.26	17.03	1437	3	3	4.6	local_shop
+7496067967133125079	POSBION USA			Food Supplements	Health	14191	104	-72.88	-72.12	59	9	15	4.8	local_shop
+7495368599194536073	Dorado Nutrition		Dorado Nutrition LLC	Food Supplements	Health	14133.14	667	3.91	8.63	917	19	46	4.4	local_shop
+7495646035939199515	Shop Satisfied		Rosalind Rose LLC	Food Supplements	Health	14129.27	489	-44.08	-17.68	755	5	16	4.1	local_shop
+7495008478535125408	wholier		Holier Inc.	Food Supplements	Health	14068.6	467	-15.11	3.09	873	7	7	4.4	local_shop
+7496084729762973960	She Feminine Products			Food Supplements	Health	14046.97	549	24.26	82.39	115	4	4	4.6	local_shop
+7494902941942973736	Reality Shop			Food Supplements	Health	14005.64	521	2022.07	2165.22	61	23	54	4.6	local_shop
+7495011528847295590	WEI BAI			Food Supplements	Health	13994.47	1033	0	0	2	14	34	3.7	local_shop
+7495638699015834541	OceanBlue Omega		OceanBlue, LLC	Food Supplements	Health	13978.94	653	126.09	172.08	848	5	8	4.8	local_shop
+7495949281958594768	Oh My Chewy		Digital Buci LLC	Food Supplements	Health	13946.47	652	-12.4	12.41	1076	15	20	4.4	local_shop
+7494228618039559910	Nature's Way			Food Supplements	Health	13826.05	921	210.32	254.23	419	18	27	4.8	local_shop
+7494101268547405285	Selerb Health USA		SELERB HEALTH CORP	Food Supplements	Health	13688.65	586	-51.37	-33.48	50	18	27	4.1	local_shop
+7495826031885585241	FineLand Vitamins		FINELAND COMPANY INC	Food Supplements	Health	13555.81	419	30.09	44.48	25	59	98	4.6	local_shop
+7494918075836958379	NEXUS SHOP			Food Supplements	Health	13364.37	361	213.94	156.03	12	4	7	4.5	local_shop
+7495901066961193675	HappieVita		SEA Vita Inc	Food Supplements	Health	13297.59	1431	10.68	65.24	861	8	18	4.4	local_shop
+7494231239731611217	Korella			Food Supplements	Health	13290	443	-50.86	-29.57	61	1	1	4.2	local_shop
+7494452615271449724	Tienda Rio Lempa #2			Food Supplements	Health	13261.88	530	122.14	132.46	154	89	39	4.5	local_shop
+7495163329660750441	Maju Superfoods		Maju Superfoods LLC	Food Supplements	Health	13215.2	444	-36.05	-26.49	4206	16	25	4.5	local_shop
+7495467241414691753	Centurion Labz		Advanced Nutritional Supplements LLC	Food Supplements	Health	13191.95	270	-14.39	-3.57	474	7	8	4.5	local_shop
+7494725781464057806	Purely Nutrient			Food Supplements	Health	13081.5	465	2421.98	3476.92	77	1	1	4.1	local_shop
+7495689058727267155	ORGANIXX		Epigenetic Labs, LLC dba Organixx	Food Supplements	Health	12979.03	369	-31.99	-18.36	3075	10	28	4.6	local_shop
+7494189041439770098	JOYMODE			Food Supplements	Health	12978.3	181	-54.88	-50.14	1111	10	13	3.9	local_shop
+7495203720804076211	Ancient Nutrition	Ancient Nutrition	Ancient Brands	Food Supplements	Health	12843.3	345	-22.3	-15.65	3109	8	45	4.5	local_shop
+7494157729654670849	Tasty Gains USA		Tasty Gains LLC	Food Supplements	Health	12823.2	611	-24.89	-24.29	1095	10	11	4.3	local_shop
+7494315813766136972	Jooiee Nutrition			Food Supplements	Health	12779.93	639	25.84	38.61	46	2	2	4.2	local_shop
+7496015815746554360	andyychavez4			Food Supplements	Health	12775.64	464	-23.02	-17.29	60	19	22	4.7	local_shop
+7496304150093465844	FLYNEW US		Bevive Inc	Food Supplements	Health	12758.64	490	814.37	807.41	128	6	12	3.9	local_shop
+7495140926296853481	MatriarchMedicines		MatriarchMedicines	Food Supplements	Health	12726.7	535	-43.91	-29.42	588	3	4	4.7	local_shop
+7496124902023334112	Aztlan Herb Shop		Aztlan Herb Shop	Food Supplements	Health	12670.56	329	-35.13	-22.41	30	60	173	4.7	local_shop
+7495844989981788617	Sunday Scaries			Food Supplements	Health	12633.88	704	119.68	180.48	1773	4	4	4.3	local_shop
+7495695216865478953	Dr. AllerPops		AllerPops Corp	Food Supplements	Health	12596.45	302	-26.18	-11.18	26	5	8	4.4	local_shop
+7495022181489740389	It Just Works Wellness		It Just Works LLC	Food Supplements	Health	12577.9	396	-35.81	-19.68	2946	4	5	4.4	local_shop
+7495350922460629434	Flip My Life		Flip My Life Wellness Inc.	Food Supplements	Health	12570	301	33.89	79.17	371	1	1	4.3	local_shop
+7496053288544537129	Naturenewborn		Naturenewborn Inc	Food Supplements	Health	12501.1	429	-67.27	-19.21	1717	5	7	4.3	local_shop
+7495073194864379995	Ora Organic	Ora Organic	Vital Amine Inc.	Food Supplements	Health	12484.74	280	-30.44	-21.79	1757	16	23	4.7	local_shop
+7496147078270782162	Cozy Cupboard		WYVERN LLC	Food Supplements	Health	12481.78	739	-0.63	3.65	12	3	8	4.5	local_shop
+7494306180938303406	Nestrient LLC			Food Supplements	Health	12451.93	421	2677.03	2115.79	337	4	16	4.2	local_shop
+7496226764608866794	Butterflys Tear Balance			Food Supplements	Health	12321.95	586	-29.45	-11.88	531	12	24	4.4	local_shop
+7495889675648535382	Florastor			Food Supplements	Health	12293.6	573	-28.34	-9.19	1269	6	8	4.6	local_shop
+7495362621520906964	Sunwarrior	Sunwarrior	Sunwarrior Ventures LLC	Food Supplements	Health	12284.24	339	-80.12	-77.05	3029	16	40	4.6	local_shop
+7496148017670949539	FairyNutri		Nutrilead Rise Corp	Food Supplements	Health	12199.83	861	64.58	71.17	808	30	30	4.6	local_shop
+7495878234095388999	BIOSTRIPS Oral Dissolve Strips		Elsantis US INC	Food Supplements	Health	12139	276	-55.04	-51.58	720	1	1	4.3	local_shop
+7495917541163239533	OLLY Wellness	OLLY Wellness	Olly Public Benefit Corporation	Food Supplements	Health	12113.98	728	-17.29	-4.46	6579	33	47	4.7	local_shop
+7495142118553717409	Hiya Health			Food Supplements	Health	12073.32	361	255.14	351.25	1232	16	18	4.7	local_shop
+7495452000973523259	Productos Uruchurto		Arroyo & Williams Enterprises	Food Supplements	Health	12014	190	0	0	3	2	2	4.7	local_shop
+7494497295097628629	inGreens USA			Food Supplements	Health	12006.36	585	-21.33	-12.95	1137	16	28	4.6	local_shop
+7495530385382672475	Dr Vitamin Solutions		Dr Vitamins, LLC	Food Supplements	Health	11985.99	475	-53.02	-58.73	1145	7	8	4.5	local_shop
+7494890654309320696	MANOUBACKUP			Food Supplements	Health	11977	609	0	0	13	16	39	4.7	local_shop
+7494898793971484085	Sister Shop			Food Supplements	Health	11950.8	866	96.4	120.92	5	11	11	4.3	local_shop
+7494374114370357190	anker LLC			Food Supplements	Health	11942.85	143	124.18	113.43	17	6	6	3.7	local_shop
+7495318681050450035	Supplements Studio		MVStudio Products LLC	Food Supplements	Health	11874.24	527	-34.67	-23.84	557	13	14	4.7	local_shop
+7496248130452884247	Crasye Nutrition Store.US		Linnuo Pharmaceutical Co., Ltd	Food Supplements	Health	11843.58	743	-40.32	-14.2	609	5	6	4.6	local_shop
+7494603957599896774	WORLD SUPPLEMENTS			Food Supplements	Health	11831.25	302	166.55	134.11	51	7	15	4.3	local_shop
+7494985013460306102	4KMILESShop		4KMILES TEC LIMITED	Food Supplements	Sports & Outdoor	11823.94	324	-38.26	-30.17	10082	12	68	4.7	local_shop
+7494423023167833594	Vital Health Global Shop			Food Supplements	Health	11722.58	295	23.1	-6.35	103	24	36	4.8	local_shop
+7495957142181612486	TWINE LIFE		Georgia 1851, LLC	Food Supplements	Health	11650	390	-34.48	-39.53	219	2	12	4.8	local_shop
+7494200934108660807	Ztee US			Food Supplements	Health	11581.8	562	-16.47	-19.94	185	6	15	4.2	local_shop
+7495560876221761892	Sandhu's	Sandhu's	Sandhu Products Inc	Food Supplements	Health	11533.8	393	-27.75	-17.95	5852	13	24	4.5	local_shop
+7495844820253706532	QuitK		Soul Supplement LLC	Food Supplements	Health	11519.8	142	-25.18	-24.47	14	6	9	4.4	local_shop
+7496242248860338979	ecoNugenics			Food Supplements	Health	11435	262	55.3	88.49	330	6	6	4.7	local_shop
+7495971863219440211	PrunelaxRelief		MEGALABS USA LLC	Food Supplements	Health	11434.8	1264	-28.72	-15.68	273	5	5	4.6	local_shop
+7496190394386909871	LeafStory Nutri		XLLANAH LLC	Food Supplements	Health	11424.2	804	-29.2	-17.71	95	5	11	4.5	local_shop
+7496109508671867116	Silver Fox 888			Food Supplements	Health	11302.29	889	109.34	151.84	334	9	11	4.5	local_shop
+7496100849677732773	Enzymedica, Inc		Enzymedica	Food Supplements	Health	11132.42	919	-40.32	-2.13	1921	19	55	4.3	local_shop
+7495086696288389201	GranFanmshop		G-R-A-N-F-A-N-M INC	Food Supplements	Health	11124.6	206	40.97	27.95	37	9	10	4.6	local_shop
+7495190020058680166	Feel Goods Co.		Feel Goods Inc.	Food Supplements	Health	11122.17	399	103.64	122.91	2881	7	8	4.5	local_shop
+7494686578023630797	AULIPUS			Food Supplements	Health	11000.16	346	0	0	3	5	10	4.6	local_shop
+7494908700049769599	Nutavita Wellness Care			Food Supplements	Health	10947.37	521	362.04	386.92	4	12	9	4.2	local_shop
+7495308865205144076	ALIVER Daily Care		FULLMART INC	Food Supplements	Beauty & Personal Care	10936.94	1226	-2.65	37.14	1688	49	192	4.4	local_shop
+7496097336570972376	Advanced Bionutritionals			Food Supplements	Health	10903	244	47.74	49.69	636	6	17	4.9	local_shop
+7495912578354087970	Xtrapure Labs		Apex Labs LLC	Food Supplements	Health	10830.03	591	-23.76	23.13	1226	5	5	4.4	local_shop
+7494804351871845454	Eva Wellness Finds			Food Supplements	Health	10778.96	1036	49.5	66.56	5	6	11	4.5	local_shop
+7496205235009980752	Geritol			Food Supplements	Health	10766	1004	29.37	37.35	39	2	2	4.6	local_shop
+7495056101510515108	JSHealth Vitamins	JSHealth Vitamins	JSHealth Vitamins US Inc	Food Supplements	Health	10757.9	305	10.01	45.24	5776	10	21	4.6	local_shop
+7494878313542092773	SPNutrition			Food Supplements	Health	10730	343	125.42	697.67	100	1	1	4.7	local_shop
+7494858706889311617	Inspiration Shop			Food Supplements	Health	10723.73	243	24.05	-1.62	5	8	33	4.3	local_shop
+7495679746992671162	UMZU LLC		UMZU LLC	Food Supplements	Health	10704.5	560	-1.46	62.32	5943	14	23	4.1	local_shop
+7496146189299058759	Danseb		Danseb	Food Supplements	Health	10700.78	134	12.38	20.72	122	26	147	4.5	local_shop
+7495307817376647751	Nurished		NH1 Holdings LLC	Food Supplements	Health	10683.99	318	-19.75	-13.82	969	3	4	4.6	local_shop
+7495211192936728591	Happy Mammoth			Food Supplements	Health	10662.79	266	76.1	79.73	125	8	13	4.6	local_shop
+7496020242935155064	Solaray	Solaray	Healthway Corporation	Food Supplements	Health	10653.48	465	20.05	38.39	3686	94	249	4.6	local_shop
+7494820420939122482	HMR ECOM			Food Supplements	Health	10613.75	388	0	0	2	8	23	4.2	local_shop
+7494350120850982150	ZALT Electrolyte Pouches			Food Supplements	Health	10557.64	489	1448.27	1937.5	370	11	11	4.8	local_shop
+7495837157692181463	QUALIA LIFE SCIENCES			Food Supplements	Health	10541.36	316	-24.11	-28.51	1115	6	8	4.7	local_shop
+7496116092090616742	LuminLuxe Shop		SUNNYVENTURE INC	Food Supplements	Health	10504.56	1310	-35.83	-29.27	148	8	7	4.4	local_shop
+7495806127291140163	VITBOOST		VITBOOST	Food Supplements	Health	10465.99	695	-5.29	32.89	3280	7	15	4.7	local_shop
+7496133226481944599	Neversink Naturals			Food Supplements	Health	10432.57	448	-1.47	13.71	187	1	1	4.8	local_shop
+7495191280186591869	Organic India USA		Organic India USA	Food Supplements	Health	10429.29	568	-47.77	-34.79	1615	7	9	4.6	local_shop
+7494356272166306882	drblet US Store			Food Supplements	Health	10336.2	405	5.38	50	3759	5	5	4.6	local_shop
+7494670978182907249	CareHaven USA			Food Supplements	Health	10319.5	901	106.77	105.71	94	5	9	4.4	local_shop
+7495815901160245661	CA trading King		Canadian Trading LLC	Food Supplements	Health	10311.11	1302	48.98	43.23	51	7	5	4.2	local_shop
+7494804195672294547	ShopSquared			Food Supplements	Health	10297.7	667	125.78	223.79	2	2	3	4.6	local_shop
+7496245967178730341	auras.store		auras.store	Food Supplements	Health	10235.77	400	-75.85	-66.58	175	9	10	4.7	local_shop
+7495210359220701775	LGXNDS		FA Health & fitness, llc	Food Supplements	Health	10233.59	621	103.06	183.56	745	16	34	4.6	local_shop
+7494597950926456415	FcMzit			Food Supplements	Health	10230.3	217	-40.53	-45.2	44	8	11	4.6	local_shop
+7496128499185781493	TigerMeet USA			Food Supplements	Health	10145.59	269	-9.87	29.33	146	8	12	4.2	local_shop
+7496094453045102980	Valtora Store		Valtora Store	Food Supplements	Health	10098	227	26.87	65.69	85	8	22	4.4	local_shop
+7494921285222761492	Experience Market			Food Supplements	Health	10091.94	360	698.01	757.14	27	9	43	4.3	local_shop
+7494425039422260737	GoodMatter			Food Supplements	Health	10051.45	635	74.45	217.5	497	2	2	4.2	local_shop
+7496005230236436813	Aphrodite Wellness		Aphrodite Supplements LLC	Food Supplements	Health	10029.5	502	-25.91	12.81	1148	2	2	4.6	local_shop
+7494882802774214237	Urban TeeCo			Women's Tops	Womenswear & Underwear	21927.8	1933	1985.38	2024.18	32	64	285	4.4	local_shop
+7494675413972256635	Adrian Originals			Women's Tops	Menswear & Underwear	21837.95	1524	2071.42	2108.7	16	439	950	4.7	local_shop
+7494569728668764003	OLESYA OGUZ STORE			Women's Tops	Womenswear & Underwear	21833.58	1723	551.32	435.09	43	625	3275	4.8	local_shop
+7494498703214609956	Golden Touch Store			Women's Tops	Womenswear & Underwear	21829.15	1273	50.81	29.37	82	348	4736	4.8	local_shop
+7494788019338381229	HEROSHOP			Women's Tops	Womenswear & Underwear	21788.57	1256	529.15	436.75	15	28	109	4.7	local_shop
+7494842695041713954	Ventura Threads			Women's Tops	Womenswear & Underwear	21749.63	1200	0	0	60	44	159	4.1	local_shop
+7494472749641402079	AlexanderSkaar89			Women's Tops	Womenswear & Underwear	21677.79	510	170.67	167.02	21	36	165	4.7	local_shop
+7496159765673708255	MoniqueBakerShop			Women's Tops	Womenswear & Underwear	21669.66	500	28.22	32.28	5	69	209	4.6	local_shop
+7495022833292970963	Two Sisters Who Design		Two Sisters Who Design, LLC	Women's Tops	Womenswear & Underwear	21418.97	1139	-8.18	-15.5	1478	15	264	4.8	local_shop
+7495678529548946320	The Retro Cotton		TrumpVibez	Women's Tops	Womenswear & Underwear	21411.87	1050	160.61	163.82	49	23	58	4.5	local_shop
+7495722189986367710	JenniferFits		JenniferFits	Women's Tops	Womenswear & Underwear	21126.35	1480	42.91	53.69	978	126	434	4.8	local_shop
+7494504202501064476	rachidboyer3			Women's Tops	Womenswear & Underwear	21079.71	964	0	0	13	15	33	4.8	local_shop
+7496284002790771469	Stacy Dillon			Women's Tops	Womenswear & Underwear	21069.9	853	1813.08	1754.35	32	162	1126	4.8	local_shop
+7494637620650084307	womensuene			Women's Tops	Womenswear & Underwear	21064.4	314	190.11	102.58	6	7	19	4.2	local_shop
+7495842363858389635	KidsSouthernBoutique		TRENDYISM BOUTIQUE INC	Women's Tops	Womenswear & Underwear	21009.82	827	36.48	62.48	1497	8	1968	4.7	local_shop
+7494852604974106190	PopTeeHaus			Women's Tops	Womenswear & Underwear	20303.89	1426	0	0	6	97	231	4.1	local_shop
+7495488733813311947	eloges		Eloges INC.	Women's Tops	Womenswear & Underwear	20271.52	752	0	0	8	9	81	4.6	local_shop
+7495216197459937355	JasonShop08		JASON ABBOTT	Women's Tops	Womenswear & Underwear	20217.25	1097	156.86	166.91	144	96	263	4.8	local_shop
+8657613536371446717	Chic Shorties			Women's Tops	Womenswear & Underwear	20170.1	1140	166.01	101.77	45	127	124	4	local_shop
+8657122158670090587	CORRENA			Women's Tops	Womenswear & Underwear	20023.01	1407	27.29	24.62	125	12	20	4	local_shop
+7496307399680494526	Raptor Vault			Women's Tops	Womenswear & Underwear	19844	8201	-37.25	-34.45	1	22	11	4.9	local_shop
+8658947038406284043	BowAura Wardrobe			Women's Tops	Womenswear & Underwear	19834.1	1620	0	0	6	70	230	4	local_shop
+8656144934511940181	Chic Charm Print			Women's Tops	Womenswear & Underwear	19755.38	775	431.36	364.07	4	193	587	3.8	local_shop
+7496200946363108189	Anniegirl store		Anniegirl store	Women's Tops	Womenswear & Underwear	19469.55	1500	146.87	145.9	231	125	201	4.8	local_shop
+7495806709353384065	Black & Proud 365		2415 WHITFIELD INDUSTRIAL WAY LLC	Women's Tops	Womenswear & Underwear	19408.69	1066	667.29	601.32	438	69	293	4.8	local_shop
+7495627814621055577	PatriotPulse		BROWN'S LAND RESTORATION, LLC	Women's Tops	Womenswear & Underwear	19399.74	1034	1932.26	1814.81	75	25	248	4.6	local_shop
+7496149075849873594	Lily Tee		TINA CALANDRA	Women's Tops	Womenswear & Underwear	19355.86	1552	0	0	63	123	203	4.9	local_shop
+7494828327810336335	Silent Corner Apparel			Women's Tops	Womenswear & Underwear	19226.3	1251	1911.54	1637.5	63	32	390	4	local_shop
+7494763282033313426	Drip Hype			Women's Tops	Womenswear & Underwear	18972.36	619	373.85	355.15	215	39	623	3.5	local_shop
+7496088306823104765	White Heart Threads		Fields 1298	Women's Tops	Womenswear & Underwear	18872.72	680	1113.06	1014.75	21	158	385	4.5	local_shop
+7495199981700614483	Daferrariferrari		Daferrariferrari	Women's Tops	Womenswear & Underwear	18696.45	624	-36.28	-18.86	115	24	90	4.8	local_shop
+7496244863920671043	GraceTee Clothing			Women's Tops	Womenswear & Underwear	18655.35	1419	1011.66	858.78	59	124	184	4.8	local_shop
+7496244958279141876	Boldloom Shop		Darren Kyle Nichols	Women's Tops	Womenswear & Underwear	18646.34	983	3.87	1.65	926	105	369	4.8	local_shop
+7496200443464616514	Schoolhouse Threads		Factory Graphic Tee	Women's Tops	Womenswear & Underwear	18617.42	977	92.68	95.01	43	142	1501	4.7	local_shop
+7494971723933648830	Mica Foundry			Women's Tops	Womenswear & Underwear	18569.96	619	0	0	4	2	40	3.7	local_shop
+8655180649942126916	GZ TY Clothing			Women's Tops	Womenswear & Underwear	18543.47	1207	3.24	0	74	78	911	4.5	local_shop
+7494439674571621671	Myrvane			Women's Tops	Womenswear & Underwear	18471.36	1449	64.24	26.66	495	140	2074	4.5	local_shop
+7494670763406099856	LISASHOPFULFILL			Women's Tops	Womenswear & Underwear	18399.45	357	0	0	8	35	142	4.8	local_shop
+8657618032661074535	Beauty Abundance			Women's Tops	Womenswear & Underwear	18393.27	1409	0	0	7	16	26	5	local_shop
+7494690823279969959	Evermont Threads			Women's Tops	Womenswear & Underwear	18223.64	1321	20.93	44.53	64	203	568	4.7	local_shop
+7494377846844589342	Graphic Tee Studio			Women's Tops	Womenswear & Underwear	18120.33	866	61.03	48.54	52	25	724	4.7	local_shop
+7494769620931872421	Mibbory			Women's Tops	Womenswear & Underwear	18103.37	505	56.85	57.81	353	52	129	4.9	local_shop
+7494810705485596009	Crest House			Women's Tops	Womenswear & Underwear	18083.55	416	0	0	5	9	25	4.4	local_shop
+7494810770653743063	Riven Kyns			Women's Tops	Womenswear & Underwear	17930.31	865	31.55	-47.38	11	35	8	4.2	local_shop
+7494609671864944363	Trendy ClothingYG			Women's Tops	Womenswear & Underwear	17866	241	-72.17	-37.73	1	2	2	4.7	local_shop
+7494880173157680891	EchoKnit			Women's Tops	Womenswear & Underwear	17825.16	949	7485.17	4419.05	4	59	309	3.5	local_shop
+7494508641945814201	Noveau Wear			Women's Tops	Womenswear & Underwear	17822.66	318	2291.37	1225	20	16	484	3.9	local_shop
+7495349066947201448	Yourdarlingstyle			Women's Tops	Womenswear & Underwear	17785.99	131	-53.56	-44.96	1	19	46	4.8	local_shop
+7494319414106948624	Mystery Bling Scoops			Women's Tops	Womenswear & Underwear	17710.68	832	0	0	1	23	78	4.9	local_shop
+7494553463885825698	TYQUAN CHARLES STORE			Women's Tops	Womenswear & Underwear	17692.7	2173	3695.09	5936.11	25	219	816	4.5	local_shop
+8651859094692664007	Justoneone			Women's Tops	Womenswear & Underwear	17656.03	773	275.32	341.71	173	13	69	4	local_shop
+7495983680533400383	Keen Style Store		MADISON BNB LLC	Women's Tops	Womenswear & Underwear	17614.95	966	171.76	147.69	306	125	260	4.7	local_shop
+7496102696776796264	Bowtie Nail Box		Pencil Canvas LLC	Women's Tops	Womenswear & Underwear	17506.1	922	43.97	95.75	372	50	145	4.5	local_shop
+7495629052690008639	The Threads Club		StephanieXBoutique	Women's Tops	Womenswear & Underwear	17469.11	421	-31.67	-40.79	69	18	48	4.7	local_shop
+7496165486820689927	SUNDAY TEE		RAIDERS SPORTS CLUB INC	Women's Tops	Womenswear & Underwear	17346.8	1745	43.65	62.48	599	154	184	4.8	local_shop
+7494993088084871966	Thread Head Denim		Thread Head Denim	Women's Tops	Womenswear & Underwear	17319.6	738	136.45	216.74	107	30	145	4.9	local_shop
+7496179207981468278	MonicaFern		Monica Fern LLC	Women's Tops	Womenswear & Underwear	17251.93	453	377.65	327.36	40	21	311	4.6	local_shop
+7495776362965600319	Andrew Clothings		Agility Enterprises Llc	Women's Tops	Womenswear & Underwear	17178.8	1824	53.38	114.59	1379	191	1527	4.8	local_shop
+7494790829033949152	Plus Rasasvada			Women's Tops	Womenswear & Underwear	17142.05	3376	0	0	73	132	526	4.6	local_shop
+7494497382470812969	Iron Barracks			Women's Tops	Womenswear & Underwear	17109.41	899	854.56	866.67	43	105	616	4.8	local_shop
+7494768646174442800	Cozy Printee			Women's Tops	Womenswear & Underwear	17081.47	888	488.24	410.34	17	350	1814	4.7	local_shop
+7494761629130393023	Worth Loving			Women's Tops	Womenswear & Underwear	17041.09	839	158.63	161.37	56	60	463	4.2	local_shop
+7496173635555396228	Madi Stitches Store		THE SHARKS	Women's Tops	Womenswear & Underwear	16980.12	1312	69.22	54.17	137	87	166	4.8	local_shop
+7494718644947158785	Maison Fleur01			Women's Tops	Womenswear & Underwear	16940	94	-51.84	-55.87	18	3	786	4.5	local_shop
+7494985826867251166	Impact Vibe			Women's Tops	Womenswear & Underwear	16838.87	611	0	0	41	18	55	3.5	local_shop
+7496110739269323577	BoldStitch Store			Women's Tops	Womenswear & Underwear	16652.58	978	112417.43	97700	80	91	23	4.5	local_shop
+7496220694782183451	AmberCarsonmiller			Women's Tops	Womenswear & Underwear	16607.96	587	-20.47	-30.61	490	80	327	4.8	local_shop
+7494828046063077085	RIVET NORTH			Women's Tops	Womenswear & Underwear	16313.96	1082	0	0	61	7	33	4	local_shop
+7495541241933564462	Allie’s Boutique		BOUTIQUE BY ALLIE LLC	Women's Tops	Womenswear & Underwear	16307	2379	95.2	26.21	3	12	4	5	local_shop
+7494907147253811008	CozyStitch Shop			Women's Tops	Womenswear & Underwear	16300.43	532	0	0	1	12	333	4.4	local_shop
+7494502009665979979	PurelyAutumnBTees			Women's Tops	Womenswear & Underwear	16160.95	1773	33.99	52.19	8	25	66	4.9	local_shop
+7495189827553299351	Mindy Maes Market	Mindy Maes Market	Mindy Maes Market	Women's Tops	Womenswear & Underwear	16135.61	678	-2.42	10.97	280	105	332	4.8	local_shop
+7496107446041086131	Indy and Midwest Company		Indy and Midwest Company LLC	Women's Tops	Womenswear & Underwear	16124.88	681	77.02	1.04	224	29	59	4.9	local_shop
+7494688779920508532	Country B&G Apparel			Women's Tops	Womenswear & Underwear	16012.83	971	586.51	593.57	21	206	758	4.5	local_shop
+7495652326163122997	Melissa P Gomez		Melissa P Gomez	Women's Tops	Womenswear & Underwear	15992.69	687	35.75	16.44	743	38	452	4.8	local_shop
+7495975393680787905	Steven Gonzalezz shop		EP GENERAL SERVICES LLC	Women's Tops	Womenswear & Underwear	15966.99	906	1494.26	1609.43	18	39	146	4.4	local_shop
+7496224211301795871	Herencia Clothing			Women's Tops	Womenswear & Underwear	15921	334	-0.62	3.09	1	8	10	4.7	local_shop
+7494880519026083777	Rotimia Fashion			Women's Tops	Womenswear & Underwear	15894.62	562	0	0	85	12	93	4	local_shop
+7495962210351286784	SweetVibes Closet		LX HOMES LLC	Women's Tops	Womenswear & Underwear	15824.39	1476	4.6	23.51	630	173	192	4.8	local_shop
+7494769573754865033	RAYMOND ROLLEY aet			Women's Tops	Womenswear & Underwear	15771.06	761	65.09	66.89	14	17	39	4.7	local_shop
+7496205663358127043	SANNETTE FOUNDATION			Women's Tops	Womenswear & Underwear	15620.5	938	-32.88	-18.29	277	121	660	4.7	local_shop
+7495877951336122525	Comfort Vybe Closet		Comfort Vybe Closet	Women's Tops	Womenswear & Underwear	15583.11	1008	-10.54	-0.2	391	158	350	4.8	local_shop
+7494840807818364196	VVZ-Essential			Women's Tops	Womenswear & Underwear	15567.66	449	99.05	104.09	363	9	53	4.5	local_shop
+7495624202356820758	CheMCel		MARCELA INVESTMENTS LLC	Women's Tops	Womenswear & Underwear	15510.69	700	106.59	112.12	700	39	530	4.7	local_shop
+7494786576211281025	Fayuliv			Women's Tops	Womenswear & Underwear	15476	742	36.74	15.94	19	38	3	4.7	local_shop
+8657165783740683032	Maren Apparel			Women's Tops	Womenswear & Underwear	15445.99	880	720.46	947.62	7	80	283	3.5	local_shop
+7494969624564631289	Oak Thread Online			Women's Tops	Womenswear & Underwear	15354.51	461	0	0	30	14	280	3.9	local_shop
+7495742528813697906	EnemiesStudio		EnemiesStudio	Women's Tops	Womenswear & Underwear	15349.72	1002	51.57	88.7	183	32	104	4.7	local_shop
+7495359253364771528	Rustic Ridge Customs & Co			Women's Tops	Womenswear & Underwear	15308.33	1695	-22.85	77.67	43	24	150	4.9	local_shop
+8658538482969710995	This name			Women's Tops	Womenswear & Underwear	15257.1	625	0	0	8	44	234	4.3	local_shop
+8658530307209072698	BeautifulJinhuaClothing			Women's Tops	Womenswear & Underwear	15222.61	830	273.92	341.49	74	19	41	4.1	local_shop
+7494896208434988855	Kivori Kids			Women's Tops	Womenswear & Underwear	15194.93	341	0	0	17	123	3772	3.9	local_shop
+7495296417836665219	SCARRATT EDES		CHRISTINA SCARRATT EDES	Women's Tops	Womenswear & Underwear	15172.73	1050	-35.82	-12.72	2322	125	1241	4.8	local_shop
+7495877879465806140	HandroAlivaShop		ALEJANDRO AVILA	Women's Tops	Womenswear & Underwear	15116.15	381	8896.1	5342.86	4	50	178	4.4	local_shop
+7494497408811763646	HUNTWEAR SHOP			Women's Tops	Womenswear & Underwear	15107.12	1417	47.44	14.83	111	163	1908	4.6	local_shop
+7494635354899711563	JoyVibe Apparel			Women's Tops	Womenswear & Underwear	15082.57	1859	176.08	238	108	50	2537	4.6	local_shop
+8658071374017696689	BubbleSoda			Women's Tops	Womenswear & Underwear	15037.13	594	3416.22	2482.61	10	23	79	4.2	local_shop
+7494894164946814636	CROWD CRAVE TEES			Women's Tops	Womenswear & Underwear	15028.23	1498	598.53	819.02	14	60	212	3.9	local_shop
+7496303964680522174	LunaWear Fandom			Women's Tops	Womenswear & Underwear	14995.18	668	9837.16	5972.73	9	274	1169	4.8	local_shop
+7495740158401481442	Jessica N Bradford		Jessica N Bradford	Women's Tops	Womenswear & Underwear	14943	305	30.22	35.56	3	2	921	4.5	local_shop
+7496201422459865476	TeeFusionU		STARLIGHTPICTURES INC	Women's Tops	Womenswear & Underwear	14929.99	1964	42.14	68.01	568	200	3306	4.5	local_shop
+8655590192731033643	Chic Elite Trends			Women's Tops	Womenswear & Underwear	14865.82	578	91.47	53.32	15	55	192	4.3	local_shop
+7495204691445647535	andersonbeutique		JOHN ANDERSON	Women's Tops	Womenswear & Underwear	14726.5	507	58.75	96.51	71	15	170	4.8	local_shop
+8657322404021309463	Luvtrend			Women's Tops	Womenswear & Underwear	14687.1	838	260.36	198.22	5	70	285	4.1	local_shop
+7496169908722239861	TripleChime		BARNEGAT BEACH PARK ESTUARY INC	Women's Tops	Womenswear & Underwear	14544.14	1239	110.72	126.51	314	132	181	4.8	local_shop
+7495924724816448351	Syndro Clothing			Women's Tops	Womenswear & Underwear	14484.55	974	-1.06	-4.79	311	189	795	4.7	local_shop
+7494649343800804649	Marorica			Women's Tops	Womenswear & Underwear	14391.7	1176	23112.42	23420	19	203	1530	4.2	local_shop
+7494922949454169533	WillowMuse Apparel			Women's Tops	Womenswear & Underwear	14388	719	66.3	73.25	54	10	100	0	local_shop
+7494802913904264596	GKBK			Women's Tops	Womenswear & Underwear	14352.89	667	773.58	777.63	356	14	26	4.6	local_shop
+8659181998691095284	YUXEEN			Women's Tops	Womenswear & Underwear	14266.57	1355	120.04	256.58	87	14	58	4.1	local_shop
+7496244010246178951	Jobby Store		Gloria Thomas	Women's Tops	Womenswear & Underwear	14241.78	1772	17.87	23.92	357	188	271	4.8	local_shop
+7494725793657488659	Pre-Comfort.US			Women's Tops	Womenswear & Underwear	14218.25	889	5.56	8.55	75	183	1516	4.8	local_shop
+7495130872677304751	Meg Ann Co		Meg Ann Co.	Women's Tops	Womenswear & Underwear	14214.56	500	143.02	179.33	30	46	128	4.9	local_shop
+7495273078295792042	ConstanceFraziershop		CONSTANCE FRAZIER BATSON	Women's Tops	Womenswear & Underwear	14152.62	648	67.62	81.01	92	39	179	4.7	local_shop
+7496210885107878587	Vintage de Luxe & Co.			Women's Tops	Womenswear & Underwear	14057.21	786	-14.4	-9.45	109	85	321	4.4	local_shop
+8646979664129004502	SHUANGBO SHOP			Women's Tops	Muslim Fashion	13974.48	527	493.88	448.96	9	118	656	4.5	local_shop
+7494463177255323382	Bold Babe co.			Women's Tops	Womenswear & Underwear	13945.55	2414	246.31	297.69	37	11	149	4.6	local_shop
+7494882194011948148	AetherHoldingInc			Women's Tops	Womenswear & Underwear	13801.99	234	-40	-43.61	11	3	6	5	local_shop
+7496184664719132945	Sweedery Store		Sweedery Store	Women's Tops	Womenswear & Underwear	13797.54	593	1.45	3.49	17	164	768	4.6	local_shop
+8657409186397459066	Serene Lux.			Women's Tops	Womenswear & Underwear	13752.15	617	164.05	179.19	6	25	412	4.4	local_shop
+7494771059520603173	Custom Ink Haven			Women's Tops	Womenswear & Underwear	13751.25	2629	0	0	4	278	447	4.5	local_shop
+7494905440399230981	Wildflowers & Dixie		Wildflowers & Dixie	Women's Tops	Womenswear & Underwear	13656	844	6.27	12.68	104	21	301	4.9	local_shop
+7494673655015703930	SenpaiLab			Women's Tops	Womenswear & Underwear	13571.07	1211	5.93	-0.74	60	112	171	4.6	local_shop
+7496231720158661246	Trendivents Store		Marcia Scott	Women's Tops	Womenswear & Underwear	13517.12	1004	68.07	57.86	69	112	176	4.8	local_shop
+7494766986857579779	Softsnug			Women's Tops	Womenswear & Underwear	13513.79	193	-41.89	-38.54	8	18	146	4.4	local_shop
+7496303930589087892	HAYLEY SEIBERT INC			Women's Tops	Womenswear & Underwear	13507.6	177	14.96	14.19	8	10	104	4.6	local_shop
+7495186666356902186	Tees2urdoor		Imprint Studios, LLC	Women's Tops	Womenswear & Underwear	13459.56	697	11	6.25	4093	108	1252	4.8	local_shop
+7496135969746029376	BeeTee Thread			Women's Tops	Womenswear & Underwear	13459.15	1107	554.2	745.04	24	259	549	4.8	local_shop
+7494496163021686006	Lole			Women's Tops	Womenswear & Underwear	13440.29	152	-48.54	-36.93	1305	12	151	4.8	local_shop
+8655750183901696443	GZ LCB Clothing			Women's Tops	Womenswear & Underwear	13385.48	1579	174.15	149.45	6	116	1081	3.9	local_shop
+7496134046977854087	PAUL MORENOA			Women's Tops	Womenswear & Underwear	13279.04	824	73.97	82.3	89	161	429	4.8	local_shop
+7495796857387649117	Sporty Vintgae		WILEY'S FOOD TRUCK, LLC	Women's Tops	Womenswear & Underwear	13211.8	1096	425.42	402.75	227	152	217	4.6	local_shop
+8658424008656064659	Yagine			Women's Tops	Womenswear & Underwear	13196.69	324	0	0	6	13	30	4.6	local_shop
+7494663379145557947	Trend Collar Shop			Women's Tops	Womenswear & Underwear	13190.79	331	100.99	97.02	10	10	120	4.8	local_shop
+7494833377585628513	Teasor			Women's Tops	Womenswear & Underwear	13176.1	1342	0	0	65	133	822	4.2	local_shop
+7496149060775283594	Maple Muse Tee		IMELDA IGTIBEN	Women's Tops	Womenswear & Underwear	13095.65	895	-40.86	-9.87	331	86	205	4.8	local_shop
+7494391048079902478	DAIRYTIDE Shop			Women's Tops	Womenswear & Underwear	13052.46	1498	349.87	352.57	82	12	39	4.3	local_shop
+7494097121926481065	A Whimsical Haven			Women's Tops	Womenswear & Underwear	13000	633	16.53	29.71	1	11	99	5	local_shop
+7494879492123493795	Snowflakes Dissipate-US			Women's Tops	Womenswear & Underwear	12988.1	453	47.87	58.39	109	2	6	4.6	local_shop
+7496173638691883645	TeeSpace Color		AFFORDABLE HOUSING AND BUSINESS INCUBATOR	Women's Tops	Womenswear & Underwear	12986.14	602	200.7	86.96	472	87	200	4.6	local_shop
+7496010223287896550	Elizabeth Studio		A LUCKY U	Women's Tops	Womenswear & Underwear	12962.48	1351	22.55	44.03	80	174	979	4.4	local_shop
+7494912761422645605	Alex And Andy		Alex And Andy LLC	Women's Tops	Womenswear & Underwear	12938.3	361	1.5	22.37	502	28	78	5	local_shop
+7495152473124211587	Nellie Mae Boutique		Nellie Mae Boutique	Women's Tops	Womenswear & Underwear	12915.02	361	-43.34	-52.75	49	9	151	4.7	local_shop
+8660637476598944531	LOKSI			Women's Tops	Womenswear & Underwear	12879.49	873	0	0	18	4	8	4.1	local_shop
+8655476405248561857	Chic Faux Furs			Women's Tops	Womenswear & Underwear	12839.94	96	954.89	700	12	24	115	4.7	local_shop
+7494868164911465804	Chic Edit US			Women's Tops	Womenswear & Underwear	12749.4	310	62.02	58.97	19	13	78	4.3	local_shop
+7494908433580131645	VAEL F			Women's Tops	Womenswear & Underwear	12715.7	463	0	0	3	7	79	4.5	local_shop
+7494706921982756378	Suncrest Apparel			Women's Tops	Womenswear & Underwear	12644.92	794	6.61	10.12	120	117	439	4.8	local_shop
+7496124770154416577	Creations By S&S LLC		S&S Creation	Women's Tops	Womenswear & Underwear	12484.14	361	-35.63	-18.69	128	25	41	4.9	local_shop
+8656759847206032156	KaelDrape Lab			Women's Tops	Womenswear & Underwear	12450.86	861	-28.45	-24.67	116	30	226	3.9	local_shop
+7495131350852208839	onnotshirtco			Women's Tops	Womenswear & Underwear	12432.6	229	78.85	83.2	996	6	13	4.7	local_shop
+7494719386439616150	PulseTeen Store			Women's Tops	Womenswear & Underwear	12430.77	1946	72.3	99.18	47	109	2617	4.5	local_shop
+7496115952290138343	EmbroiderEase Apparel		WEBERALEXANDER	Women's Tops	Womenswear & Underwear	12428	549	-14.82	-11.02	107	171	1400	4.4	local_shop
+7495999878799657197	Holafish US		Purple Mermaid Ventures LLC	Women's Tops	Womenswear & Underwear	12415.64	1037	-15.85	-0.48	1336	96	477	4.4	local_shop
+7496300015267515253	MiBeo Threads			Women's Tops	Womenswear & Underwear	12381.93	981	318.52	324.68	31	166	1321	4.8	local_shop
+7494945748959331472	Gold ProWear Shop			Women's Tops	Books, Magazines & Audio	12347.03	643	0	0	4	66	297	4.7	local_shop
+8651448769518080312	High Tech Nest			Women's Tops	Womenswear & Underwear	12311.14	531	19820.94	26450	24	18	2389	4.3	local_shop
+7495658265895013332	happywavelabel			Women's Tops	Womenswear & Underwear	12302.98	487	174.98	179.89	60	9	27	4.7	local_shop
+8647352501608485970	Finjani.AiLin			Women's Tops	Womenswear & Underwear	12251.22	928	172.02	254.2	47	14	172	4.1	local_shop
+7495204448831376335	tiffany99225		JAMES POLLARD	Women's Tops	Womenswear & Underwear	12198.36	617	-53	-40.39	214	75	208	4.8	local_shop
+8655418325620658442	Chic Trend Custom			Women's Tops	Womenswear & Underwear	12183.43	735	288.5	262.07	8	24	35	3.8	local_shop
+7494472656192701749	Squirrel Corner			Women's Tops	Womenswear & Underwear	12080.75	817	108.84	122.01	97	219	2821	4.8	local_shop
+8656422736288060379	Hangerista			Women's Tops	Womenswear & Underwear	12029.96	716	-66.03	-68.49	133	6	8	3.8	local_shop
+7496201391391803790	RetroArtTeesFashion		FANTASYVENTURE INC	Women's Tops	Menswear & Underwear	12028.65	1462	11.49	28.13	301	136	2282	4.6	local_shop
+7494275323798259001	PIPI Park			Women's Tops	Womenswear & Underwear	11986.39	463	12.13	58.56	1285	25	396	4.4	local_shop
+8647427992338599986	Chic Colors			Women's Tops	Womenswear & Underwear	11912.81	924	9.74	1.87	44	15	89	4.5	local_shop
+8657294414443877327	MORCHIC			Women's Tops	Womenswear & Underwear	11875.53	1075	-19.43	-6.03	107	12	36	4.4	local_shop
+7496126609447750064	DailyTrendzFandom			Women's Tops	Womenswear & Underwear	11872.5	434	-49.28	-49.18	7	21	1489	4.2	local_shop
+8657211362380910814	Yazhe Fashion Women's Clothing			Women's Tops	Womenswear & Underwear	11869.76	412	173.3	140.94	83	12	18	4.5	local_shop
+7494669606072190616	HomebodyThreads			Women's Tops	Womenswear & Underwear	11824.95	2064	74.13	71.71	26	290	2143	4.7	local_shop
+7495576331615635802	Generation Studio		Generation Studio	Women's Tops	Womenswear & Underwear	11816.44	590	352.45	364.57	223	26	236	4.6	local_shop
+7495205971497224990	meekercloset		TRAVIS MEEKER	Women's Tops	Womenswear & Underwear	11815.38	561	14.78	45.71	543	46	176	4.8	local_shop
+7494898821360682090	StridevibeS			Women's Tops	Womenswear & Underwear	11726.54	987	0	0	102	10	1595	4.4	local_shop
+7494711908249732245	Golden State Apparel			Women's Tops	Womenswear & Underwear	11688.89	797	1528.89	1432.69	5	69	233	4.8	local_shop
+7496208093515647128	Almond Sweetshirt			Women's Tops	Womenswear & Underwear	11682.4	800	40.42	57.48	211	104	232	4.8	local_shop
+7495709370671401500	Chrisvi Toronto		Chrisvi Toronto	Women's Tops	Womenswear & Underwear	11656.29	887	543.52	571.97	32	99	204	4.7	local_shop
+8656883024550597029	Chic Tech Couture			Women's Tops	Womenswear & Underwear	11588	332	0	0	11	2	12	4.3	local_shop
+8656957774692127615	Budget Chic Simplify			Women's Tops	Womenswear & Underwear	11568.57	545	30.85	9.66	82	53	301	3.9	local_shop
+7495948405442120364	Fancy-U Store		Fancy-U Store	Women's Tops	Womenswear & Underwear	11503.68	1071	-5.8	11.91	358	94	296	4.8	local_shop
+7495742564288530870	AIRFUN HOME LTD		AIRFUN HOME LTD	Women's Tops	Womenswear & Underwear	11483.2	724	-30.84	-44.09	660	68	380	4.6	local_shop
+8661474105961910495	Haloland-MK			Women's Tops	Womenswear & Underwear	11443.43	628	0	0	1	10	26	3.6	local_shop
+7496135970810857499	TiNgo Nguyen		ROBINSONTAMARA	Women's Tops	Womenswear & Underwear	11432.56	888	516.56	538.85	66	271	1684	4.8	local_shop
+7495383267390490950	shopdressup			Women's Tops	Womenswear & Underwear	11429.08	249	-1.55	-0.4	106	78	1766	4	local_shop
+7495156861457828606	Karlas Boutike		Karlas Boutike	Women's Tops	Womenswear & Underwear	11378	440	90.94	51.72	32	5	68	4.7	local_shop
+7495521997493340771	newjeanstudio		Young Professionals In Transportation	Women's Tops	Womenswear & Underwear	11372.11	359	322.84	241.9	115	43	311	4.7	local_shop
+7495946945013123489	Denice Brandt		Denice Brandt	Women's Tops	Womenswear & Underwear	11370.42	426	-25.9	-10.69	175	21	159	4.7	local_shop
+7495877342736255128	V8 Vibes.shop		V8 Vibes.shop	Women's Tops	Womenswear & Underwear	11314.88	1044	-10.9	6.64	380	132	180	4.8	local_shop
+7494959983820833982	Zenvoai Select			Women's Tops	Womenswear & Underwear	11301.21	264	0	0	36	90	4301	4	local_shop
+7495464808908229546	chicleader		CHIC LEADER INC	Women's Tops	Womenswear & Underwear	11279.6	734	387.62	317.05	72	36	101	4.4	local_shop
+7495861572268558754	Shirt Shack A		Twice As Nice	Women's Tops	Womenswear & Underwear	11227	1746	29.46	13.01	28	8	26	5	local_shop
+7494654952256406573	Therubyheart			Women's Tops	Womenswear & Underwear	11187.88	233	193.9	194.94	60	16	49	4.6	local_shop
+7496165504159353799	Sunshine Mode Tees		DIVINE GOLF GIRLS	Women's Tops	Womenswear & Underwear	11162.89	723	-9.67	1.97	358	140	322	4.8	local_shop
+7496039330390706490	Holafish X		JOYFINITY CREATIONS LTD	Women's Tops	Womenswear & Underwear	11146.77	749	16.13	20.42	1109	77	388	4.5	local_shop
+7494550452663846909	DeoPearson			Women's Tops	Womenswear & Underwear	11127.04	643	-9.5	10.86	166	73	322	4.8	local_shop
+7495709375354866297	Jerome Store US		Jerome Store US	Women's Tops	Womenswear & Underwear	11067.46	788	289.69	235.32	595	67	711	4.8	local_shop
+7494755443708823149	Teehee Wear			Women's Tops	Womenswear & Underwear	11042.5	375	0	0	1	2	34	4.5	local_shop
+8657298556791328776	MuHear			Women's Tops	Womenswear & Underwear	11009.64	566	1233.26	1130.43	4	72	208	4.4	local_shop
+7496303475444582452	CALDO RACHAN		CALDORACHAN INC	Women's Tops	Womenswear & Underwear	11006.05	1216	129.76	121.49	560	111	289	4.3	local_shop
+8656420871402263515	KnitVibe Mode			Women's Tops	Womenswear & Underwear	10997.85	482	1432.97	1562.07	24	7	6	4.7	local_shop
+8647226858999812488	NovaChic			Women's Tops	Womenswear & Underwear	10985.54	986	6.3	-1.69	24	33	54	4.1	local_shop
+7494893919574197462	Graphic Cotton Club			Women's Tops	Womenswear & Underwear	10969.7	562	0	0	2	107	438	4.4	local_shop
+7494830278932793036	CozyKin AiryVeil			Women's Tops	Womenswear & Underwear	10967.2	431	9281.69	7083.33	3	9	17	3.5	local_shop
+7494809011254822206	lritings shop			Women's Tops	Womenswear & Underwear	10940.14	404	-44.13	-37.65	2	16	106	4.5	local_shop
+7494888600206083850	FENLUE			Women's Tops	Womenswear & Underwear	10811.46	499	0	0	24	14	192	4.5	local_shop
+7496295430488951391	GreenClothes			Women's Tops	Womenswear & Underwear	10796.33	521	63.86	65.4	351	116	496	4.7	local_shop
+7495889771750853442	ELENAS BOUTIQUE LLC		ELENAS BOUTIQUE LLC	Women's Tops	Womenswear & Underwear	10793	343	18.71	5.54	24	25	365	4.9	local_shop
+7494735002662700373	Moxie Apparel			Women's Tops	Womenswear & Underwear	10693.48	1880	166.98	165.54	192	178	3003	4.6	local_shop
+7494907734058304925	COLI DIGITAL			Women's Tops	Womenswear & Underwear	10648.51	911	0	0	39	54	157	4.8	local_shop
+7494855846369396135	Quiet Tide Breath			Women's Tops	Womenswear & Underwear	10610.77	531	74834.82	6537.5	9	15	1424	4.4	local_shop
+8658280323132723756	Chic VONNA			Women's Tops	Womenswear & Underwear	10569.56	794	0	0	16	9	76	4.3	local_shop
+7495998823177554937	Camouflage Closet		MCKELVEY AMG, LLC	Women's Tops	Womenswear & Underwear	10523.52	925	127.29	138.4	87	107	189	4.8	local_shop
+7494780352353830069	CHUNNUAN			Women's Tops	Womenswear & Underwear	10517.07	811	0	0	17	18	1746	4.4	local_shop
+7495701108843448517	Erjon Troqe		Erjon Troqe	Women's Tops	Womenswear & Underwear	10454.59	525	-30.43	-24.35	1270	187	1519	4.7	local_shop
+7494924874154476896	SOLVIAN MARKET LLC			Women's Tops	Menswear & Underwear	10446.96	798	0	0	34	9	257	4.5	local_shop
+7495143341060294991	River Babe Threads		River Babe Threads	Women's Tops	Womenswear & Underwear	10416.97	376	37.37	48.03	36	35	508	4.9	local_shop
+7495813206308719002	SeeLuNa			Women's Tops	Womenswear & Underwear	10393	356	24.38	19.46	733	3	16	4.7	local_shop
+7494933649204872857	Taveao Select			Men's Tops	Womenswear & Underwear	12631.21	396	0	0	21	45	3890	3.9	local_shop
+8657776448797577377	Millcrane Chic			Women's Tops	Womenswear & Underwear	10347.85	528	32.39	38.95	78	17	30	4.5	local_shop
+7496260196210346313	Kerfuffle Crew			Women's Tops	Home Supplies	10319.87	866	6.08	6	76	96	169	4.9	local_shop
+7494675190596666850	Good Folks Tees			Women's Tops	Menswear & Underwear	10286.25	1630	303.07	247.55	5	94	682	4.7	local_shop
+7494981365557331856	AOTbulechoing			Women's Tops	Womenswear & Underwear	10241	339	0	0	2	12	31	4.7	local_shop
+7494954903594633188	Zotii			Women's Tops	Womenswear & Underwear	10235.32	463	0	0	20	13	1	3.6	local_shop
+7494718719296374717	Sage Prairie			Men's Tops	Menswear & Underwear	13090	295	425.11	417.54	2	1	105	4	local_shop
+8656811617876021969	VibeChic Fit			Women's Tops	Womenswear & Underwear	10214.91	995	0	0	76	21	238	3.5	local_shop
+7494964003800450849	WildFlux			Women's Tops	Womenswear & Underwear	10179.03	248	0	0	2	9	21	4.1	local_shop
+8652615240323404401	shicbeauty and luxe			Women's Tops	Womenswear & Underwear	10138.6	445	204.07	168.07	14	9	37	4.6	local_shop
+8657790775771238944	StyleFleet			Women's Tops	Womenswear & Underwear	10133.14	657	0	0	3	30	56	4	local_shop
+8657503957719290477	Chic HL			Women's Tops	Womenswear & Underwear	10122.96	419	2069.61	3123.08	10	8	349	3.7	local_shop
+7496231652018456696	Leaf.tee House		Cody Cassady	Women's Tops	Womenswear & Underwear	10105.63	630	-42.18	-21.54	207	99	196	4.8	local_shop
+7495103542958590322	MVP Tee Shop		MVP Tee Shop	Women's Tops	Womenswear & Underwear	10082.69	661	-41.04	-39.36	547	33	52	4.9	local_shop
+7496162872567761214	FaithThread		MINISTERIO ABRIENDO BRECHAS INC	Women's Tops	Womenswear & Underwear	10081.94	936	-58.43	-49.89	766	124	193	4.9	local_shop
+8656340073736540809	Take me			Women's Tops	Womenswear & Underwear	10028.07	637	241.4	361.59	28	58	287	4.3	local_shop
+7494676254993122412	Glamoraii			Women's Tops	Womenswear & Underwear	10006.6	257	83288.33	25600	13	2	25	4	local_shop
+7494813836041619055	Flyingmens			Men's Tops	Menswear & Underwear	14015.62	458	-21.56	-15.19	19	11	36	4.3	local_shop
+7494846785782777038	ColorArea			Men's Tops	Menswear & Underwear	13984.45	652	0	0	2	45	124	4.3	local_shop
+7494769387912595240	KELUX			Men's Tops	Menswear & Underwear	13961.6	866	968.63	197.59	21	24	183	4.1	local_shop
+7495969136392178465	TrenzShirts		TrenzShirts	Men's Tops	Menswear & Underwear	13910.84	654	-62.69	-55.39	2963	44	853	4.7	local_shop
+7494793566684284171	Auchi			Men's Tops	Menswear & Underwear	13804.4	296	19.35	17.46	24	6	5	4.8	local_shop
+7494794196444021766	MaeldDyen Studio			Men's Tops	Menswear & Underwear	13759.49	465	42249.92	46400	9	11	30	3.6	local_shop
+7496095681937705078	Faith Link		Faith Link	Men's Tops	Menswear & Underwear	13702.8	270	688.42	743.75	17	6	9	4.6	local_shop
+7495148950526724703	Bxactiv		Bxactiv	Men's Tops	Menswear & Underwear	13688.08	456	-24.24	-5.98	175	18	20	4.9	local_shop
+7494769613416007185	OLA Breeze			Men's Tops	Menswear & Underwear	13638.27	687	384.57	128.24	31	46	247	4.3	local_shop
+7494740737153271706	SoftCream Clothing Store			Men's Tops	Menswear & Underwear	13561.29	1507	-45.06	-34.71	97	56	959	4.3	local_shop
+8657395612952727882	Dark Tide			Men's Tops	Menswear & Underwear	13553.75	677	0	0	2	9	447	3.7	local_shop
+7495820015977663465	Designs By CBA		Carte Blanche Apparel inc	Men's Tops	Menswear & Underwear	13551.8	884	32.54	55.36	981	36	69	4.7	local_shop
+8656359566238060792	LMC Men Clothing			Men's Tops	Menswear & Underwear	13521.16	890	-29.54	-31.75	132	29	238	3.8	local_shop
+7495022551150987668	Old South Apparel		J. Tyler Enterprises	Men's Tops	Luggage & Bags	13516.82	362	-37.39	-46.45	135	84	339	4.9	local_shop
+7494854059305960627	Vortexly Tees			Men's Tops	Menswear & Underwear	13511.64	2824	0	0	34	265	2870	4.7	local_shop
+7495190611281676636	Southern Marsh Collection		Southern Marsh 21, LLC	Men's Tops	Menswear & Underwear	13308	247	207.42	171.43	1	111	1440	4.8	local_shop
+8654874439415730852	Swish Elite Fibres			Men's Tops	Menswear & Underwear	13209.96	601	0	0	3	45	163	4.2	local_shop
+7494691243226400554	ZeroHustle Tees			Men's Tops	Menswear & Underwear	13175.93	2184	393	544.25	105	220	4174	4.8	local_shop
+7496045379213363517	Legacy Co.			Men's Tops	Menswear & Underwear	13092.56	592	202.7	230.73	133	205	1039	4.8	local_shop
+7494145029159159582	Pennoe			Men's Tops	Menswear & Underwear	13050.64	621	124191.81	62000	33	17	245	4.7	local_shop
+7494600825960171225	ClaireAlan			Men's Tops	Menswear & Underwear	12950.35	2043	159.78	82.9	27	300	997	4.1	local_shop
+7494925288892237417	Field&Thread			Men's Tops	Menswear & Underwear	12928.24	495	0	0	13	38	87	3.8	local_shop
+8647465560522593206	Top Perform Fashion			Men's Tops	Menswear & Underwear	12842.23	402	0	0	25	8	36	4.2	local_shop
+7495221993002404544	LANDCO OUTDOORS		LANDCO Outdoors LLC	Men's Tops	Menswear & Underwear	12828.1	188	99.24	102.15	18	10	215	4.9	local_shop
+7494835902962173021	ENNO SSHOP			Men's Tops	Menswear & Underwear	12615.17	1724	90.41	64.98	16	79	1057	4.5	local_shop
+7494718285052740848	Endao Apex			Men's Tops	Menswear & Underwear	12598.3	338	629.49	686.05	26	12	204	4.5	local_shop
+7494568047277016466	Jing Center Trade			Men's Tops	Menswear & Underwear	12415.17	890	381.59	340.59	54	151	718	4.6	local_shop
+7494645465473713410	ZJ Bazaar			Men's Tops	Menswear & Underwear	12409.2	914	7.99	11.6	29	24	70	4.3	local_shop
+7494568599849042973	Hokage Art Hub 8908.			Men's Tops	Menswear & Underwear	12408.66	532	165.47	154.55	35	114	218	4.8	local_shop
+7494660520583399156	houwenyann-shop			Men's Tops	Menswear & Underwear	12282.36	1493	3277.24	2771.15	87	23	48	4.6	local_shop
+7494853677415237186	StreetBullMenWear			Men's Tops	Menswear & Underwear	12146.11	623	0	0	21	11	63	3.8	local_shop
+7494573514370155962	Mono Wear			Men's Tops	Menswear & Underwear	12103.46	249	343.73	126.36	84	13	364	4	local_shop
+7494896899288041002	ROCKLEGACY			Men's Tops	Menswear & Underwear	12102.96	763	327.79	346.2	26	41	211	4.5	local_shop
+7494597713286038759	StrideM			Men's Tops	Menswear & Underwear	11946.49	554	-26.88	-49.91	350	65	309	4.3	local_shop
+7494769300981711944	Line Goods			Men's Tops	Menswear & Underwear	11945.84	906	8740.26	2731.25	30	96	497	4.5	local_shop
+7494179297420281652	CuffVibe			Men's Tops	Menswear & Underwear	11838.25	1124	-10.31	11.73	361	133	567	4.4	local_shop
+7494769230092797537	LazyFish			Men's Tops	Menswear & Underwear	11785.02	754	0	0	12	13	413	4.1	local_shop
+7494730187863459598	Street Mx			Men's Tops	Menswear & Underwear	11706.26	674	2085.96	823.29	1	12	335	4.2	local_shop
+7495871006703389639	Frawleydesigns		Frawleydesigns	Men's Tops	Menswear & Underwear	11630.01	593	-51.56	-45.84	1072	106	462	4.7	local_shop
+7494253639672235626	Street Fade Appareal 44			Men's Tops	Menswear & Underwear	11627.88	473	249.13	275.4	1	50	202	4.7	local_shop
+7494612065754317958	KOEN SHOP			Men's Tops	Menswear & Underwear	11620	235	2134.7	351.92	1	18	153	4.6	local_shop
+7494780700534933316	Muji Clothing			Men's Tops	Menswear & Underwear	11529.28	1634	72.96	43.71	72	129	425	4.1	local_shop
+8658567552227644030	SORVIN WEAR			Men's Tops	Menswear & Underwear	11511.7	572	0	0	2	59	294	3.5	local_shop
+7494675950412793444	Lino Clothing			Men's Tops	Menswear & Underwear	11506	241	865.25	151.04	10	24	439	4.4	local_shop
+8655906649351295346	QA Men Clothing			Men's Tops	Menswear & Underwear	11432.17	467	6925.24	4570	12	8	816	4.2	local_shop
+7494967887608841361	Fancy That Hill			Men's Tops	Menswear & Underwear	11410	112	5605	5500	4	2	57	4.1	local_shop
+7494235440712156638	TeeShirt-Store			Men's Tops	Menswear & Underwear	11244.69	474	21.96	21.23	10	95	212	4.7	local_shop
+7494612194352203082	El Paso Football Gear			Men's Tops	Menswear & Underwear	11221.41	733	-27.54	-30.52	43	136	834	4.5	local_shop
+7496186889852389377	Melcissa Clothing			Men's Tops	Menswear & Underwear	11130.75	884	171.51	152.57	5	152	859	4.6	local_shop
+7494735146432759291	IgniteVibe Tees			Men's Tops	Menswear & Underwear	11101.01	1859	250.57	288.1	60	242	2654	4.6	local_shop
+8661539375337673508	MEN VibeCove			Men's Tops	Menswear & Underwear	11097.36	780	0	0	6	52	173	3.8	local_shop
+7494789890206762796	Dark Rose Anime Studio			Men's Tops	Menswear & Underwear	11061.67	1246	15.8	14.94	36	136	242	4.6	local_shop
+7495953398129527074	Baby Gang Store			Men's Tops	Menswear & Underwear	11012.53	491	715.08	792.73	7	99	182	4.5	local_shop
+7495277333947845092	Rogue Style		Fam collections LTD	Men's Tops	Menswear & Underwear	10848.16	755	-40.44	-32.95	555	31	62	4.5	local_shop
+7494671642097386834	Pink Banana Clothing			Men's Tops	Menswear & Underwear	10829.28	958	168.72	182.6	61	53	86	4.4	local_shop
+8661521723109380839	YG LUMIN Men			Men's Tops	Menswear & Underwear	10820.38	916	0	0	13	40	148	3.8	local_shop
+8654790968531981065	CleanUrbanTide			Men's Tops	Menswear & Underwear	10810.11	618	0	0	21	22	154	4.5	local_shop
+7496223042950432806	Soulsborne Style		Kamilah Walker	Men's Tops	Menswear & Underwear	10802.52	555	99.71	98.21	66	60	157	4.7	local_shop
+7494821035213882962	Premium POD Men's Wear			Men's Tops	Menswear & Underwear	10755.22	716	19.46	6.55	55	58	1958	4.4	local_shop
+8657843846757257854	Fashion-Jaxter Men			Men's Tops	Menswear & Underwear	10734.66	527	921.47	975.51	3	42	328	3.6	local_shop
+8658906312800899310	Sencove			Men's Tops	Menswear & Underwear	10664.67	749	162.41	84.94	4	46	264	4.1	local_shop
+8657152926808117589	Ridge Apparel Men			Men's Tops	Menswear & Underwear	10650.17	425	-6.12	-19.35	18	56	577	3.5	local_shop
+8658530307208483073	Simple Cothing			Men's Tops	Menswear & Underwear	10646.56	975	0	0	14	69	343	4	local_shop
+8656203946669805607	Prime View			Men's Tops	Menswear & Underwear	10637.27	442	538.89	784	24	70	475	3.7	local_shop
+7494870276272588268	TeePulse.			Men's Tops	Menswear & Underwear	10546.07	393	10570.92	2211.76	8	17	346	4.3	local_shop
+7494613133380716371	Lume Men			Men's Tops	Menswear & Underwear	10493.26	591	-40.79	-57.17	139	34	509	4.1	local_shop
+7494807143952582538	Plain Crest			Men's Tops	Menswear & Underwear	10491.43	803	3037.39	2988.46	7	35	164	3.8	local_shop
+7494660708548773676	Raw Vibe Tees			Men's Tops	Menswear & Underwear	10434.51	1403	93.4	118.88	89	74	170	4.5	local_shop
+7495944512914294935	Playboy Official	Playboy Official	Sunny Cusco. DBA playboy studios	Men's Tops	Menswear & Underwear	10302.75	223	379.91	643.33	532	56	456	4.5	local_shop
+7494844633307841996	Frontier Men			Men's Tops	Menswear & Underwear	10238.6	676	1101.02	1472.09	43	33	206	4	local_shop
+7494469477740021189	StarNovaCollectiveUS			Men's Tops	Menswear & Underwear	10120.2	436	0	0	4	15	1	4.7	local_shop
+7495983282323818759	Music-80s		CHOICEONE STAFFING SOLUTIONS, INC	Men's Tops	Menswear & Underwear	10117.17	410	177.06	161.15	48	53	82	4.7	local_shop
+8656314781968929128	Yellow Mango Clothing			Men's Tops	Menswear & Underwear	10066.08	530	-22.11	-27.89	91	18	6	4.2	local_shop
+7494721338382255480	Fiber Drift			Men's Tops	Menswear & Underwear	10037.89	176	1315.78	166.67	9	13	111	4.7	local_shop
+7496036453884922840	ANIME ROYA		BRENDA L CONEJO PENA LLC	Men's Tops	Menswear & Underwear	10026.9	272	80.44	39.49	20	68	569	4.7	local_shop
+7496174835242732515	E4Trading		E4Trading	Trading Cards & Accessories	Collectibles	19667	2582	-76.81	-37.78	20	27	4	5	local_shop
+7494193679093171659	poke29		poke29	Trading Cards & Accessories	Collectibles	19654	58	1565.59	205.26	1	4	5	4.9	local_shop
+7495158035429952486	Card Shop LIve		Card Shop Live Inc	Trading Cards & Accessories	Collectibles	19487.26	461	-90.1	-73.7	5	23	33	4.9	local_shop
+7494336083515770779	Rural Rips			Trading Cards & Accessories	Collectibles	19473.76	754	32.48	30.9	1	34	7	5	local_shop
+7495473568292309372	VividCollectibles		VividCollectibles	Trading Cards & Accessories	Collectibles	19416.96	655	-5.17	8.09	3	65	12	5	local_shop
+7495802644405324326	PokeCardHouse		PokeCardHouse LLC	Trading Cards & Accessories	Collectibles	19313.74	733	9.75	30.2	137	62	121	4.9	local_shop
+7495174584508386094	Yrvin Collects LLC		Yrvin Collects LLC	Trading Cards & Accessories	Collectibles	19312.11	805	-56.71	-56.58	20	52	77	5	local_shop
+7495173217883359612	Ballers Bank Slab House		Optic group LLC	Trading Cards & Accessories	Collectibles	19278.32	579	-51.41	-46.09	25	71	311	4.8	local_shop
+7494362732422464957	Blacklist Breaks			Trading Cards & Accessories	Collectibles	19273.14	1497	-92.4	-53.47	2	106	23	4.9	local_shop
+7494224334739703611	Dannycollectz			Trading Cards & Accessories	Collectibles	19250	77	2429.57	196.15	1	1	5	4.5	local_shop
+7494843534999258300	Gamer's Choice TCG			Trading Cards & Accessories	Collectibles	19231	4648	-54.1	-49.24	1	12	4	4.9	local_shop
+7494858949834278885	Mint Breaks LLC			Trading Cards & Accessories	Collectibles	19102	1291	0	0	1	46	5	4.9	local_shop
+7494687603182503835	Pokè Shop Stop			Trading Cards & Accessories	Collectibles	19095.37	363	63.16	38.55	4	25	30	4.9	local_shop
+7494963605248510622	Local Card Shop		Sanko Investments LLC	Trading Cards & Accessories	Collectibles	19067.13	867	-38.93	-15.58	4	4	1	4.9	local_shop
+7494688544781665863	Dee's Poke Shop			Trading Cards & Accessories	Collectibles	18989.96	1246	-3.73	-5.25	1	4	10	4.8	local_shop
+7495167727551547537	Jollytcg		Jollytcg	Trading Cards & Accessories	Collectibles	18728	386	-14.13	-28.52	1	45	18	4.9	local_shop
+7494445841256645930	IronSleeveTCG			Trading Cards & Accessories	Collectibles	18708.41	522	75.97	26.39	3	30	39	4.6	local_shop
+7495501630840342771	Poke Elite Shop		Poke Elite Shop	Trading Cards & Accessories	Collectibles	18602.77	905	-32.01	-22.45	1	31	29	5	local_shop
+7496146215813548735	VeeFriends		VEE FRIENDS HOLDINGS INC	Trading Cards & Accessories	Collectibles	18486.95	296	191.93	248.24	99	33	65	5	local_shop
+7496101908394182996	JRips			Trading Cards & Accessories	Collectibles	18450	205	74.72	60.16	2	1	6	4.6	local_shop
+7494226383552153288	Lucky's Sports Cards			Trading Cards & Accessories	Collectibles	18292.96	940	6.68	7.06	1	26	25	5	local_shop
+7495384236323736413	Historic Autographs		Historic Autograph LLC	Trading Cards & Accessories	Collectibles	18238.65	463	-26.78	-11.13	54	44	85	4.9	local_shop
+7495341134576585404	TCG KENJI		TCG KENJI	Trading Cards & Accessories	Collectibles	18116.41	477	27.79	10.42	7	56	46	4.9	local_shop
+7495737500576680723	Ultima Supply Inc.		ULTIMA SUPPLY INC	Trading Cards & Accessories	Collectibles	17952.13	261	-23.24	-22.78	13	55	132	4.8	local_shop
+7495387134620306422	NCBREAKS		NCBREAKS	Trading Cards & Accessories	Collectibles	17910.5	308	32.36	29.41	17	55	79	4.9	local_shop
+7495296363285941073	Milk&WilkBreaks		Milk&WilkBreaks	Trading Cards & Accessories	Collectibles	17885.46	759	-4.42	-4.77	33	42	78	5	local_shop
+7496134031995669257	Iceman1347		Iceman1347	Trading Cards & Accessories	Collectibles	17816.23	1435	-11.15	35.89	27	49	44	4.9	local_shop
+7495995719478971290	TCG Ultra		TCG Ultra	Trading Cards & Accessories	Collectibles	17653.44	283	405.72	396.49	41	16	45	4.9	local_shop
+7494194795605296905	Cincinnati golf breaker			Trading Cards & Accessories	Collectibles	17652	259	1484.56	22.17	1	11	26	4.9	local_shop
+7495049542466898640	4Kjohnny		4Kjohnny	Trading Cards & Accessories	Collectibles	17630.77	879	0	0	14	24	12	5	local_shop
+7494882719719328155	NJ Card Breaks		War Room Consulting	Trading Cards & Accessories	Collectibles	17568	150	-21.25	20	20	39	154	4.9	local_shop
+7496004904065469275	alolanrips		Alolan Friends LLC	Trading Cards & Accessories	Collectibles	17410.14	1382	4.9	7.21	14	47	38	5	local_shop
+7495342107618740457	History Hangout		History Hangout	Trading Cards & Accessories	Collectibles	17406.31	389	5.6	12.75	6	67	43	5	local_shop
+7494638067516606237	The Card Heroes			Trading Cards & Accessories	Collectibles	17400	174	-42.19	-42.19	0	1	12	5	local_shop
+7495481072256256576	Northwest Card Company		NW Card Company	Trading Cards & Accessories	Collectibles	17396.55	1188	0	0	1	13	9	4.9	local_shop
+7496248140346985033	Escobar’s Breaks			Trading Cards & Accessories	Collectibles	17396	403	49.5	-10.24	1	10	3	5	local_shop
+7495128937729657236	Ultra PRO International	Ultra PRO International	Ultra Pro International LLC	Trading Cards & Accessories	Collectibles	17369.81	1059	96.21	132.24	554	102	453	4.8	local_shop
+7494977846439152408	Cold collector		PlayLive LLC	Trading Cards & Accessories	Collectibles	17357.88	842	97.48	694.34	1	131	16	4.9	local_shop
+7494941111445718996	THEBUNKER			Trading Cards & Accessories	Collectibles	17344.17	348	0	0	1	61	13	5	local_shop
+7495408284470708687	The Gathering House		Joyf Media Inc	Trading Cards & Accessories	Collectibles	17304.4	227	0.11	110.19	27	47	173	4.9	local_shop
+7495858692811688926	Mythical Mart TCG		Mythical Mart TCG	Trading Cards & Accessories	Collectibles	17183.45	1279	-9.02	-5.61	36	80	97	4.8	local_shop
+7495902625369655951	Gas.Baseball		GT Exporters II LLC	Trading Cards & Accessories	Collectibles	17146.5	468	-73.33	-32.56	1	23	2	5	local_shop
+7496272109509577083	Digit Down Breaks			Trading Cards & Accessories	Collectibles	17084.5	168	-32.02	16.67	1	4	7	5	local_shop
+7494382024159233933	Rapid Rips 616			Trading Cards & Accessories	Collectibles	16947.97	1696	11.08	11.07	1	2	5	5	local_shop
+7494469347593127419	Coastal Cards DTSP			Trading Cards & Accessories	Collectibles	16894	252	-51.36	-59.62	4	19	53	4.9	local_shop
+7494096644028335888	Shiny Cardboard Co.			Trading Cards & Accessories	Collectibles	16838.8	295	1499.32	742.86	1	9	1	5	local_shop
+7495342606901480306	T2XTrading		T2XTrading	Trading Cards & Accessories	Collectibles	16835	68	-69.61	-6.85	14	7	10	4.7	local_shop
+7495760946899683969	RedGroupShopp		RedGroupShopp	Trading Cards & Accessories	Collectibles	16745.17	2339	-42.98	-48.8	18	29	7	4.9	local_shop
+7494936054843147887	Rowenleaf TCG			Trading Cards & Accessories	Collectibles	16720	2090	31.81	51.34	1	1	3	5	local_shop
+7495866558298949648	TCG Cards Collectible		Rose Grading LLC	Trading Cards & Accessories	Collectibles	16675.25	753	-31.62	-35.59	13	32	44	5	local_shop
+7494777450508027673	peakpullstcg			Trading Cards & Accessories	Collectibles	16663.13	783	0	0	1	17	17	5	local_shop
+7495302910936647859	Smyrna Everything Sports Cards			Trading Cards & Accessories	Collectibles	16570.37	2546	-12.77	-24.16	1	18	12	5	local_shop
+7494855183558477387	Surp Ripz			Trading Cards & Accessories	Collectibles	16509.28	106	555.19	360.87	1	6	11	4.5	local_shop
+7494767912558822739	Pokemon Warriorz			Trading Cards & Accessories	Collectibles	16466	320	482.88	1085.19	4	19	24	4.5	local_shop
+7496071665081027494	PapaGBreakz		PapaGBreakz	Trading Cards & Accessories	Collectibles	16368	518	14.35	7.02	1	8	6	5	local_shop
+7495272943064090765	B&D Breakers		Correia Pierce Inc.	Trading Cards & Accessories	Collectibles	16309.64	1297	-34.18	-33.59	1	26	1	5	local_shop
+7494683745078773401	Btown3			Trading Cards & Accessories	Collectibles	16291	671	0	0	1	29	2	5	local_shop
+7494955846036981752	Kadri Collectibles			Trading Cards & Accessories	Collectibles	16265	1078	0	0	1	12	12	5	local_shop
+7495708106997664140	Chelito’s Collectibles		Chelito’s Collectibles	Trading Cards & Accessories	Collectibles	16216.68	208	-0.1	0	5	21	20	4.9	local_shop
+7494502015146886642	VT Cardz			Trading Cards & Accessories	Collectibles	16145	439	12.89	24.36	0	6	4	4.9	local_shop
+7494238437850055764	GIOVANNI'S GEMS			Trading Cards & Accessories	Collectibles	16132	2381	-29.76	37.95	2	22	5	4.8	local_shop
+7495657273287150247	Fore Aces Breaks		Fore Aces	Trading Cards & Accessories	Collectibles	16115	109	-58.31	-60.36	10	2	82	4.9	local_shop
+7495186895998978727	A&A Sports Cards		A&A Sports Cards	Trading Cards & Accessories	Collectibles	15961.69	632	-51.97	-40.66	13	46	52	4.9	local_shop
+7495041773705005151	Ultimateripz		Ultimateripz	Trading Cards & Accessories	Collectibles	15889.67	1390	35.6	58.86	18	81	3	4.9	local_shop
+7495097140828670408	LinageTCG		Linage LLC	Trading Cards & Accessories	Collectibles	15855	263	-6.65	-30.42	58	62	1700	4.9	local_shop
+7495310767587298065	Phils Breaks		Phils Breaks	Trading Cards & Accessories	Collectibles	15805.33	374	-33.61	-37.04	1	10	11	4.9	local_shop
+7495150704505620636	Poke fan hideaway		Poke fan hideaway	Trading Cards & Accessories	Collectibles	15787.99	3671	136.26	486.42	16	64	7	5	local_shop
+7495619792770861611	BWRSPORTSRIPZ		BWRSPORTSRIPZ	Trading Cards & Accessories	Collectibles	15779.3	317	252.27	25.79	1	5	9	5	local_shop
+7496067050127395409	Mr.PokePocket		Mr.PokePocket	Trading Cards & Accessories	Collectibles	15597	3084	12.93	21.13	35	198	222	4.9	local_shop
+7495511023108065904	Binkysportscards		Binky Breaks	Trading Cards & Accessories	Collectibles	15546.31	702	-12.92	-16.23	7	17	5	4.9	local_shop
+7496244611194194484	RedeemedGacha		RedeemedGacha	Trading Cards & Accessories	Collectibles	15539.31	398	26.46	16.03	10	34	78	5	local_shop
+7495803047782091624	Packaged Heat		PokeStop Card Company	Trading Cards & Accessories	Collectibles	15521.65	2015	-30.71	-5.09	78	29	78	4.9	local_shop
+7495505289295334368	SavsSavageRipsTCG		SavsSavageRipsTCG	Trading Cards & Accessories	Collectibles	15519.4	731	51.22	267.34	4	24	22	5	local_shop
+7496142625607944895	MAADpulls - Shop		MAADpulls - Shop	Trading Cards & Accessories	Collectibles	15513.98	545	-24.92	-14.44	2	34	37	4.7	local_shop
+7495926767014676821	Real & Raw Sports			Trading Cards & Accessories	Collectibles	15450	309	108.78	108.78	1	1	5	4.9	local_shop
+7494417496981013667	OTBREAKS			Trading Cards & Accessories	Collectibles	15326	1921	272.17	270.85	1	10	6	4.8	local_shop
+7495067902629939752	SecondCityTcg		Secondcitytcg	Trading Cards & Accessories	Collectibles	15212.96	182	934.21	14.47	11	12	16	5	local_shop
+7494348477971990345	Cardwow			Trading Cards & Accessories	Collectibles	15189.29	568	-67.15	-57.03	24	72	99	4.9	local_shop
+7494622904720197580	TcgMoose LLC			Trading Cards & Accessories	Collectibles	15085.35	680	-61.26	-34.36	2	40	38	4.9	local_shop
+7494396777724413346	The Plugs Collectibles			Trading Cards & Accessories	Collectibles	15052.98	238	-15.78	-29.38	1	9	3	4.9	local_shop
+7495683217066330313	Finn Trading Cards		Finn Trading Cards and Collectibles, LLC	Trading Cards & Accessories	Collectibles	15001.98	433	147.84	409.41	1	29	35	5	local_shop
+7495369957793958500	Jawz Breaks		Jawz Breaks LLC	Trading Cards & Accessories	Collectibles	14995.34	218	110.88	74.4	1	11	1	5	local_shop
+7494780544627804067	PacificDeals			Trading Cards & Accessories	Collectibles	14779.97	617	130.94	578.02	3	9	16	4.6	local_shop
+7495543385032919115	RADRIPSLLC		RADRIPS LLC	Trading Cards & Accessories	Collectibles	14770.74	752	71.25	151.51	1	19	38	4.9	local_shop
+7494796752905733817	iDistroSlabs			Trading Cards & Accessories	Collectibles	14760	303	45.53	3.77	1	4	16	4.8	local_shop
+7494218276472063555	Poke Rip Factory			Trading Cards & Accessories	Collectibles	14490	154	-30.45	-28.7	1	12	28	5	local_shop
+7495203066300107155	Yooper Breaks		Yooper Breaks	Trading Cards & Accessories	Collectibles	14441.5	906	127.87	1.46	1	22	1	5	local_shop
+7495657675347037044	Poke Stash		Poke Stash	Trading Cards & Accessories	Collectibles	14379	4091	0	0	1	13	1	4.9	local_shop
+7495674497066109485	Turbo TCG		Turbo TCG	Trading Cards & Accessories	Collectibles	14256.56	607	-59.14	-24.97	58	91	58	4.9	local_shop
+7495530450003200635	TDTotalLLC		TD Total Wellness LLC	Trading Cards & Accessories	Collectibles	14235.37	842	22.06	42.23	3	28	8	5	local_shop
+7495530154194471790	Sports Cards Grading		Sports Cards Grading LLC	Trading Cards & Accessories	Collectibles	14223.43	1264	-0.81	25.9	425	109	518	4.9	local_shop
+7495162796273338522	Artemis Tavern		Artemis Tavern	Trading Cards & Accessories	Collectibles	14180.19	474	73.92	68.09	27	48	106	4.9	local_shop
+7495839723150018730	bignickd			Trading Cards & Accessories	Collectibles	14162.89	226	-57.28	-33.92	1	14	9	5	local_shop
+7495052811734649459	Mr.Pokelove		Mr.Pokelove	Trading Cards & Accessories	Fashion Accessories	14137.29	328	45.66	64	1	26	33	4.9	local_shop
+7494786727378650998	HoloTurn			Trading Cards & Accessories	Collectibles	14132.95	1232	35.87	47.19	5	17	19	4.8	local_shop
+7494176339724240710	Vital Card			Trading Cards & Accessories	Collectibles	14101.74	329	-51.34	-54.5	9	54	73	5	local_shop
+7495003350794930233	c9Breaks		c9Breaks	Trading Cards & Accessories	Collectibles	14057	564	16.65	94.48	1	21	1	5	local_shop
+7494228082799183252	Secret Rare TCG			Trading Cards & Accessories	Collectibles	14030.01	671	35.99	40.97	4	46	18	5	local_shop
+7494580652176213532	Zayah's Burning 🔥Deals			Trading Cards & Accessories	Collectibles	13994.46	423	75.59	302.86	2	9	6	5	local_shop
+7494115443645646155	PokeZuno		POKEZUNO	Trading Cards & Accessories	Collectibles	13899	360	3.32	-1.1	1	6	6	4.9	local_shop
+7496190695468206150	Wacky-Monkey-Breaks		Wacky-Monkey-Breaks	Trading Cards & Accessories	Collectibles	13883.5	432	-44.7	-31.32	1	3	8	5	local_shop
+7495296002594540105	FRSH RIPS		FRSH RIPS	Trading Cards & Accessories	Collectibles	13692.36	620	59.98	48.68	57	28	28	4.1	local_shop
+7494891904579832075	PopsBreaks		Pops Sports Cards LLC	Trading Cards & Accessories	Collectibles	13644.79	495	-81.37	-79.85	33	7	14	4.9	local_shop
+7496189696842369311	Riverside breaks		Riverside breaks	Trading Cards & Accessories	Collectibles	13582.6	813	-54.07	23.37	4	25	7	4.9	local_shop
+7494947397570561844	843 Rips			Trading Cards & Accessories	Collectibles	13477	1218	0	0	1	18	2	5	local_shop
+7495995229863316141	Alex tesoros			Trading Cards & Accessories	Collectibles	13449	882	-27.65	-53.7	1	15	1	5	local_shop
+7495032734494395298	PokeGuyKen		Ken's Card Shop	Trading Cards & Accessories	Collectibles	13443.18	906	19.43	235.56	25	21	18	4.9	local_shop
+7495094670672300867	Roll4Rips		Roll4Rips	Trading Cards & Accessories	Collectibles	13376.01	1480	39.7	114.18	10	30	8	4.9	local_shop
+7495592996148054789	wdc.breaks		WDC CARDS LLC	Trading Cards & Accessories	Collectibles	13340	172	61.11	120.51	1	4	4	4.7	local_shop
+7494384376992794353	ChaseKingsWV			Trading Cards & Accessories	Collectibles	13155	682	-1.1	-36.08	1	33	9	5	local_shop
+7495368852427934250	J's CardShop		JYR Consulting	Trading Cards & Accessories	Collectibles	13105.95	1209	11.8	73.71	15	25	20	4.8	local_shop
+7494648539746961003	CardFuel			Trading Cards & Accessories	Collectibles	13065.62	383	-9.12	18.58	4	30	24	5	local_shop
+7494825534211654903	Collectors Grounds			Trading Cards & Accessories	Collectibles	13041.71	488	-8.02	-17.01	1	27	37	5	local_shop
+7495507834975848724	FallzCityRipz		FallzCityRipz	Trading Cards & Accessories	Collectibles	12918.96	1070	-5.79	30.97	4	29	6	4.9	local_shop
+7495639764039142121	Shortprintsociety		BLACK MAMBA HOBBY	Trading Cards & Accessories	Collectibles	12889.99	2295	-68.57	8.72	2	26	6	4.9	local_shop
+7494572492552308160	ScoreSpot			Trading Cards & Accessories	Collectibles	12795.54	733	232.28	169.49	8	14	62	4.8	local_shop
+7494222632556988238	Nodaks Memorabilia			Trading Cards & Accessories	Collectibles	12765	592	0	0	1	9	2	5	local_shop
+7495614586739984789	Deluxe Hobby		Deluxe Hobby	Trading Cards & Accessories	Collectibles	12743.09	461	-23.2	-25.28	2	59	75	5	local_shop
+7494599302652593388	PP7			Trading Cards & Accessories	Collectibles	12721.21	281	-55.61	-67.25	3	40	49	5	local_shop
+7495864070410373507	IncrediPull			Trading Cards & Accessories	Collectibles	12696.02	262	-1.63	43.17	1	51	155	5	local_shop
+7496121036501518371	Dadndudecollectibles		Dadndudecollectibles	Trading Cards & Accessories	Collectibles	12668	1348	5.39	-12.13	2	55	5	5	local_shop
+7496116062797858863	TCGinzo		TCGinzo	Trading Cards & Accessories	Collectibles	12655	145	-79.88	-68.48	2	5	2	5	local_shop
+7495882150482774961	H&N BREAKERS		H&N BREAKERS	Trading Cards & Accessories	Collectibles	12646	168	-5.09	38.84	1	31	1	5	local_shop
+7496073066307946888	Landfall Outpost		PokeNest TCG	Trading Cards & Accessories	Collectibles	12621.37	753	255.38	240.72	21	53	102	4.9	local_shop
+7495383437797264007	bindrz		bindrz, LLC	Trading Cards & Accessories	Collectibles	12565.6	447	-12.86	0.68	109	5	4	4.9	local_shop
+7495326567351814904	Top Tier Breaks		Top Tier Breaks	Trading Cards & Accessories	Collectibles	12537.37	476	-34.15	-41.09	2	21	13	4.9	local_shop
+7495298683721714208	Rican'sCardShop		Shop In The Know	Trading Cards & Accessories	Collectibles	12514.44	466	-16.56	-2.1	209	34	36	4.9	local_shop
+7494973943404071353	Rapid Rips		Rapid Rips LLC	Trading Cards & Accessories	Collectibles	12457	2707	103.85	101.11	7	4	3	4.7	local_shop
+7496190100919454401	JD's Baseball Breaks		JD's Rips and Hits	Trading Cards & Accessories	Collectibles	12430.32	853	14.92	13.89	4	10	2	4.9	local_shop
+7495604667533658349	PokeBucks		PokeBucks	Trading Cards & Accessories	Collectibles	12366.42	245	-93.47	-88.44	1	26	68	4.9	local_shop
+7494650008593401370	CardSinglesCo			Trading Cards & Accessories	Collectibles	12310	246	-8.39	-7.17	1	11	80	5	local_shop
+7495382234788170663	Main Event Breaks			Trading Cards & Accessories	Collectibles	12305.56	840	-20.54	-30.23	1	6	1	4.9	local_shop
+7494712835902572530	Griff's Rips			Trading Cards & Accessories	Collectibles	12262	410	80.44	259.65	1	34	39	4.9	local_shop
+7494720035482862950	Dr Js Magic Lab			Trading Cards & Accessories	Collectibles	12232	811	1069.41	687.38	6	37	34	5	local_shop
+7496167846575376859	Whalelord, LLC.		Whalelord Card Shop	Trading Cards & Accessories	Collectibles	12179.23	738	330.06	160.78	48	32	21	5	local_shop
+7494153585387406711	Just Jaynie TCG			Trading Cards & Accessories	Collectibles	12164.04	980	-48	-53.27	2	30	44	5	local_shop
+7494804861574154023	PokeBallSquad Shop			Trading Cards & Accessories	Collectibles	12151.3	341	1925.22	11266.67	2	42	127	4.8	local_shop
+7496154191828322309	Fettscardcantina1			Trading Cards & Accessories	Collectibles	12133	588	-10.05	15.07	3	23	9	5	local_shop
+7494474937789809819	TheTrainersGallery			Trading Cards & Accessories	Collectibles	12125	434	-74.22	-75.1	1	2	11	4.9	local_shop
+7495302463747295729	IKnowAGuy Collectibles		IKnowAGuy Collectibles	Trading Cards & Accessories	Collectibles	12053	480	209.61	2.13	1	16	10	5	local_shop
+7496087253629045156	Big Fish Collects			Trading Cards & Accessories	Collectibles	12036.66	917	188.56	207.72	1	34	10	5	local_shop
+7496249862701746681	Flex Vault Cards		Flex Vault Cards	Trading Cards & Accessories	Collectibles	11935.23	1191	7.16	4.93	5	32	26	4.9	local_shop
+7494966666009086497	PullNBangrz		PullNBangrz.com	Trading Cards & Accessories	Collectibles	11832.9	1001	-49.07	-28.75	140	59	122	4.9	local_shop
+7494910558510745384	Card Reliquary			Trading Cards & Accessories	Collectibles	11815.38	996	0	0	3	17	37	4.9	local_shop
+7495963489293338962	Yoi Vita Collectibles		Yoi.Vita	Trading Cards & Accessories	Collectibles	11750.44	1184	31.62	73.1	2	35	88	4.9	local_shop
+7494407495265649910	Elite Sports Breaks 2.0			Trading Cards & Accessories	Collectibles	11720	822	130122.22	9033.33	3	5	4	4.8	local_shop
+7495452765112732476	One Karp Cards		One Karp Cards	Trading Cards & Accessories	Collectibles	11670.87	113	135.62	63.77	1	13	28	5	local_shop
+7496087053014960522	Countdown City Sportscards		Countdown City Sportscards	Trading Cards & Accessories	Collectibles	11601.82	707	-26.58	33.9	1	21	5	5	local_shop
+7494222430208558272	SnagTCG			Trading Cards & Accessories	Collectibles	11543.95	548	-49.14	-9.42	4	39	34	5	local_shop
+7495987913847049013	TCG.Legends		Devastational Services	Trading Cards & Accessories	Collectibles	11515.07	359	-47.78	-17.85	7	20	27	4.9	local_shop
+7494788701682304720	Immaculate Cards			Trading Cards & Accessories	Collectibles	11456.25	558	84.49	14.81	0	45	64	4.9	local_shop
+7495528616243726785	RipnShipTCG		Canvassing Kings LLC	Trading Cards & Accessories	Collectibles	11400	348	-7.63	-37.07	1	2	1	5	local_shop
+7495918342012700785	CannoliCollects		CannoliCollects	Trading Cards & Accessories	Collectibles	11360.4	175	-37.47	-22.22	24	30	39	5	local_shop
+7494895745896777403	PokeMike91			Trading Cards & Accessories	Collectibles	11321.39	155	-78.19	-38.98	0	13	36	5	local_shop
+7496181636533094787	Rip-N-Wrap Alt		Rip-N-Wrap Alt	Trading Cards & Accessories	Collectibles	11247.01	456	549.33	307.14	3	15	11	5	local_shop
+7496273868557028000	Myth Market		Myth Market	Trading Cards & Accessories	Collectibles	11242.32	579	14.77	103.87	5	36	38	4.9	local_shop
+7494702218749183837	DYWorld Card			Trading Cards & Accessories	Collectibles	11209.25	948	5263.28	8518.18	14	15	178	4.6	local_shop
+7494240258574157046	JPCARDBREAKSLLC			Trading Cards & Accessories	Collectibles	11187.99	475	187.76	40.12	1	4	1	5	local_shop
+7494357182639802250	SouthernBreaks			Trading Cards & Accessories	Collectibles	11175.94	1062	30.46	-6.02	2	22	5	5	local_shop
+7494761549114410578	Berry Juice Rips			Trading Cards & Accessories	Collectibles	11049.2	371	-26.32	18.53	2	23	31	4.6	local_shop
+7494509981684237940	Ball Buddies Shop			Trading Cards & Accessories	Collectibles	11019.4	178	105.72	125.32	121	17	45	4.6	local_shop
+7496244480753436707	SR RIPS		SupremeRips	Trading Cards & Accessories	Collectibles	11012.37	1067	-39.44	20.7	1	9	19	4.7	local_shop
+7495892813304924495	Sports Card Speakeazy		SPORTS CARD SPEAKEASY LLC	Trading Cards & Accessories	Collectibles	10990.8	728	104.14	60.35	1	13	4	4.9	local_shop
+7494711276786975943	The Max Spot			Trading Cards & Accessories	Collectibles	10971	2509	-60.29	-1.84	2	20	33	4.9	local_shop
+7495766969432968080	FireBreaksUSA		Zombie Investment Holdings LLC	Trading Cards & Accessories	Collectibles	10872.52	523	-35.35	-21	1	28	75	4.9	local_shop
+7494407062205007083	Cool Stuff Games			Trading Cards & Accessories	Collectibles	10855.7	735	204.85	248.34	0	13	136	4.5	local_shop
+7494103137924449416	JLM DOME BREAKS			Trading Cards & Accessories	Collectibles	10811.92	713	4.73	-11.76	6	37	12	5	local_shop
+7494325318559565592	Biggiebreaks			Trading Cards & Accessories	Collectibles	10784	753	174.6	532.77	5	53	187	4.8	local_shop
+7494267778432337635	Tampa Cards Co			Trading Cards & Accessories	Collectibles	10777	663	0.52	3.92	2	15	17	5	local_shop
+7495022371131458683	Dualvaultco			Trading Cards & Accessories	Collectibles	10740	109	0	0	1	9	13	4.7	local_shop
+7495977829967825319	BeechwoodBreaks		Beechwood Breaks and Memorabilia LLC	Trading Cards & Accessories	Collectibles	10687	312	-73.8	-52.37	2	6	17	5	local_shop
+7495310920494254744	Jet Breakers		Jason P. Burrows	Trading Cards & Accessories	Collectibles	10676	163	179.29	-28.82	5	17	41	5	local_shop
+7495441866559621239	CrackinPacksTCG		CrackinPacksTCG	Trading Cards & Accessories	Collectibles	10642.2	340	-37.04	3.66	3	39	72	4.9	local_shop
+7494601007082473226	Van Winkle Rips			Trading Cards & Accessories	Collectibles	10555.98	1499	-1.71	5.12	1	284	5	5	local_shop
+7495556635223231373	GREATCARDSNJ		GREATCARDSNJ	Trading Cards & Accessories	Collectibles	10538.91	373	13.28	14.42	2	9	7	4.7	local_shop
+7494300023265855479	MEGACARDS			Trading Cards & Accessories	Collectibles	10432.72	234	24.59	-25.71	11	32	207	4.7	local_shop
+7495838881930316168	The Town Wax		The Town Wax LLC	Trading Cards & Accessories	Collectibles	10383	347	-24.75	-7.96	1	11	3	5	local_shop
+7494985167994520839	dillonunleashed			Trading Cards & Accessories	Collectibles	10349.26	105	0	0	1	6	8	5	local_shop
+7494258655956535112	S Collectibles			Trading Cards & Accessories	Collectibles	10302.44	424	-33.14	-41.84	1	37	34	5	local_shop
+7495614315218307947	Card Hammer Auctions		BGS SUNSHINE SOLUTIONS LLC	Trading Cards & Accessories	Collectibles	10234	2749	-69.91	-15.91	2	22	3	5	local_shop
+7496031597882804520	bubblegutbreaks		Bubble Gut Breaks LLC	Trading Cards & Accessories	Collectibles	10145.5	490	25.62	-7.89	1	17	5	5	local_shop
+7494643388765668370	BOSCODEER			Trading Cards & Accessories	Collectibles	10129.68	386	1704.3	1931.58	11	5	15	4.7	local_shop
+7496083602812995933	K3 West Texas Breaks		Top Dawg Memorabilia	Trading Cards & Accessories	Collectibles	10121.16	850	793.35	1064.38	1	7	12	5	local_shop
+7495094065449372554	PokeDread		POKEDREAD LLC	Trading Cards & Accessories	Collectibles	10085.74	124	-74.39	-88.52	52	41	80	4.9	local_shop

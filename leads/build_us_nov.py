@@ -98,8 +98,7 @@ rm = wb.create_sheet("Read Me")
 for line in [
     "US TikTok Shop leads: LOCAL shops only (no cross-border) with $10K+ GMV in November 2026. Source: FastMoss only.",
     f"Main tab: {len(leads)} shops with {MIN_CREATORS}+ linked creators. 'Under 50 creators' tab: {len(small)} more shops at $10K+ with fewer creators.",
-    "Covers all 192 FastMoss subcategories (27 main categories). Pulled with about 1,780 FastMoss credits.",
-    "4 subcategories hit FastMoss's 500-shop cap (Food Supplements, Women's Tops, Men's Tops, Trading Cards), so some $10K+ shops there are missing.",
+    "Covers all 192 FastMoss subcategories (27 main categories), each read down to $10K. Pulled with about 1,860 FastMoss credits.",
     "GMV is the shop's November sales within the subcategory it was ranked in ('Ranked in'); total shop GMV can be higher.",
     "If a shop appears in several subcategories, the row keeps the one with the highest GMV.",
     "Linked creators = all creators the shop has ever worked with (FastMoss figure), not just November.",
