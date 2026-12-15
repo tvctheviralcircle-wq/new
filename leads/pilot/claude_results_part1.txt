@@ -1,0 +1,10 @@
+1 | glamourmodernfashion.com | Medium | domain guess confirmed by Clay DB: company "glamour modern fashion", Fontana CA (matches FastMoss company name) | 1
+2 | skillmaticsworld.com | High | craft.co lists site; Clay DB "Skillmatics" Covina CA | 1
+3 | junklessfoods.com | High | Clay DB "JUNKLESS Foods LLC" matches company name; search showed only retailers | 1
+4 | NONE | - | no results for 3legant Designs | 1
+5 | frodio.com | High | Trustpilot review/frodio.com + frodio.com about page | 1
+6 | theouai.com | High | theouai.com in results; trademark owner United Beauty Brands; Clay DB "OUAI" | 1
+7 | NONE | - | no results for PrestigeAuto Decor / Maymore Inc | 1
+8 | NONE | - | no results for Denice Brandt | 1
+11 | NONE | - | no results for mfish tech inc | 1
+13 | NONE | - | only an EchoTik listing for Y CZ | 1
