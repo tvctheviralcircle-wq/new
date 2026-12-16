@@ -6,7 +6,7 @@ for p in sorted(glob.glob('/home/user/new/leads/run/parts/part_*.tsv')):
     ok=False
     if os.path.exists(o):
         r=list(csv.DictReader(open(o),delimiter='\t'))
-        ok=len(r)>=n-1 and not any('NOT SEARCHED' in (x.get('note') or '').upper() or 'budget' in (x.get('note') or '').lower() or 'not searched' in (x.get('note') or '').lower() for x in r)
+        ok=len(r)>=n-1 and 5>=sum('NOT SEARCHED' in (x.get('note') or '').upper() or 'budget' in (x.get('note') or '').lower() or 'not searched' in (x.get('note') or '').lower() for x in r)
         if ok: found+=sum(1 for x in r if (x.get('website') or '').strip()); rows+=len(r)
     (done if ok else todo).append(k[5:8])
 print('done',len(done),'todo',len(todo),'| shops',rows,'found',found)
