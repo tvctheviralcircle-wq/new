@@ -9,6 +9,7 @@ STOP = set('shop store us usa official llc inc co ltd corp company the tt direct
 def core(name): return ''.join(t for t in re.findall(r'[a-z0-9]+', name.lower().replace("'", '')) if t not in STOP)
 def tier(o):
     sid, name, d, cls, why = o
+    if cls == 'No answer': return 'Rejected', 'Clay returned no website'
     if cls == 'Rejected': return 'Rejected', why
     if cls == 'Unverified': return 'Rejected', 'website name does not match the shop name'
     sld, tld = d.split('.', 1); sld = re.sub(r'[^a-z0-9]', '', sld); c = core(name)

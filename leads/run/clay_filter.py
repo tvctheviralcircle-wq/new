@@ -1,9 +1,12 @@
 import csv, json, re, collections
 items = {i['id']: i['inputs']['Company Name'] for i in json.load(open('leads/run/clay/run_items.json'))}
+for l in open('leads/run/clay/round2.jsonl'):
+    j = json.loads(l); items[j['id']] = j['inputs']['Company Name']
 res = {}
 for x in json.load(open('leads/run/clay/raw_001.json'))['data']:
     res[x['id']] = ((x.get('result') or {}).get('Domain') or '').strip().lower()
-for line in open('leads/run/clay/bulk_results.jsonl'):
+import itertools
+for line in itertools.chain(open('leads/run/clay/bulk_results.jsonl'), open('leads/run/clay/bulk_results_r2.jsonl')):
     x = json.loads(line); res[x['id']] = ((x.get('result') or {}).get('Domain') or '').strip().lower()
 JUNK = set('''amazon.com amazon.co.uk amazon.ca tiktok.com ebay.com walmart.com etsy.com temu.com shein.com aliexpress.com alibaba.com wayfair.com target.com
 reddit.com facebook.com instagram.com youtube.com linkedin.com twitter.com x.com pinterest.com whatnot.com bbb.org trustpilot.com yelp.com deviantart.com spotify.com
