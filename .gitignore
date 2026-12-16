@@ -4,3 +4,8 @@ leads/run/clay/start_*.json
 leads/run/clay/approve_*.json
 leads/run/clay/*.err
 leads/run/clay/bulk_status.json
+leads/run/verify/*_out.jsonl
+leads/run/verify/*.log
+leads/run/verify/sites_scored.json
+leads/run/clay/start_*
+leads/run/clay/approve_*
