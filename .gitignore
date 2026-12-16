@@ -3,3 +3,4 @@ leads/run/web_partial/
 leads/run/clay/start_*.json
 leads/run/clay/approve_*.json
 leads/run/clay/*.err
+leads/run/clay/bulk_status.json
