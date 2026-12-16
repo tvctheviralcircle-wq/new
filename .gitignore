@@ -1,2 +1,5 @@
 leads/run/web/
 leads/run/web_partial/
+leads/run/clay/start_*.json
+leads/run/clay/approve_*.json
+leads/run/clay/*.err
