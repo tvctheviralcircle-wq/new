@@ -10,3 +10,5 @@ leads/run/verify/sites_scored.json
 leads/run/clay/start_*
 leads/run/clay/approve_*
 __pycache__/
+leads/run/people/start_*
+leads/run/people/approve_*
