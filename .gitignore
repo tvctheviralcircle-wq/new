@@ -9,3 +9,4 @@ leads/run/verify/*.log
 leads/run/verify/sites_scored.json
 leads/run/clay/start_*
 leads/run/clay/approve_*
+__pycache__/
