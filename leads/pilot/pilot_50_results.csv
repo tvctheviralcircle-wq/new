@@ -1,0 +1,51 @@
+n,store_name,brand_name,company_name,lead_type,main_category,nov_sales_usd,website_found,confidence,how_found,in_clay_database,linkedin_company_url
+1,Glamour Modern Fashion,,Glamour modern fashion,Brand,Womenswear & Underwear,1344762,glamourmodernfashion.com,Medium,"Domain guess confirmed by Clay (company 'glamour modern fashion', Fontana CA)",Y,https://www.linkedin.com/company/glamour-modern-fashion
+2,Skillmatics,Skillmatics,Grasper Global Inc,Brand,Toys & Hobbies,376691,skillmaticsworld.com,High,Web search (craft.co) + Clay match,Y,https://www.linkedin.com/company/skillmaticsworld
+3,Junkless Foods,,JUNKLESS Foods,Brand,Food & Beverages,55412,junklessfoods.com,High,Domain guess confirmed by Clay ('JUNKLESS Foods LLC' = company name),Y,https://www.linkedin.com/company/junklessfoods
+4,3legant Designs,,3legant Designs LLC,Brand,Home Supplies,13230,,,Not found by search or domain guess,,
+5,FRODIO,Frodio Hair,"CEH TRADING CO., LTD",Brand,Fashion Accessories,2425348,frodio.com,High,Web search (Trustpilot + brand about page),N,
+6,OUAI,THE OUAI,"United Beauty Brands, LLC",Brand,Beauty & Personal Care,122766,theouai.com,High,Web search + trademark owner match + Clay match,Y,https://www.linkedin.com/company/theouai
+7,PrestigeAuto Decor,PrestigeAuto Decor,Maymore Inc,Brand,Automotive & Motorcycle,47306,,,Not found by search or domain guess,,
+8,Denice Brandt,,Denice Brandt,Brand,Womenswear & Underwear,11370,,,Not found by search or domain guess,,
+9,Anker charging,AnkerUS,FANTASIA TRADING LLC,Brand,Phones & Electronics,1790438,anker.com,High,Web search (site footer names Fantasia Trading LLC),Y,https://www.linkedin.com/company/ankerinnovations
+10,dudewipes,dudewipes,DUDE Products Inc.,Brand,Home Supplies,701906,dudewipes.com,High,Web search + Clay match,Y,https://www.linkedin.com/company/dude-products-inc
+11,mfish tech inc,mfish tech inc,mfish tech inc,Brand,Phones & Electronics,43240,,,Not found by search or domain guess,,
+12,Four Sigmatic,Four Sigmatic,Four Sigma Foods LLC,Brand,Food & Beverages,20524,foursigmatic.com,High,Web search (Four Sigma Foods dba Four Sigmatic) + Clay match,Y,https://www.linkedin.com/company/foursigmatic
+13,Y CZ,Y CZ,EVOPLUK DREAMPLUS LLC,Brand,Beauty & Personal Care,2551436,,,Not found by search or domain guess,,
+14,Potaroma LLC,,POTAROMA LLC,Brand,Pet Supplies,125784,potaroma.com,Medium,Web search (Thingtesting brand page),N,
+15,CountryOutfitter,CountryOutfitter,"Boot Barn, Inc.",Brand,Menswear & Underwear,42288,countryoutfitter.com,High,Web search + Clay match,Y,https://www.linkedin.com/company/countryoutfitter-onecountry
+16,Purely Radiant Beauty,,Purely Radiant LLC,Brand,Beauty & Personal Care,27066,,,Not found by search or domain guess,,
+17,insta360 official,insta360 official,,Brand,Phones & Electronics,2001363,insta360.com,High,Web search (official store) + Clay match,Y,https://www.linkedin.com/company/insta360
+18,Dr.tuoma.Official,,,Brand,Beauty & Personal Care,165001,,,Not found by search or domain guess,,
+19,Beambox Official,,,Brand,Toys & Hobbies,65349,,,Not found by search or domain guess,,
+20,SKIN&LAB US Store,,,Brand,Beauty & Personal Care,18452,,,Not found by search or domain guess,,
+21,THOME US Store,,,Brand,Beauty & Personal Care,1362925,,,Not found by search or domain guess,,
+22,Puff Official,,,Brand,Womenswear & Underwear,338256,,,Not found by search or domain guess,,
+23,JIYU,,Living Earth LLC,Unsure,Beauty & Personal Care,1938022,jiyuskin.com,High,Web search (seller formerly 'Living Earth') + Clay match,Y,https://www.linkedin.com/company/jiyuskin
+24,Zoyava,,Home Savvy LLC,Unsure,Health,712142,zoyava.com,High,Web search (trademark owner Home Savvy LLC) + Clay match,Y,https://www.linkedin.com/company/zoyava
+25,Holikme,,COMFYCASA CREATIONS INC,Unsure,Home Supplies,49670,,,Not found by search or domain guess,,
+26,Prycken Reads,,JIANLI E-COMMERCE PLLC,Unsure,"Books, Magazines & Audio",11960,,,Not found by search or domain guess,,
+27,Vogatiques,,DOUBLE DREAM 88 LLC,Unsure,Womenswear & Underwear,1009496,,,Not found by search or domain guess,,
+28,SJ·DG,,PENG TRADING LLC,Unsure,Home Supplies,215857,,,Not found by search or domain guess,,
+29,120Life,,120/LIFE LLC,Unsure,Food & Beverages,80632,120life.com,Medium,"Web search + Clay match (120/Life, Chicago)",Y,https://www.linkedin.com/company/120life
+30,WetechMall US,,82 days inc,Unsure,Computers & Office Equipment,26838,,,Not found by search or domain guess,,
+31,Lucky Egg US,,LEADSHERPA LLC,Unsure,Toys & Hobbies,1003168,luckyegg.co,Medium,Web search + Clay match; brand is UK-based and warns of copycat TikTok sellers,Y,https://www.linkedin.com/company/lucky-egg
+32,KatchMe US,,CHAEL CARMELO  LLC,Unsure,Womenswear & Underwear,112372,katchme.com,Low,"Domain guess; Clay shows KatchMe (Manchester, UK) - may be the same brand's US shop",Y,https://www.linkedin.com/company/katchmeuk
+33,ShopMissA,,"Baik Brands, Inc.",Unsure,Beauty & Personal Care,48826,shopmissa.com,High,"Web search (Walmart seller page, founder Jean Baik) + Clay match",Y,https://www.linkedin.com/company/miss-a
+34,LITTLE CHAMPIONS,,BOXED BLISS LLC,Unsure,Toys & Hobbies,10812,,,Not found by search or domain guess,,
+35,Meta Store US,,,Unsure,Fashion Accessories,1117966,,,Not found by search or domain guess,,
+36,Weavah,,,Unsure,Tools & Hardware,126180,,,Not found by search or domain guess,,
+37,Nordix Apparel,,,Unsure,Menswear & Underwear,98198,,,Not found by search or domain guess,,
+38,JumpJoy,,,Unsure,Home Supplies,20459,,,Not found by search or domain guess,,
+39,PINE FOLD,,,Unsure,Sports & Outdoor,1723496,,,Not found by search or domain guess,,
+40,BY / ROSIE JANE,,,Unsure,Beauty & Personal Care,187093,byrosiejane.com,High,Web search + Clay match,Y,https://www.linkedin.com/company/by-rosie-jane
+41,Lumio Lifestyle Store,,,Unsure,Beauty & Personal Care,34647,,,Not found by search or domain guess,,
+42,PureHarvest Green,,,Unsure,Food & Beverages,25001,,,Not found by search or domain guess,,
+43,vans,,,Unsure,Shoes,2817526,vans.com,High,Web search + Clay match,Y,https://www.linkedin.com/company/vans
+44,Chaotic Wardrobe Co.,,,Unsure,Womenswear & Underwear,121090,,,Not found by search or domain guess,,
+45,Oudlash,Oudlash,Felfel Oud,Likely reseller,Beauty & Personal Care,1668516,oudlash.com,Medium,"Domain guess confirmed by Clay (OudLash, Orlando FL)",Y,https://www.linkedin.com/company/oudlash
+46,Just MOVE Supplements,,price Pharmacueticals,Likely reseller,Health,121401,justmovesupplements.com,Medium,"Domain guess confirmed by Clay (Just Move Supplements, Katy TX)",Y,https://www.linkedin.com/company/just-move-supplements
+47,Joe Boots,,Moda Epoca,Likely reseller,Shoes,76738,joeboots.com,Medium,"Domain guess confirmed by Clay (Joe Boots Inc, Paramount CA)",Y,https://www.linkedin.com/company/joe-boots-inc
+48,WatchdogProducts,,Watchdog Products,Likely reseller,Home Supplies,18811,,,Not found by search or domain guess,,
+49,CAODOC Direct,CAODOC Direct,TOJECT LLC,Likely reseller,Furniture,1017250,,,Not found by search or domain guess,,
+50,Coastal Bloom Thread,,Carlos Smith,Likely reseller,Womenswear & Underwear,289913,,,Not found by search or domain guess,,

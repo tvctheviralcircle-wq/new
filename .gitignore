@@ -1,0 +1,15 @@
+leads/run/web/
+leads/run/web_partial/
+leads/run/clay/start_*.json
+leads/run/clay/approve_*.json
+leads/run/clay/*.err
+leads/run/clay/bulk_status.json
+leads/run/verify/*_out.jsonl
+leads/run/verify/*.log
+leads/run/verify/sites_scored.json
+leads/run/clay/start_*
+leads/run/clay/approve_*
+__pycache__/
+leads/run/people/start_*
+leads/run/people/approve_*
+leads/run/people/bulk_status.json
