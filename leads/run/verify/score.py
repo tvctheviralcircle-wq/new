@@ -30,15 +30,18 @@ CAT = {
 }
 ECOM = ['add to cart', 'shop now', 'shop all', 'free shipping', 'best sellers', 'cart', 'checkout', 'new arrivals']
 STOP = set('shop store us usa official llc inc co ltd corp company the tt direct online global brand brands tiktok flagship mall outlet boutique studio and of'.split())
-def norm(s): return re.sub(r'[^a-z0-9]', '', (s or '').lower())
+import unicodedata
+def deacc(s): return unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode()
+def norm(s): return re.sub(r'[^a-z0-9]', '', deacc(s).lower())
 def score(name, cat, p):
     """returns verdict, reason"""
     if p.get('error') and 'status' not in p: return 'Dead', 'site did not load'
     st = p.get('status', 0)
     if st in (403, 429, 503, 406, 423) and len(p.get('text', '')) < 400: return 'Blocked', f'site blocked the check (HTTP {st})'
     if st >= 400 and len(p.get('text', '')) < 400: return 'Dead', f'site returned an error (HTTP {st})'
-    if p.get('parked'): return 'Dead', 'parked, for sale or closed: ' + p['parked'][0]
-    toks = [t for t in re.findall(r'[a-z0-9]+', name.lower().replace("'", '').replace('’', '')) if t not in STOP]
+    pk = [x for x in p.get('parked', []) if x != 'dan.com']
+    if pk and len(p.get('text', '')) < 1500: return 'Dead', 'parked, for sale or closed: ' + pk[0]
+    toks = [t for t in re.findall(r'[a-z0-9]+', deacc(name).lower().replace("'", '')) if t not in STOP]
     core = ''.join(toks)
     head = norm(p.get('title', '') + ' ' + p.get('site', '')); body = norm(p.get('text', '') + p.get('desc', ''))
     dom = norm(p['domain'].split('.')[0]); final = norm(re.sub(r'^https?://(www\.)?', '', p.get('final', '')).split('/')[0].split('.')[0])
@@ -63,7 +66,7 @@ def score(name, cat, p):
     if ecom: why.append('online store')
     if moved: why.append('redirects to another site')
     low2 = (p.get('title', '') + ' ' + p.get('text', '')[:300]).lower()
-    if any(x in low2 for x in ('parked domain', 'prohibited ip', 'coming soon', 'under construction', 'account suspended', 'default web page')): return 'Dead', 'parked or empty site'
+    if len(p.get('text', '')) < 1500 and any(x in low2 for x in ('parked domain', 'prohibited ip', 'coming soon', 'under construction', 'account suspended', 'default web page')): return 'Dead', 'parked or empty site'
     if thin and not tk:
         if name_head and (cat_hits or ecom): return 'Likely', '; '.join(why) + '; page text is thin'
         return 'Unsure', 'page has almost no readable text'
