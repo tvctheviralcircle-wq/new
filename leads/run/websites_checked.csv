@@ -26,7 +26,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 25,7495889356207721095,Leefar US,,ANGELICA SHINE LLC,Health,4819929.88,25455,leefar.shop,Medium,Claude web search,"Site opened, likely right: name in site title; some category match; online store"
 26,7495545980900641649,Dr. Groot Hair,LG beauty US,"LG H&H USA, Inc.",Beauty & Personal Care,4819281.78,40424,lgbeauty.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 27,7496023118322436401,FragranceNet,,"Telescents, Inc.",Beauty & Personal Care,4798544.07,22557,fragrancenet.com,High,Claude web search,Own pages confirm domain; fragrance retailer
-28,7495895979614243689,KKpeople Shapewear,Kakapeople Shapewear,Trenzi LLC,Womenswear & Underwear,4730322.89,6184,,,Claude web search,Not confirmed in search results
+28,7495895979614243689,KKpeople Shapewear,Kakapeople Shapewear,Trenzi LLC,Womenswear & Underwear,4730322.89,6184,kakapeople.shop,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 29,7495993271965420185,M.A.C Cosmetics Store,,Make-Up Art Cosmetics Inc.,Beauty & Personal Care,4693911.48,15339,maccosmetics.com,High,Claude web search,Official M.A.C site
 30,7496068845753763882,Chemist at Play,,Onesto Labs Inc,Beauty & Personal Care,4692333.5,15599,,,Clay Company Domain,Earlier site removed after check: name not on page; category does not match
 31,7495343272348846354,INIA Official,,VITALITY NEXUS INC,Beauty & Personal Care,4650727.6,16408,theinia.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
@@ -52,7 +52,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 51,7495803503517600632,NOBULL,NOBULL,NOBULL LLC,Sports & Outdoor,3676943.15,6566,nobullproject.com,High,Claude web search,Brand store per LinkedIn and Wikipedia
 52,7495562742332296002,NOCO,NOCO,The NOCO Company,Automotive & Motorcycle,3676798.36,4681,no.co,High,Claude web search,NOCO support page on domain; battery chargers
 53,7495158462353148903,Momcozy,,ROOT technology ltd.,Baby & Maternity,3670339.86,28551,momcozy.com,High,Claude web search,Press releases name official site; baby products
-54,7495342967492151603,OEAK Apparel,OEAK Apparel,"AFFORDO, INC",Womenswear & Underwear,3532507.1,15227,,,Claude web search,Only trademark record found; no site
+54,7495342967492151603,OEAK Apparel,OEAK Apparel,"AFFORDO, INC",Womenswear & Underwear,3532507.1,15227,oeak.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store; page text is thin"
 55,7494799091918736026,Pacsun,Pacsun,Pacific Sunwear Stores LLC,Menswear & Underwear,3529049.03,24927,pacsun.com,High,Claude web search,Terms of use on domain; apparel
 56,7495828139121281896,Fashion Nova,Fashion Nova,"Fashion Nova, LLC",Womenswear & Underwear,3493189.49,45690,fashionnova.com,High,Claude web search,About page on domain; womenswear
 57,7494998285720456074,Frost Buddy,Frost Buddy,Frost Buddy,Kitchenware,3471671.24,32954,frostbuddy.com,High,Clay Company Domain,Site opened and checked: name in site title; sells the right category; online store
@@ -95,7 +95,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 94,7495467833010457057,Anua Store US,Anua Store US,ANUA INC,Beauty & Personal Care,2353302.15,43660,anua.com,High,Claude web search,Brand About page in results; skincare
 95,7495203896053368882,Cymbiotika,Cymbiotika,Cymbiotika,Health,2290387.6,8961,cymbiotika.com,High,Claude web search,About page and Trustpilot page for domain; supplements
 96,7494541704363607106,Bid Zap,,,Phones & Electronics,2222585.5,85,,,Claude web search,No results for brand
-97,7495975181468732030,Platinum Shop,ESI Shop US,"SDONA, LLC",Phones & Electronics,2205752.37,4406,,,Claude web search,No site found
+97,7495975181468732030,Platinum Shop,ESI Shop US,"SDONA, LLC",Phones & Electronics,2205752.37,4406,esi-estech.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category"
 98,7495173442985953451,COSRX US,COSRX US,Cocomint Inc.,Beauty & Personal Care,2160125.53,69043,cosrx.com,High,Claude web search,Official store site; skincare
 99,7494856887747708869,DiamondShop,,,Home Improvement,2156874.62,61,diamondshopusa.com,Medium,Domain guess + site check,"Guessed address, site opened and checked: name in site title; some category match; page text is thin"
 100,7495075892729449271,ONE SIZE BEAUTY,ONE SIZE BEAUTY,POGI BEAUTY LLC,Beauty & Personal Care,2145589.55,25236,onesizebeauty.com,High,Claude web search,Brand site pages in results; makeup
@@ -120,7 +120,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 119,7494826861040797392,Dr.G USA,,,Beauty & Personal Care,1912798.07,3370,,,Claude web search,Only retailers and parent page found
 120,7494171069683369569,XTRA,,Veritas Tech LLC,Phones & Electronics,1912468.9,9269,xtra-us.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; some category match
 121,7495522834992368628,Nutricost,Nutricost,Esupplements LLC,Health,1894823.68,21995,nutricost.com,High,Claude web search,Storefront snapshot in results; supplements
-122,7495237677522782354,R & W Co.,,R&W Company LLC,Home Supplies,1891486.82,22496,,,Claude web search,No matching site found
+122,7495237677522782354,R & W Co.,,R&W Company LLC,Home Supplies,1891486.82,22496,rwcoshop.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 123,7496040710007589005,NeoCell Collagen,NeoCell Collagen,Piping Rock Health Products LLC,Health,1872805.6,34424,neocell.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 124,7495419056908503841,Fragrant Villa,Fragrant Villa,FRZ Group LLC,Beauty & Personal Care,1855617.61,23565,fragrantvilla.com,High,Claude web search,About page and reviews on domain; perfume
 125,7496035262963943934,DR DENT,,Writesy LLC,Beauty & Personal Care,1848757.5,17380,drdent.co,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
@@ -164,7 +164,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 163,7495306330610043192,Giftexpress,,Flora 247 Inc,Beauty & Personal Care,1530430.85,8145,giftexpress.com,High,Claude web search,Site lists Flora 247 Inc; fragrance retailer
 164,7495298029896567151,PrettyGarden,PrettyGarden,Mapoo International Limited,Womenswear & Underwear,1526926.1,26100,prettygarden.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 165,7495289998832274198,Wild Oak Boutique,Wild Oak Boutique,Wild Oak Boutique,Womenswear & Underwear,1523066.64,6664,wildoakboutique.com,High,Claude web search,About and story pages for boutique
-166,7495342457565710752,SMARD,,Smard Inc.,Toys & Hobbies,1520036.56,356,,,Clay Company Domain,Earlier site removed after check: site returned an error (HTTP 404)
+166,7495342457565710752,SMARD,,Smard Inc.,Toys & Hobbies,1520036.56,356,smard.art,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store"
 167,7495276917286210405,SKIMS,SKIMS,"Skims Body, Inc.",Womenswear & Underwear,1510688.6,4901,skims.com,High,Claude web search,Official shapewear site
 168,7496179901097020057,Silhouette Paris Shop,,Silhouette LLC,Luggage & Bags,1510066.35,2307,silhouetteparis.com,High,Domain guess + site check,"Guessed address, site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store"
 169,7496268301555173644,Makeup By Mario,,,Beauty & Personal Care,1503131.85,6184,makeupbymario.com,High,Claude web search,"Brand site makeupbymario.com shown, founder Mario Dedivanovic, makeup"
@@ -399,16 +399,16 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 398,7495032592201975891,Leatherman Tools,,"Leatherman Tool Group, Inc.",Tools & Hardware,774054.99,2233,leatherman.com,High,Claude web search,Leatherman multi-tool collection pages
 399,7496000149402061669,OANVA US,,D One Global INC.,Beauty & Personal Care,772925.63,11291,,,Claude web search,Not confirmed in search results
 400,7494963428163095386,Dolls Kill,Dolls Kill,Dolls Kill Inc.,Womenswear & Underwear,771568.19,13377,dollskill.com,High,Claude web search,Dolls Kill product page on dollskill.com
-401,7496186780361984425,RSH,,RECHARGEABLE POWER ENERGY NORTH AMERICA LLC,Automotive & Motorcycle,770860,1778,,,Claude web search,Not confirmed in search results
+401,7496186780361984425,RSH,,RECHARGEABLE POWER ENERGY NORTH AMERICA LLC,Automotive & Motorcycle,770860,1778,rshsports.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; links to matching TikTok account; category does not match; online store"
 402,7495876971004004649,HapawPet,,Techvortex Inc.,Pet Supplies,770099.93,2189,hapaw.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 403,7495651184829369235,Cotsoco Official,,RIVER ELECTRONICS INC,Beauty & Personal Care,769895.64,6431,cotsoco.us,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; category does not match; online store
-404,7496275694949075952,ATRAKT,,K Shami Enterprises,Health,765800.7,1227,,,Clay Company Domain,Earlier site removed after check: name in site title; category does not match
+404,7496275694949075952,ATRAKT,,K Shami Enterprises,Health,765800.7,1227,atrakt.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store"
 405,7495298225862576264,Soundcore.US,Soundcore.US,Meng Yang,Phones & Electronics,763209.53,10530,soundcore.com,High,Claude web search,"Soundcore US site, audio products"
 406,7495657652905806747,Oakcha,Oakcha,Umbrella Scents US LLC,Beauty & Personal Care,756558.75,14837,oakcha.com,High,Claude web search,Site opened and checked: name in site title; sells the right category; online store
 407,7495073397468530965,Minky Couture,Minky Couture,Minky Couture LLC,Textiles & Soft Furnishings,755829.4,1195,softminkyblankets.com,High,Claude web search,Minky Couture blanket pages on this domain
 408,7496238113989102219,Timephoria US Store,,WAVESEASON TRADE CORPORATION,Beauty & Personal Care,749675.49,7425,timephoria.com,Medium,Clay Company Domain,"Site opened, likely right: name in site title; sells the right category; online store; redirects to another site"
 409,7495331430303369783,KastKingUSA,KastKingUSA,Eposeidon Outdoor Adventure Inc.,Sports & Outdoor,744378.49,7133,kastking.com,High,Claude web search,KastKing reels collections on kastking.com
-410,7495441902638893349,MoBros,,MoBros,Collectibles,742566.95,197,,,Clay Company Domain,Earlier site removed after check: name on page; category does not match
+410,7495441902638893349,MoBros,,MoBros,Collectibles,742566.95,197,mobrostc.app,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; links to matching TikTok account; sells the right category"
 411,7495346918033034227,LeTao Home,,LeTao Home,Furniture,737978.6,230,letaousa.com,Low,Clay Company Domain,Could not confirm: name in site title; category does not match; online store
 412,7495968112045361690,BALLERINA FARM,,BALLERINA FARM ONLINE LLC,Food & Beverages,736617.3,4487,ballerinafarm.com,High,Claude web search,Ballerina Farm about and dairy pages
 413,7496117017917229790,VivoNu US,,MANNI GAO LLC,Health,735971.21,1388,vivonu.com,High,Claude web search,Site opened and checked: name in site title; sells the right category; online store
@@ -437,7 +437,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 436,7495134731996466042,dudewipes,dudewipes,DUDE Products Inc.,Home Supplies,701906.25,14548,dudewipes.com,High,Pilot (Claude + Clay),Pilot: verified by Claude + Clay
 437,7494222678839887470,Nami Matcha,,,Food & Beverages,701287.05,335,namimatcha.com,High,Claude web search,"Brand FAQ page on domain, matcha matches"
 438,7495354847691704804,The Mad Hatter Company,,MAD HATTER CO L L C,Fashion Accessories,699259.79,6132,themadhatterco.net,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
-439,7494923203268544226,YANGFAN SHOP,,,Home Improvement,697860.66,161,,,Claude web search,Only eBay stores found
+439,7494923203268544226,YANGFAN SHOP,,,Home Improvement,697860.66,161,yangfanimports.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category"
 440,7494982569432091626,Taste Salud,,"Taste Salud, LLC",Health,696384.38,19388,tastesalud.com,High,Claude web search,Brand pages and BevNET listing confirm drink mixes
 441,7495522786357840658,AquaSonic,AquaSonic,"DAJ Distribution, Inc.",Beauty & Personal Care,695089.3,10673,aquasonic.com,High,Claude web search,Brand pages and ADA listing for toothbrushes
 442,7494789772318246443,HomeBuddy,,,Beauty & Personal Care,693818.7,2506,homebuddy.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; category does not match
@@ -483,7 +483,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 482,7494617698765277062,THE NORTH FACE,,,Womenswear & Underwear,648841,2875,thenorthface.com,High,Claude web search,Official US site in results
 483,7495098034575018290,The Ballers Bank,,The Ballers Bank,Collectibles,648491.48,162,theballersbank.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 484,7494274575392146913,Victoria's Secret,,,Beauty & Personal Care,647993.46,3614,victoriassecret.com,High,Claude web search,Official site with lingerie and beauty sections
-485,7495861876408813872,Dripex Baby,,FANCY IRIDESCENCE INC,Toys & Hobbies,647912.86,3145,,,Claude web search,Not confirmed in search results
+485,7495861876408813872,Dripex Baby,,FANCY IRIDESCENCE INC,Toys & Hobbies,647912.86,3145,dripexs.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category"
 486,7495209508822550626,Carslan.us,,"Manna Trading Co., Ltd",Beauty & Personal Care,646291.86,12031,carslan.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 487,7495159390186474155,CurlyMe Hair Store,CurlyMe Hair Store,WK BEAUTY INC,Fashion Accessories,643402.99,3395,curlyme.com,High,Claude web search,Trustpilot and press releases; wigs match
 488,7494897814866725489,JapanLA,JapanLA,Japan,Collectibles,643201.03,766,japanla.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
@@ -511,17 +511,17 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 510,7496101315876326131,IOUO US,,ZenithStudios LLC,Phones & Electronics,608767.98,6287,,,Claude web search,No confirmed official site in results
 511,7495342663163611532,Tales Co,,Talescom Inc,Toys & Hobbies,608125.8,3701,tales.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 512,7494749644541363268,SeeStar Vibe,,,Tools & Hardware,606687.2,137,seestar.com,Low,Clay Company Domain,Could not confirm: name in site title; category does not match; online store
-513,7494967864868504765,V Chic,,,Womenswear & Underwear,606586.27,524,,,Clay Company Domain,Earlier site removed after check: name in site title; category does not match
+513,7494967864868504765,V Chic,,,Womenswear & Underwear,606586.27,524,vchics.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 514,7495329359417412364,Nathan & Sons,,Big Guy Official LLC,Food & Beverages,605870.74,7490,nathanandsons.com,High,Clay Company Domain,Site opened and checked: name in site title; sells the right category; online store
 515,7495192764458633902,Glamnetic,Glamnetic,Glamnetic LLC,Beauty & Personal Care,604878.53,16402,glamnetic.com,High,Claude web search,Brand site with nails and lashes products
 516,7496109338309593098,Timberland,,"VF Outdoor, LLC",Shoes,604062.24,3260,timberland.com,High,Claude web search,"Official site; VF brand, footwear matches"
-517,7495340484689890289,Bullseye Deals,Bullseye Deals,"Liquidity Services, inc",Toys & Hobbies,603256.27,13223,,,Claude web search,No confirmed official site in results
+517,7495340484689890289,Bullseye Deals,Bullseye Deals,"Liquidity Services, inc",Toys & Hobbies,603256.27,13223,bullseyeshop.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; some category match; online store"
 518,7494416172870043148,Labubble,,,Collectibles,602343.82,698,,,Claude web search,No confirmed official site in results
 519,7494975031385688355,Nodpod,,Inventors Row Inc.,Beauty & Personal Care,601780.1,5322,nodpod.com,High,Claude web search,Homepage sells Nodpod sleep masks
 520,7495511872495520503,NIDA,,Proso Corp,Beauty & Personal Care,601693.9,6703,nida.co,High,Claude web search,Site opened and checked: name in site title; sells the right category; online store
 521,7495917247188798091,All About Vibe,,,Textiles & Soft Furnishings,600401.06,1496,allaboutvibe.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; some category match; online store
 522,7496044056749705978,ROVSUN.US,ROVSUN.US,OMNIHOME INC,Sports & Outdoor,599382.96,3228,rovsun.com,Medium,Clay Company Domain,"Site opened, likely right: name in site title; some category match; online store"
-523,7495572938346760281,RootLabs,RootLabs,Mosaic Wellness Inc,Beauty & Personal Care,598906.3,28008,,,Clay Company Domain,Earlier site removed after check: site did not load
+523,7495572938346760281,RootLabs,RootLabs,Mosaic Wellness Inc,Beauty & Personal Care,598906.3,28008,rootlabs.co.in,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 524,7495665656021486196,ESTHER FORMULA USA,,ESTHER FORMULA USA CORPORATION,Health,598227.17,4133,esther-mall.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 525,7495656861157722228,Vera Bradley,Vera Bradley,"Vera Bradley Sales, LLC",Luggage & Bags,598103.6,2629,verabradley.com,High,Claude web search,Official site; bags match
 526,7495912089296931735,HiPlus Nutrition,,SUPER ENLIGHT LLC,Health,596827.11,3378,hiplusnutrition.com,High,Clay Company Domain,Site opened and checked: name in site title; sells the right category; online store
@@ -551,7 +551,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 550,7495330630624905606,Triquetra,Triquetra,Triquetra Health LLC,Health,573132.33,53034,triquetrahealth.com,Medium,Clay Company Domain,"Site opened, likely right: name in site title; some category match; online store"
 551,7495648965129374433,Mouthology,,Mouthology llc,Beauty & Personal Care,572904,12591,mouthology.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 552,7495120848392849859,HOTWAVEUS,,HOT WAVE LLC,Sports & Outdoor,572347.06,13754,,,Claude web search,No results mention Hotwave
-553,7494286531683452760,Yagud USA,,,Sports & Outdoor,572133.81,2238,,,Claude web search,No results mention Yagud
+553,7494286531683452760,Yagud USA,,,Sports & Outdoor,572133.81,2238,yagudfitness.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store"
 554,7495968553856961101,VivoNu shop,,MANNI GAO LLC,Health,568952.43,4309,vivonu.com,High,Clay Company Domain,Site opened and checked: name in site title; sells the right category; online store
 555,7495648565445823339,HYPERX,HyperX Shop,HP Inc.,Phones & Electronics,567151.28,1194,hyperx.com,High,Claude web search,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 556,7495028558075104024,Book & Mortar,taylor swift,Book and Mortar Record Store,"Books, Magazines & Audio",566925.86,29741,bookandmortar.com,High,Claude web search,About page of Book and Mortar
@@ -579,7 +579,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 578,7495125623171287397,Do Or Drink,,Do Or Drink,Toys & Hobbies,542311.83,13594,doordrink.com,Medium,Claude web search,"Site opened, likely right: name in site title; sells the right category"
 579,7494908913449731684,VioraShop,,,Home Improvement,541487.32,70,viora-shop.com,Medium,Clay Company Domain,"Site opened, likely right: name in site title; some category match; online store"
 580,7494821293310315413,Ohuhu,Ohuhuart,BUNDLE,Computers & Office Equipment,541062.35,5538,ohuhu.com,High,Claude web search,Regional ohuhu.com stores sell art markers
-581,7495019018952673307,Nikkilynn Boutique,,Nikkilynn Boutique,Womenswear & Underwear,539239.17,611,,,Claude web search,Not confirmed in search results
+581,7495019018952673307,Nikkilynn Boutique,,Nikkilynn Boutique,Womenswear & Underwear,539239.17,611,nikkilynnboutique.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; page text is thin"
 582,7494454152045036690,CLCL PERFUME SHOP,,,Beauty & Personal Care,538624.36,283,,,Claude web search,Not confirmed in search results
 583,7495191141943970031,Paradise Card Breaks,,Paradise Card Breaks,Collectibles,537403.88,133,paradisecardbreaks.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
 584,7495997955718416932,Berness Official,,PHI 2 CAPITAL CORPORATION,Shoes,535953.81,4667,berness.com,High,Clay Company Domain,Site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store
@@ -617,7 +617,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 616,7495846670330989034,Growus,,ELEVEN GLOBAL INC.,Beauty & Personal Care,504245.65,11207,growusofficial.com,High,Clay Company Domain,Site opened and checked: name in site title; sells the right category; online store
 617,7494821163310024635,Marok Wear,,,Menswear & Underwear,504173.74,74,,,Claude web search,not found in results
 618,7494490639641511245,Egidoo,,,Beauty & Personal Care,503386.82,1106,egidoo.com,High,Clay Company Domain,Site opened and checked: name in site title; sells the right category; online store
-619,7495179783693240906,Pukomc,Pukomc,Gamma Technology Development INC,Home Supplies,503101.37,30145,,,Clay Company Domain,Earlier site removed after check: site returned an error (HTTP 402)
+619,7495179783693240906,Pukomc,Pukomc,Gamma Technology Development INC,Home Supplies,503101.37,30145,pukomchome.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 620,7494663952551019532,High Camp Flasks,,,Kitchenware,501809.9,861,highcampflasks.com,High,Claude web search,Site names High Camp Designs; flasks match
 621,7495309101185403035,Grüns,Grüns,"Gruns Nutrition, Inc.",Health,500513.87,16387,gruns.co,High,Claude web search,Site opened and checked: name in site title; sells the right category; online store
 622,7495272158383868653,BARK,Shop BARK,Barkbox Inc.,Pet Supplies,499863.76,7396,bark.co,High,Claude web search,Official BARK/BarkBox site shown in results
@@ -646,7 +646,7 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 645,7495662430139943047,OUFALI USA,,JKLL ECOMMERCE INC,Womenswear & Underwear,479109,3756,oufali.com,Medium,Domain guess + site check,"Guessed address, site opened and checked: name in site title; some category match; online store"
 646,7494761296922052864,Revolve,Revolve,Eminent Inc,Beauty & Personal Care,478733.3,33467,revolve.com,Low,Claude web search,Could not confirm: site blocked the check (HTTP 403)
 647,7495095867949680826,Oud Elegance Perfumes,,"Shahir, LLC",Beauty & Personal Care,477551.57,4892,,,Claude web search,not found in results
-648,7494939370774301480,Blue.Skin.Care.,,Blue.Skin.Care.,Beauty & Personal Care,474855.2,930,,,Claude web search,French Blue Skincare found; unconfirmed same seller
+648,7494939370774301480,Blue.Skin.Care.,,Blue.Skin.Care.,Beauty & Personal Care,474855.2,930,us.skinscience.bluelagoon.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 649,7496077005859031770,SEESE PRO,,Aoshen Technology inc,Tools & Hardware,469337.93,6223,seesepro.com,Low,Clay Company Domain,Could not confirm: name in site title; category does not match; online store
 650,7495590142874388964,DIME Beauty,DIME Beauty,"DIME Beauty Co, LLC",Beauty & Personal Care,468981.3,12072,dimebeautyco.com,High,Claude web search,"Official site about page, skincare matches"
 651,7494898819601237915,YYK  US,,,Womenswear & Underwear,467384.96,690,,,Claude web search,not found in results
@@ -727,9 +727,9 @@ rank,seller_id,store_name,brand_name,company_name,main_category,nov_sales_usd,cr
 726,7495962667157522565,Smooche,,Smooche LLC,Beauty & Personal Care,407024.2,5897,smooche.com,High,Claude web search,"smooche.com FAQ and Trustpilot reviews, beauty"
 727,7495316973854821140,M3 Naturals,M3 Naturals,M3 Naturals Ventures LLC,Beauty & Personal Care,406395.18,15424,,,Claude web search,Not confirmed in search results
 728,7495305644103076590,uCoolMe Lashes,,Labrainy Hair Products INC,Beauty & Personal Care,406070.95,10755,ucoolme.com,High,Claude web search,Site opened and checked: name in site title; sells the right category; online store
-729,7495142756016753401,Glamlite,,Glamlite Inc,Beauty & Personal Care,405517.2,12543,,,Clay Company Domain,Earlier site removed after check: name in site title; category does not match
+729,7495142756016753401,Glamlite,,Glamlite Inc,Beauty & Personal Care,405517.2,12543,glamlite.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; links to matching TikTok account; sells the right category; online store"
 730,7495032876766169407,BYLT Basics,,,Menswear & Underwear,405517.04,2157,byltbasics.com,High,Claude web search,"byltbasics.com fabric page and profile, menswear"
-731,7494144557088999407,Toysy,,THRIVETECH INC,Toys & Hobbies,404726.25,3547,,,Clay Company Domain,Earlier site removed after check: name in site title; category does not match
+731,7494144557088999407,Toysy,,THRIVETECH INC,Toys & Hobbies,404726.25,3547,thetoysy.com,Medium,Free search + site check,"Found by search, site opened and checked: name in site title; sells the right category; online store"
 732,7495931291720976403,SOME BY MI,SOME BY MI US,WITU HOUSE INC,Beauty & Personal Care,403761,24442,thesomebymi.com,Medium,Clay Company Domain,"Site opened, likely right: name in site title; sells the right category"
 733,7494179247942108173,Naom Inc.,,,Womenswear & Underwear,403482,1841,naom.co,Medium,Clay Company Domain,"Site opened, likely right: name in site title; some category match; online store"
 734,7495167384868915491,Giraffe Tools,Giraffe Tools,GIRAFFE TOOLS CORP,Household Appliances,402636.19,3009,giraffetools.com,High,Claude web search,"giraffetools.com warranty page, hose reels"

@@ -32,6 +32,9 @@ for k, (s, d, v, why) in best.items():
     if r['website']: continue
     r['website'] = d; r['source'] = 'Domain guess + site check'; r['confidence'] = 'High' if v == 'Confirmed' else 'Medium'
     r['note'] = 'Guessed address, site opened and checked: ' + why; st[('guess', v)] += 1
+for k, (d, note) in json.load(open(R + 'run/verify/search_keep.json')).items():
+    r = by[k]
+    if not r['website']: r.update(website=d, confidence='Medium', source='Free search + site check', note=note); st[('search', 'added')] += 1
 for r in rows:
     if r['website'] and not r.get('check') and r['source'] != 'Domain guess + site check': r['note'] = r['note'] or ''
 print(st)
