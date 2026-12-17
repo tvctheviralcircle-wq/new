@@ -31,7 +31,7 @@ except Exception: pass
 t = json.load(open(R + 'run/people/test25_raw.json')); tmap = {i['id']: i['inputs']['Company Domain'] for i in json.load(open(R + 'run/people/test25.json'))['items']}
 recs = [(tmap[x['id']], x.get('result') or {}) for x in t['data']]
 for f in sorted(glob.glob(R + 'run/people/batch*_results.jsonl')):
-    recs += [(json.loads(l)['id'], json.loads(l).get('result') or {}) for l in open(f)]
+    recs += [(json.loads(l)['id'], json.loads(l).get('result') or {}) for l in open(f) if json.loads(l)['status'] == 'complete']
 looked = set()
 for dom, res in recs:
     looked.add(dom)
