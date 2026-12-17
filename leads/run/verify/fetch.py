@@ -8,7 +8,7 @@ async def one(cl, sem, rec):
     async with sem:
         for scheme in ('https://', 'https://www.', 'http://'):
             try:
-                r = await cl.get(scheme + rec['domain'], timeout=12)
+                r = await cl.get(scheme + rec['domain'], timeout=httpx.Timeout(14, pool=None))
                 html = r.text[:600000]
                 s = BeautifulSoup(html, 'lxml')
                 def meta(**kw):
@@ -32,7 +32,7 @@ async def main(inp, outp, conc=40):
     except FileNotFoundError: pass
     recs = [r for r in recs if r['key'] + '|' + r['domain'] not in done][:240]
     sem = asyncio.Semaphore(conc)
-    async with httpx.AsyncClient(headers=UA, follow_redirects=True, limits=httpx.Limits(max_connections=conc)) as cl:
+    async with httpx.AsyncClient(headers=UA, follow_redirects=True, limits=httpx.Limits(max_connections=None, max_keepalive_connections=0)) as cl:
         with open(outp, 'a') as f:
             for i, c in enumerate(asyncio.as_completed([one(cl, sem, r) for r in recs])):
                 f.write(json.dumps(await c) + '\n')
