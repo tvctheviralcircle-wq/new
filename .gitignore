@@ -12,3 +12,4 @@ leads/run/clay/approve_*
 __pycache__/
 leads/run/people/start_*
 leads/run/people/approve_*
+leads/run/people/bulk_status.json
