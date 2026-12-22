@@ -23,7 +23,9 @@ pick = {x['id']: x for x in json.load(open(R + 'run/email/picked.json'))}
 em = {}
 for x in json.load(open(R + 'run/email/test25_raw.json'))['data']: em[x['id']] = x
 for f in glob.glob(R + 'run/email/batch*_results.jsonl'):
-    for l in open(f): j = json.loads(l); em[j['id']] = j
+    for l in open(f):
+        j = json.loads(l)
+        if j['id'] not in em or j['status'] == 'complete': em[j['id']] = j
 def email_cols(site):
     if site not in pick: return ['', '', '', '']
     p = pick[site]; name, title = p['inputs']['Full Name'], p['meta']['title']

@@ -16,3 +16,4 @@ leads/run/people/bulk_status.json
 leads/run/email/start_*
 leads/run/email/approve_*
 leads/run/email/bulk_status.json
+leads/run/email/we_id.txt
