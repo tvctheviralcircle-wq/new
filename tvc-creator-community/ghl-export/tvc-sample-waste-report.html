@@ -1,0 +1,457 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Montserrat:wght@600;700;800;900&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" />
+<style>
+  /* TVC Sample Waste Report. Reached from the email the calculator triggers.
+     Everything is worked out from five numbers in the URL, so this page and
+     the calculator can never show different figures. */
+  #tvcr-root {
+    --rose: #CE4272; --plum: #8E397A; --indigo: #4C3481; --cream: #F5F0E8; --ink: #1A1A1A;
+    --soft: #3A3340; --muted: #5C4F63; --blush: #F6DCE6; --line: #E8D7E1; --lav: #C2B6CC;
+    --grad: linear-gradient(90deg, #CE4272, #4C3481);
+    --display: Montserrat, "Arial Black", system-ui, sans-serif;
+    width: 100%; position: relative; background: var(--cream); color: var(--ink);
+    font-family: Poppins, system-ui, sans-serif;
+    font-size: 16px; font-weight: 400; line-height: 1.5; letter-spacing: normal; text-align: left;
+    -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased;
+    overflow-x: hidden; overflow-x: clip;
+  }
+  #tvcr-root * { box-sizing: border-box; font-family: inherit; }
+  #tvcr-root h1, #tvcr-root h2, #tvcr-root h3, #tvcr-root p { margin: 0; font-size: inherit; line-height: inherit; color: inherit; }
+  #tvcr-root a { color: inherit; text-decoration: none; }
+  #tvcr-root img { max-width: 100%; display: block; }
+  #tvcr-root button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  #tvcr-root [hidden] { display: none !important; }
+  #tvcr-root :focus-visible { outline: 2px solid var(--plum); outline-offset: 3px; }
+
+  /* ---------- the bar above the report (never printed) ---------- */
+  #tvcr-root .tvcr-bar {
+    position: sticky; top: 0; z-index: 20; background: #000000; color: #FFFFFF;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 12px 20px;
+  }
+  #tvcr-root .tvcr-bar__who { font-family: var(--display); font-weight: 800; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+  #tvcr-root .tvcr-bar__acts { display: flex; align-items: center; gap: 10px; }
+  #tvcr-root .tvcr-btn {
+    display: inline-flex; align-items: center; gap: 8px; border-radius: 30px;
+    font-family: var(--display); font-weight: 800; font-size: 13px; line-height: 16px; padding: 10px 18px;
+    transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s, background-color .25s;
+  }
+  #tvcr-root .tvcr-btn--grad { background: var(--grad); color: #FFFFFF; box-shadow: 0 6px 18px rgba(206,66,114,.35); }
+  #tvcr-root .tvcr-btn--ghost { border: 1.5px solid rgba(255,255,255,.45); color: #FFFFFF; }
+  #tvcr-root .tvcr-btn:hover { transform: translateY(-1px); }
+  #tvcr-root .tvcr-btn--ghost:hover { background: rgba(255,255,255,.12); }
+  #tvcr-root .tvcr-btn svg { width: 15px; height: 15px; flex: none; }
+
+  #tvcr-root .tvcr-stage { padding: 26px 16px 56px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+
+  /* ---------- the A4 sheet ---------- */
+  #tvcr-root .tvcr-page {
+    width: 794px; min-height: 1123px; box-sizing: border-box;
+    background-color: #F5F0E8; background-image: radial-gradient(#DDD3C8 1px, transparent 1.3px); background-size: 22px 22px;
+    display: flex; flex-direction: column; overflow: hidden;
+    box-shadow: 0 24px 60px rgba(76,52,129,.22);
+  }
+  #tvcr-root .tvcr-head { height: 66px; flex-shrink: 0; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  #tvcr-root .tvcr-head__brand { display: flex; align-items: center; gap: 10px; }
+  #tvcr-root .tvcr-head__brand img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; }
+  #tvcr-root .tvcr-mark { font-family: var(--display); font-weight: 800; font-size: 11px; line-height: 14px; letter-spacing: .14em; color: var(--muted); }
+  #tvcr-root .tvcr-head__mid { display: flex; gap: 24px; font-size: 11px; line-height: 14px; color: var(--muted); }
+  #tvcr-root .tvcr-head__pill { background: var(--grad); color: #FFFFFF; font-family: var(--display); font-weight: 800; font-size: 11px; line-height: 14px; padding: 6px 14px; border-radius: 30px; white-space: nowrap; }
+
+  #tvcr-root .tvcr-body { flex-grow: 1; padding: 12px 42px 22px; display: flex; flex-direction: column; gap: 12px; }
+  #tvcr-root .tvcr-eye { font-family: var(--display); font-weight: 800; font-size: 12px; line-height: 20px; letter-spacing: .14em; text-transform: uppercase; color: var(--plum); }
+
+  #tvcr-root .tvcr-title { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; }
+  #tvcr-root .tvcr-title__l { display: flex; flex-direction: column; gap: 10px; }
+  #tvcr-root .tvcr-h1 { font-family: var(--display); font-weight: 900; font-size: 34px; line-height: 1.04; letter-spacing: -.02em; text-transform: uppercase; display: flex; flex-direction: column; gap: 3px; }
+  #tvcr-root .tvcr-h1 span { display: block; width: -moz-fit-content; width: fit-content; }
+  #tvcr-root .tvcr-h1 .tvcr-h1__b { margin-left: 22px; background: var(--grad); color: #FFFFFF; padding: 1px 7px 3px; transform: rotate(-2deg); transform-origin: left center; }
+  #tvcr-root .tvcr-title__r { text-align: right; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  #tvcr-root .tvcr-title__r b { font-family: var(--display); font-weight: 800; font-size: 15px; color: var(--ink); }
+
+  /* hero */
+  #tvcr-root .tvcr-hero { background: linear-gradient(140deg, #CE4272 0%, #4C3481 100%); border-radius: 22px; padding: 18px 24px; display: grid; grid-template-columns: 1fr 1.05fr; gap: 26px; align-items: center; box-shadow: 0 10px 30px rgba(76,52,129,.22); color: #FFFFFF; }
+  #tvcr-root .tvcr-hero__k { font-family: var(--display); font-weight: 800; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+  #tvcr-root .tvcr-hero__n { margin-top: 6px; font-family: var(--display); font-weight: 900; font-size: 56px; line-height: 1; letter-spacing: -.02em; }
+  #tvcr-root .tvcr-hero__s { margin-top: 6px; font-size: 14px; }
+  #tvcr-root .tvcr-bars { display: flex; flex-direction: column; gap: 10px; }
+  #tvcr-root .tvcr-bar3 { display: grid; grid-template-columns: 130px 1fr 38px; gap: 10px; align-items: center; }
+  #tvcr-root .tvcr-bar3 span:first-child { font-size: 12px; line-height: 16px; }
+  #tvcr-root .tvcr-bar3 i { display: block; height: 14px; background: rgba(255,255,255,.18); border-radius: 10px; overflow: hidden; }
+  #tvcr-root .tvcr-bar3 i b { display: block; height: 100%; background: #FFFFFF; border-radius: 10px; }
+  #tvcr-root .tvcr-bar3 span:last-child { font-family: var(--display); font-weight: 900; font-size: 15px; text-align: right; }
+
+  /* numbers */
+  #tvcr-root .tvcr-nums { display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; border-top: 1px solid var(--ink); }
+  #tvcr-root .tvcr-num { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  #tvcr-root .tvcr-num__k { font-size: 12px; line-height: 16px; color: var(--muted); }
+  #tvcr-root .tvcr-num__v { font-family: var(--display); font-weight: 800; font-size: 13.5px; line-height: 17px; color: var(--ink); text-align: right; }
+  #tvcr-root .tvcr-num__v small { display: block; font-family: Poppins, system-ui, sans-serif; font-size: 11px; font-weight: 400; }
+  #tvcr-root .tvcr-left { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; background: #111111; border-radius: 40px; padding: 8px 10px 8px 22px; gap: 12px; }
+  #tvcr-root .tvcr-left__k { font-family: var(--display); font-weight: 800; font-size: 13px; color: #FFFFFF; }
+  #tvcr-root .tvcr-left__v { background: var(--grad); border-radius: 30px; padding: 6px 14px; font-family: var(--display); font-weight: 900; font-size: 15px; color: #FFFFFF; white-space: nowrap; }
+  #tvcr-root .tvcr-left__v em { font-style: normal; font-weight: 600; font-size: 12px; }
+
+  /* weakest */
+  #tvcr-root .tvcr-weak { display: grid; grid-template-columns: 230px 1fr; gap: 20px; align-items: start; }
+  #tvcr-root .tvcr-weak__n { margin-top: 6px; font-family: var(--display); font-weight: 900; font-size: 46px; line-height: 1; color: var(--plum); }
+  #tvcr-root .tvcr-ring { position: relative; display: inline-block; white-space: nowrap; margin: 0 .3em; }
+  #tvcr-root .tvcr-ring svg { position: absolute; top: -8px; right: -14px; bottom: -6px; left: -12px; width: calc(100% + 26px); height: calc(100% + 14px); overflow: visible; pointer-events: none; }
+  #tvcr-root .tvcr-weak__l { margin-top: 8px; font-family: var(--display); font-weight: 800; font-size: 14px; line-height: 18px; }
+  #tvcr-root .tvcr-weak__p { display: flex; flex-direction: column; gap: 8px; }
+  #tvcr-root .tvcr-weak__p p { font-size: 13px; line-height: 21px; }
+  #tvcr-root .tvcr-weak__p p:last-child { font-weight: 600; font-style: italic; color: var(--plum); }
+  #tvcr-root .tvcr-weak__p b { font-weight: 700; }
+
+  /* fixes */
+  #tvcr-root .tvcr-fixhead { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  #tvcr-root .tvcr-scrawl { display: inline-flex; align-items: center; gap: 6px; transform: rotate(-3deg); }
+  #tvcr-root .tvcr-scrawl span { font-family: Caveat, "Segoe Print", cursive; font-weight: 600; font-size: 21px; line-height: 1.05; color: var(--plum); }
+  #tvcr-root .tvcr-fixes { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  #tvcr-root .tvcr-fix { background: #FFFFFF; border-radius: 14px; box-shadow: 0 4px 20px rgba(76,52,129,.12); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; }
+  #tvcr-root .tvcr-fix i { flex: none; display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #8E397B; color: #FFFFFF; font-family: var(--display); font-style: normal; font-weight: 900; font-size: 10px; }
+  #tvcr-root .tvcr-fix p { font-size: 11.5px; line-height: 16px; }
+  #tvcr-root .tvcr-fix b { font-family: var(--display); font-weight: 800; }
+  #tvcr-root .tvcr-note { font-size: 11px; line-height: 16px; color: var(--muted); font-style: italic; }
+
+  /* footnotes + bridge */
+  #tvcr-root .tvcr-foot2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: end; }
+  #tvcr-root .tvcr-maths { display: flex; flex-direction: column; gap: 2px; }
+  #tvcr-root .tvcr-maths div { font-size: 9.5px; line-height: 13px; color: var(--muted); }
+  #tvcr-root .tvcr-maths .tvcr-eye { font-size: 9.5px; line-height: 14px; margin-bottom: 4px; }
+  #tvcr-root .tvcr-bridge { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  #tvcr-root .tvcr-bridge p { font-size: 12.5px; line-height: 20px; }
+  #tvcr-root .tvcr-bridge a { display: inline-flex; align-items: center; background: var(--grad); border-radius: 40px; padding: 12px 22px; font-family: var(--display); font-weight: 800; font-size: 14px; line-height: 18px; color: #FFFFFF; box-shadow: 0 6px 18px rgba(206,66,114,.3); }
+  #tvcr-root .tvcr-end { margin-top: auto; }
+  #tvcr-root .tvcr-end div { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 11px; line-height: 15px; color: var(--muted); }
+  #tvcr-root .tvcr-end b { font-family: var(--display); font-weight: 700; }
+
+  /* ---------- no numbers in the link ---------- */
+  #tvcr-root .tvcr-empty { max-width: 520px; margin: 60px auto; text-align: center; display: flex; flex-direction: column; gap: 16px; align-items: center; }
+  #tvcr-root .tvcr-empty h1 { font-family: var(--display); font-weight: 900; font-size: 30px; line-height: 1.1; text-transform: uppercase; }
+  #tvcr-root .tvcr-empty p { font-size: 16px; line-height: 26px; color: var(--soft); }
+
+  /* ---------- phones: the sheet stops being a sheet ---------- */
+  @media (max-width: 860px) {
+    #tvcr-root .tvcr-stage { padding: 16px 12px 44px; }
+    #tvcr-root .tvcr-page { width: 100%; min-height: 0; border-radius: 18px; box-shadow: 0 14px 36px rgba(76,52,129,.18); }
+    #tvcr-root .tvcr-head { height: auto; padding: 14px 18px; flex-wrap: wrap; gap: 10px; }
+    #tvcr-root .tvcr-head__mid { display: none; }
+    #tvcr-root .tvcr-body { padding: 16px 18px 22px; gap: 20px; }
+    #tvcr-root .tvcr-title { flex-direction: column; align-items: flex-start; gap: 12px; }
+    #tvcr-root .tvcr-title__r { text-align: left; }
+    #tvcr-root .tvcr-h1 { font-size: 30px; }
+    #tvcr-root .tvcr-h1 .tvcr-h1__b { margin-left: 0; }
+    #tvcr-root .tvcr-hero { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
+    #tvcr-root .tvcr-hero__n { font-size: 46px; }
+    #tvcr-root .tvcr-bar3 { grid-template-columns: 112px 1fr 34px; }
+    #tvcr-root .tvcr-nums { grid-template-columns: 1fr; }
+    #tvcr-root .tvcr-weak { grid-template-columns: 1fr; gap: 14px; }
+    #tvcr-root .tvcr-weak__n { font-size: 40px; }
+    #tvcr-root .tvcr-fixes { grid-template-columns: 1fr; }
+    #tvcr-root .tvcr-fix p { font-size: 13px; line-height: 19px; }
+    #tvcr-root .tvcr-foot2 { grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    #tvcr-root .tvcr-bridge a { width: 100%; justify-content: center; }
+    #tvcr-root .tvcr-end div { flex-direction: column; gap: 4px; text-align: center; }
+    #tvcr-root .tvcr-bar { flex-direction: column; align-items: stretch; gap: 10px; }
+    #tvcr-root .tvcr-bar__acts { justify-content: stretch; }
+    #tvcr-root .tvcr-bar__acts .tvcr-btn { flex: 1; justify-content: center; }
+  }
+
+  /* ---------- print: back to one exact A4 sheet ---------- */
+  @media print {
+    @page { size: A4; margin: 0; }
+    #tvcr-root { background: #FFFFFF; }
+    #tvcr-root .tvcr-bar, #tvcr-root .tvcr-hint { display: none !important; }
+    #tvcr-root .tvcr-stage { padding: 0; display: block; }
+    #tvcr-root .tvcr-page {
+      width: 794px; min-height: 1123px; border-radius: 0; box-shadow: none;
+      margin: 0; page-break-after: avoid;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    #tvcr-root .tvcr-head { height: 66px; padding: 0 40px; flex-wrap: nowrap; }
+    #tvcr-root .tvcr-head__mid { display: flex; }
+    #tvcr-root .tvcr-body { padding: 12px 42px 22px; gap: 12px; }
+    #tvcr-root .tvcr-title { flex-direction: row; align-items: flex-end; }
+    #tvcr-root .tvcr-title__r { text-align: right; }
+    #tvcr-root .tvcr-h1 { font-size: 34px; }
+    #tvcr-root .tvcr-h1 .tvcr-h1__b { margin-left: 22px; }
+    #tvcr-root .tvcr-hero { grid-template-columns: 1fr 1.05fr; gap: 26px; padding: 18px 24px; }
+    #tvcr-root .tvcr-hero__n { font-size: 56px; }
+    #tvcr-root .tvcr-bar3 { grid-template-columns: 130px 1fr 38px; }
+    #tvcr-root .tvcr-nums { grid-template-columns: 1fr 1fr; }
+    #tvcr-root .tvcr-weak { grid-template-columns: 230px 1fr; }
+    #tvcr-root .tvcr-weak__n { font-size: 46px; }
+    #tvcr-root .tvcr-fixes { grid-template-columns: 1fr 1fr 1fr; }
+    #tvcr-root .tvcr-fix p { font-size: 11.5px; line-height: 16px; }
+    #tvcr-root .tvcr-foot2 { grid-template-columns: 1.3fr 1fr; align-items: end; }
+    #tvcr-root .tvcr-end div { flex-direction: row; text-align: left; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #tvcr-root *, #tvcr-root *::before, #tvcr-root *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  }
+</style>
+
+<div id="tvcr-root">
+  <div class="tvcr-bar" id="tvcrBar" hidden>
+    <span class="tvcr-bar__who" id="tvcrWho">Your sample waste report</span>
+    <span class="tvcr-bar__acts">
+      <button type="button" class="tvcr-btn tvcr-btn--ghost" id="tvcrPrint">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3Zm-3 11H8v-5h8v5Zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2ZM18 3H6v4h12V3Z"/></svg>
+        Download PDF
+      </button>
+      <a class="tvcr-btn tvcr-btn--grad" id="tvcrCta" href="#">Book a call <span aria-hidden="true">→</span></a>
+    </span>
+  </div>
+
+  <div class="tvcr-stage" id="tvcrStage">
+    <noscript><p style="padding:40px 16px;text-align:center">This report needs JavaScript turned on.</p></noscript>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ====================== EDIT THESE ======================
+     These must match the calculator, or the report will show different
+     numbers from the screen the visitor already saw.
+       DEFAULT_GMV_PER_VIDEO / COMMUNITY_TARGET / VIDEOS_PER_MONTH
+       ACTIVATION_FLOOR / RETURN_FLOOR  pick the weakest number
+       SMALL_BRAND_SAMPLES              picks which closing button shows
+     CALCULATOR_URL is where someone goes if the link has no numbers in it. */
+  var DEFAULT_GMV_PER_VIDEO = 31;
+  var COMMUNITY_TARGET      = 0.30;
+  var VIDEOS_PER_MONTH      = 4;
+  var ACTIVATION_FLOOR      = 30;
+  var RETURN_FLOOR          = 30;
+  var SMALL_BRAND_SAMPLES   = 200;
+  var CALCULATOR_URL        = 'https://theviralcircle.io/sample-waste-calculator';
+  var LANDING_URL           = 'https://theviralcircle.io/creatorcommunity';
+  var CREATOR_READY_URL     = 'https://theviralcircle.io/booking-page';
+  var LOGO_URL              = 'data:image/webp;base64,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';
+  /* ======================================================== */
+
+  var fmt   = function (n) { return Math.round(n).toLocaleString('en-US'); };
+  var money = function (n) { return '$' + fmt(n); };
+  var esc   = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var BLOCK_NAME = { A: 'Activation', B: 'Repeat posting', C: 'Value per video' };
+
+  /* ---- the calculator's own maths, unchanged ---- */
+  function calc(a) {
+    var S = +a.samples || 0, C = +a.cost || 0, p1 = (+a.post_once || 0) / 100, p2 = (+a.post_again || 0) / 100;
+    var G = a.gmv_per_video != null && a.gmv_per_video !== '' ? +a.gmv_per_video : DEFAULT_GMV_PER_VIDEO;
+    var T = a.target != null ? +a.target / 100 : COMMUNITY_TARGET, V = a.videos != null ? +a.videos : VIDEOS_PER_MONTH;
+    var spend = S * C;
+    var posters = S * p1;
+    var neverCreators = S - posters;
+    var wasted = spend * (1 - p1);
+    var repeaters = posters * p2;
+    var oneTime = posters - repeaters;
+    var repeatRate = S ? repeaters / S : 0;
+    var videosNow = oneTime + repeaters * V;
+    var targetVideos = S * T * V;
+    var extraVideos = Math.max(0, targetVideos - videosNow);
+    var revenueLeft = extraVideos * G;
+    var cpv = videosNow > 0 ? spend / videosNow : null;
+    var block = p1 * 100 < ACTIVATION_FLOOR ? 'A' : p2 * 100 < RETURN_FLOOR ? 'B' : 'C';
+    return { S: S, C: C, p1: p1, p2: p2, G: G, T: T, V: V, spend: spend, posters: posters, neverCreators: neverCreators,
+             wasted: wasted, repeaters: repeaters, oneTime: oneTime, repeatRate: repeatRate, videosNow: videosNow,
+             targetVideos: targetVideos, extraVideos: extraVideos, revenueLeft: revenueLeft, cpv: cpv, block: block };
+  }
+
+  /* ---- the calculator's own copy, unchanged ---- */
+  function weak(c) {
+    var pc = function (x) { return Math.round(x * 100) + '%'; };
+    if (c.block === 'A') return {
+      stat: '<i>' + pc(c.p1) + '</i> of sampled creators post',
+      lines: ['<b>' + fmt(c.neverCreators) + ' creators a month</b> receive your product and never film it. That costs you <b>' + money(c.wasted) + ' a month</b>.',
+              'This is an activation problem. It\'s decided in the first 48 hours after the sample lands, when most brands say nothing.'],
+      fixes: [['The 48-hour message', 'Message every creator within 48 hours of delivery. End on a question, so they reply.'],
+              ['The one-page brief', 'The 3 angles that sell your product, with example hooks, so they don\'t have to guess.'],
+              ['The day 3 follow-up', 'No reply after 3 days? Send the brief anyway and name the easiest angle to film.']] };
+    if (c.block === 'B') return {
+      stat: '<i>' + pc(c.p2) + '</i> of your posters come back',
+      lines: ['<b>' + fmt(c.oneTime) + ' creators a month</b> post once and vanish.',
+              'A creator\'s first video earns about $7. Their tenth is worth about $55 (Deren Baker, Flywheel). Most of your creators never get past the first.',
+              'This is a feedback and incentive problem. Nobody told them the first video was noticed, and the second one pays the same as the first.'],
+      fixes: [['First-video feedback', 'Within 3 days of their first post, tell them one thing that worked and one thing to try next.'],
+              ['A reason to post again', 'Set a reward for the 2nd, 3rd and 5th video, and tell them before they film.'],
+              ['Somewhere to belong', 'Put your first 10 posters in one group and share a win every week.']] };
+    return {
+      stat: '<i>' + money(c.G) + '</i> GMV per video',
+      lines: ['Your creators post, and they come back. But each video earns <b>' + money(c.G) + '</b>, and each posted video costs you about <b>' + (c.cpv != null ? money(c.cpv) : '$0') + '</b> in samples.',
+              'This is a brief, product or listing problem. Creators are filming, but not the angles that sell.'],
+      fixes: [['Rebuild the brief from your best videos', 'Open your five best-selling videos and write down how each one starts. Those are your angles.'],
+              ['Give feedback on the first 3 seconds', 'That\'s where most videos win or lose the sale.'],
+              ['Share the top video every week', 'Show every creator what\'s selling and why.']],
+      note: 'If your videos get views but no sales, check your listing and price before you change the brief.' };
+  }
+
+  /* the stat arrives as "<i>10%</i> of your posters come back": the number
+     is what gets the hand-drawn ring, the rest is the line under it */
+  function splitStat(html) {
+    var m = /^<i>(.*?)<\/i>\s*(.*)$/.exec(html);
+    return m ? { n: m[1], rest: m[2] } : { n: html, rest: '' };
+  }
+
+  var RING = '<svg aria-hidden="true" viewBox="0 0 200 60" preserveAspectRatio="none">' +
+    '<path d="M 22 10 C 70 -3, 168 -1, 193 20 C 207 38, 152 58, 94 57 C 32 56, 3 45, 6 29 C 9 15, 42 5, 80 3" ' +
+    'fill="none" stroke="#CE4272" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>';
+
+  var ARROW = '<svg aria-hidden="true" width="58" height="44" viewBox="0 0 58 44" style="flex-shrink:0;overflow:visible">' +
+    '<path d="M 54 8 C 40 30, 24 34, 6 30" fill="none" stroke="#CE4272" stroke-width="2.4" stroke-linecap="round"/>' +
+    '<path d="M 15 22 L 5 30 L 16 37" fill="none" stroke="#CE4272" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function num(k, v, sub) {
+    return '<div class="tvcr-num"><span class="tvcr-num__k">' + k + '</span>' +
+           '<span class="tvcr-num__v">' + v + (sub ? '<small>' + sub + '</small>' : '') + '</span></div>';
+  }
+  function bar(label, pct, value) {
+    return '<div class="tvcr-bar3"><span>' + label + '</span>' +
+           '<i><b style="width:' + Math.max(0, Math.min(100, pct)).toFixed(1) + '%"></b></i>' +
+           '<span>' + value + '</span></div>';
+  }
+
+  function sheet(c, first) {
+    var w = weak(c), st = splitStat(w.stat);
+    var small = c.S < SMALL_BRAND_SAMPLES;
+    var pct = function (x) { return (c.S ? (x / c.S) * 100 : 0); };
+
+    return '<div class="tvcr-page" id="tvcrPage">' +
+      '<div class="tvcr-head">' +
+        '<div class="tvcr-head__brand">' + (LOGO_URL.indexOf('TVC_LOGO') === 0 ? '' : '<img src="' + LOGO_URL + '" alt="" width="26" height="26" />') +
+          '<span class="tvcr-mark">THE VIRAL CIRCLE</span></div>' +
+        '<div class="tvcr-head__mid"><div>Sample waste report</div><div>Your numbers</div></div>' +
+        '<span class="tvcr-head__pill">Your report</span>' +
+      '</div>' +
+
+      '<div class="tvcr-body">' +
+        '<div class="tvcr-title"><div class="tvcr-title__l">' +
+          '<p class="tvcr-eye">The Viral Circle &middot; Your sample waste report</p>' +
+          '<h1 class="tvcr-h1"><span>Your sample</span><span class="tvcr-h1__b">waste report.</span></h1>' +
+        '</div><div class="tvcr-title__r">Prepared for<br><b>' + esc(first || 'you') + '</b></div></div>' +
+
+        '<div class="tvcr-hero"><div>' +
+          '<div class="tvcr-hero__k">Spent on creators who never post</div>' +
+          '<div class="tvcr-hero__n">' + money(c.wasted) + '</div>' +
+          '<div class="tvcr-hero__s">a month, <b>' + money(c.wasted * 12) + '</b> a year</div>' +
+        '</div><div class="tvcr-bars">' +
+          bar('Sampled', 100, fmt(c.S)) +
+          bar('Posted', pct(c.posters), fmt(c.posters)) +
+          bar('Posted twice or more', pct(c.repeaters), fmt(c.repeaters)) +
+        '</div></div>' +
+
+        '<div>' +
+          '<p class="tvcr-eye">Your numbers</p>' +
+          '<div class="tvcr-nums">' +
+            num('Samples a month', fmt(c.S)) +
+            num('Cost per sample', money(c.C)) +
+            num('GMV per video', money(c.G)) +
+            num('Monthly sample spend', money(c.spend)) +
+            num('Creators who post at least once', fmt(c.posters) + ' (' + Math.round(c.p1 * 100) + '%)') +
+            num('Creators who never post', fmt(c.neverCreators)) +
+            num('Repeat-post rate', Math.round(c.repeatRate * 1000) / 10 + '%', fmt(c.repeaters) + ' creators with 2+ videos') +
+            num('Cost per posted video', c.cpv != null ? 'about ' + money(c.cpv) : '—') +
+          '</div>' +
+          '<div class="tvcr-left"><span class="tvcr-left__k">Left on the table</span>' +
+            '<span class="tvcr-left__v">about ' + money(c.revenueLeft) + ' <em>a month</em></span></div>' +
+        '</div>' +
+
+        '<div class="tvcr-weak"><div>' +
+          '<p class="tvcr-eye">Your weakest number</p>' +
+          '<div class="tvcr-weak__n"><span class="tvcr-ring">' + st.n + RING + '</span></div>' +
+          '<div class="tvcr-weak__l">' + st.rest + '</div>' +
+        '</div><div class="tvcr-weak__p">' + w.lines.map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div></div>' +
+
+        '<div style="display:flex;flex-direction:column;gap:8px">' +
+          '<div class="tvcr-fixhead"><p class="tvcr-eye">The 3 fixes that move it first</p>' +
+            '<span class="tvcr-scrawl">' + ARROW + '<span>start with fix 1 this week</span></span></div>' +
+          '<div class="tvcr-fixes">' + w.fixes.map(function (f, i) {
+            return '<div class="tvcr-fix"><i>' + (i + 1) + '</i><p><b>' + f[0] + '.</b> ' + f[1] + '</p></div>';
+          }).join('') + '</div>' +
+          (w.note ? '<p class="tvcr-note">' + w.note + '</p>' : '') +
+        '</div>' +
+
+        '<div class="tvcr-foot2">' +
+          '<div class="tvcr-maths"><p class="tvcr-eye">How we worked this out</p>' +
+            '<div>Spent on creators who never post = samples &times; cost per sample &times; (1 &minus; % who post)</div>' +
+            '<div>Repeat-post rate = % who post &times; % who post again</div>' +
+            '<div>Left on the table = extra videos a month &times; GMV per video, if ' + Math.round(c.T * 100) + '% of sampled creators posted every week.</div>' +
+            '<div>' + Math.round(c.T * 100) + '% is what a creator community typically targets, not a promise.</div>' +
+            '<div>Extra videos = (samples &times; ' + Math.round(c.T * 100) + '% &times; ' + c.V + ' videos a month) &minus; videos you get now</div>' +
+            '<div>Cost per posted video = monthly sample spend &divide; videos you get now</div>' +
+          '</div>' +
+          '<div class="tvcr-bridge"><p>' +
+            (small ? 'You\'re sending fewer than ' + SMALL_BRAND_SAMPLES + ' samples a month. Run the check to see what to fix first.'
+                   : 'Fixing this for every creator, every month, is a full-time job. That\'s what we do.') +
+            '</p><a href="' + (small ? CREATOR_READY_URL : LANDING_URL) + '">' +
+            (small ? 'Run the Creator-Ready Check' : 'See How We Do It') + ' &rarr;</a></div>' +
+        '</div>' +
+
+        '<div class="tvcr-end"><div><span>The Viral Circle | Certified TikTok Shop Partner</span>' +
+          '<b>Sample Waste Report &middot; ' + BLOCK_NAME[c.block] + '</b></div></div>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function empty() {
+    return '<div class="tvcr-empty">' +
+      '<h1>We couldn\'t find your numbers.</h1>' +
+      '<p>This link is missing the answers it needs to build your report. Run the calculator again and we\'ll send you a fresh one &mdash; it takes about a minute.</p>' +
+      '<a class="tvcr-btn tvcr-btn--grad" href="' + CALCULATOR_URL + '" style="color:#fff">Run the calculator &rarr;</a></div>';
+  }
+
+  function init() {
+    var root = document.getElementById('tvcr-root');
+    if (!root || root.getAttribute('data-tvcr-ready')) return;
+    root.setAttribute('data-tvcr-ready', '1');
+
+    /* GHL wrappers with overflow hidden would clip the sticky bar */
+    for (var el = root.parentElement; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+      var o = window.getComputedStyle(el);
+      if (o.overflowX === 'hidden') el.style.overflowX = 'clip';
+      if (o.overflowY === 'hidden') el.style.overflowY = 'visible';
+    }
+
+    var qs;
+    try { qs = new URLSearchParams(window.location.search); } catch (e) { qs = null; }
+    var g = function (k) { return qs ? qs.get(k) : null; };
+    var n = function (k) { var v = g(k); return v == null || v === '' ? null : +v; };
+
+    var samples = n('s'), cost = n('c'), p1 = n('p1'), p2 = n('p2');
+    var ok = [samples, cost, p1, p2].every(function (v) { return v != null && isFinite(v) && v >= 0; }) && samples > 0;
+
+    var stage = document.getElementById('tvcrStage');
+
+    if (!ok) { stage.innerHTML = empty(); return; }
+
+    var first = (g('n') || '').trim().split(/\s+/)[0] || '';
+    var c = calc({
+      samples: samples, cost: cost, post_once: p1, post_again: p2,
+      gmv_per_video: n('g'), target: n('t'), videos: n('v')
+    });
+
+    stage.innerHTML = sheet(c, first);
+
+    /* the bar only appears once there is a report under it */
+    var bar = document.getElementById('tvcrBar');
+    bar.hidden = false;
+    if (first) document.getElementById('tvcrWho').textContent = first + "'s sample waste report";
+
+    var cta = document.getElementById('tvcrCta');
+    cta.setAttribute('href', c.S < SMALL_BRAND_SAMPLES ? CREATOR_READY_URL : LANDING_URL);
+    cta.innerHTML = (c.S < SMALL_BRAND_SAMPLES ? 'Run the Creator-Ready Check' : 'Book a call') + ' <span aria-hidden="true">&rarr;</span>';
+
+    /* the browser names the PDF after the page title */
+    try { document.title = 'Sample Waste Report' + (first ? ' - ' + first : '') + ' - The Viral Circle'; } catch (e) {}
+
+    document.getElementById('tvcrPrint').addEventListener('click', function () { window.print(); });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
