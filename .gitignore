@@ -13,3 +13,6 @@ __pycache__/
 leads/run/people/start_*
 leads/run/people/approve_*
 leads/run/people/bulk_status.json
+leads/run/email/start_*
+leads/run/email/approve_*
+leads/run/email/bulk_status.json

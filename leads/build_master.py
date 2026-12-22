@@ -18,7 +18,23 @@ for f in glob.glob(R + 'run/people/batch*_results.jsonl'):
 hdr = ['Sales rank', 'Store name', 'Brand name', 'Company name', 'Lead type (guess)', 'Main category', 'Subcategory', 'Nov 2026 sales ($)', 'Units sold', 'Sales growth %', 'Linked creators', 'Products with sales', 'Shop rating',
        'Website', 'Website confidence', 'Website found by', 'People status', 'People found', 'Decision makers found']
 for i in range(1, 6): hdr += [f'Decision maker {i}', f'DM {i} title', f'DM {i} LinkedIn']
-hdr += ['Website note', 'Seller ID', 'FastMoss link']
+hdr += ['Email contact', 'Email contact title', 'Work email', 'Email check', 'Website note', 'Seller ID', 'FastMoss link']
+pick = {x['id']: x for x in json.load(open(R + 'run/email/picked.json'))}
+em = {}
+for x in json.load(open(R + 'run/email/test25_raw.json'))['data']: em[x['id']] = x
+for f in glob.glob(R + 'run/email/batch*_results.jsonl'):
+    for l in open(f): j = json.loads(l); em[j['id']] = j
+def email_cols(site):
+    if site not in pick: return ['', '', '', '']
+    p = pick[site]; name, title = p['inputs']['Full Name'], p['meta']['title']
+    j = em.get(site)
+    if not j: return [name, title, '', 'Not looked up yet']
+    if j['status'] != 'complete': return [name, title, '', 'Not looked up (credits ran out)']
+    e = (j.get('result') or {}).get('Work Email', '')
+    if not e: return [name, title, '', 'No email found']
+    ed = e.split('@')[-1].lower(); root = site.lower()
+    ok = ed == root or ed.endswith('.' + root) or root.endswith('.' + ed)
+    return [name, title, e, 'Email at brand domain' if ok else 'Email at another domain: check']
 out = []; st = collections.Counter()
 for sid, w in web.items():
     f = fm[sid]; rk = int(w['rank']); site = w['website']
@@ -32,6 +48,7 @@ for sid, w in web.items():
     for i in range(5):
         p = dm[rk][i] if i < len(dm[rk]) else None
         row += [p[6], p[7], p[8]] if p else ['', '', '']
+    row += email_cols(site) if site in looked else ['', '', '', '']
     row += [w['note'], sid, f[15]]
     out.append(row)
 out.sort(key=lambda r: r[0]); print(st, len(out))
@@ -45,13 +62,13 @@ def put(ws, hdr, data, widths, money=None):
     if money:
         for c in ws[money][1:]: c.number_format = '$#,##0'
     ws.freeze_panes = 'C2'; ws.auto_filter.ref = ws.dimensions; ws.row_dimensions[1].height = 32
-put(ws, hdr, out, [7, 28, 20, 26, 12, 22, 22, 14, 10, 10, 10, 10, 8, 26, 11, 22, 26, 8, 9] + [22, 34, 38] * 5 + [50, 20, 30], 'H')
+put(ws, hdr, out, [7, 28, 20, 26, 12, 22, 22, 14, 10, 10, 10, 10, 8, 26, 11, 22, 26, 8, 9] + [22, 34, 38] * 5 + [22, 30, 32, 26, 50, 20, 30], 'H')
 ph = ['Sales rank', 'Store name', 'Brand name', 'Nov sales ($)', 'Linked creators', 'Website', 'Name', 'Job title', 'LinkedIn', 'Location']
 put(wb.create_sheet('Decision makers'), ph, dm_rows, [9, 28, 22, 15, 12, 26, 24, 40, 44, 30], 'D')
 put(wb.create_sheet('All people'), ph + ['Picked as decision maker'], all_rows, [9, 28, 22, 15, 12, 26, 24, 40, 44, 30, 12], 'D')
 s = wb.create_sheet('Summary'); n = len(out)
 have = sum(1 for r in out if r[13])
-for line in [('US TikTok Shop master lead sheet (local US shops, $10K+ Nov 2026 sales, 50+ linked creators)', ''), ('', ''), ('Shops', n), ('With a website', have), ('  High confidence', sum(1 for r in out if r[14] == 'High')), ('  Medium confidence', sum(1 for r in out if r[14] == 'Medium')), ('  Low confidence (unconfirmed)', sum(1 for r in out if r[14] == 'Low')), ('No website', n - have), ('', '')] + [(k, v) for k, v in st.most_common()] + [('', ''), ('Decision makers (rows)', len(dm_rows)), ('All people (rows)', len(all_rows)), ('Emails', 'Not looked up yet')]:
+for line in [('US TikTok Shop master lead sheet (local US shops, $10K+ Nov 2026 sales, 50+ linked creators)', ''), ('', ''), ('Shops', n), ('With a website', have), ('  High confidence', sum(1 for r in out if r[14] == 'High')), ('  Medium confidence', sum(1 for r in out if r[14] == 'Medium')), ('  Low confidence (unconfirmed)', sum(1 for r in out if r[14] == 'Low')), ('No website', n - have), ('', '')] + [(k, v) for k, v in st.most_common()] + [('', ''), ('Decision makers (rows)', len(dm_rows)), ('All people (rows)', len(all_rows)), ('Work emails found', sum(1 for r in out if r[hdr.index('Work email')])), ('  at the brand domain', sum(1 for r in out if r[hdr.index('Email check')] == 'Email at brand domain')), ('  at another domain (check)', sum(1 for r in out if r[hdr.index('Email check')].startswith('Email at another')))]:
     s.append(list(line))
 s.column_dimensions['A'].width = 80; s.column_dimensions['B'].width = 18; s['A1'].font = Font(bold=True)
 wb.move_sheet('Summary', offset=-3)
