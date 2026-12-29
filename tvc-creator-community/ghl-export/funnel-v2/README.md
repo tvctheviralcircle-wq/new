@@ -28,7 +28,7 @@ the calendar. Worth renaming during the move to a custom host.
   calendar link. It previously carried `?event_id=...`, so every visitor
   rescheduled one specific appointment.
 - RESOLVED (2026-12-29): steps 2 and 3 now have their own inbound webhooks
-  (`8ed07661...` and `98d2ce86...`), replacing the shared one they used
+  (`8ed07661...` and `cf7c87c9...`), replacing the shared one they used
   before. One webhook per page, matching the three lead magnets.
 - Step 2 posts to its webhook on every answered screen. The post is gated
   behind `if (!email) return`, so posting starts only once an email exists:
