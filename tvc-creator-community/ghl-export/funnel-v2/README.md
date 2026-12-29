@@ -24,10 +24,13 @@ the calendar. Worth renaming during the move to a custom host.
 
 ## Known issues
 
-- `RESCHEDULE_URL` on step 5 carries `?event_id=...`, which is one specific
-  appointment's reschedule link, so every visitor reschedules that same
-  booking. Should be the plain calendar link.
-- Steps 2 and 3 still post to the old shared webhook `85c19506`. Each needs
-  its own inbound webhook, as the three lead magnets now have.
-- Step 2 posts to its webhook on every answered screen (~14-16 per person).
-  GHL bills the Inbound Webhook trigger per execution.
+- RESOLVED (2026-12-29): `RESCHEDULE_URL` on step 5 now uses the plain
+  calendar link. It previously carried `?event_id=...`, so every visitor
+  rescheduled one specific appointment.
+- RESOLVED (2026-12-29): steps 2 and 3 now have their own inbound webhooks
+  (`8ed07661...` and `98d2ce86...`), replacing the shared one they used
+  before. One webhook per page, matching the three lead magnets.
+- Step 2 posts to its webhook on every answered screen. The post is gated
+  behind `if (!email) return`, so posting starts only once an email exists:
+  ~11-13 per person, not 14-16. Kept deliberately for per-screen drop-off
+  data. GHL bills the Inbound Webhook trigger per execution.
