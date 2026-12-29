@@ -1,0 +1,216 @@
+{
+  "workspace": {
+    "id": "1525520",
+    "name": "The’s Workspace"
+  },
+  "routineRunId": "run_0tq4cme7CPmrX7v4fz3",
+  "mode": "inline",
+  "total": 31,
+  "finished": 31,
+  "status": "complete",
+  "data": [
+    {
+      "id": "e12_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "madison@foursigmatic.com"
+      }
+    },
+    {
+      "id": "e2_1",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e31_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "luke@luckyegg.co"
+      }
+    },
+    {
+      "id": "e40_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "rosie@byrosiejane.com"
+      }
+    },
+    {
+      "id": "e12_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "tero@foursigmatic.com"
+      }
+    },
+    {
+      "id": "e2_0",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e40_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "kristina.arellano@byrosiejane.com"
+      }
+    },
+    {
+      "id": "e6_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "keeley.ramseyer@theouai.com"
+      }
+    },
+    {
+      "id": "e46_0",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e23_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "sora@jiyuskin.com"
+      }
+    },
+    {
+      "id": "e45_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "sami@oudlash.com"
+      }
+    },
+    {
+      "id": "e32_0",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e45_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "sean.j@titaniotech.com"
+      }
+    },
+    {
+      "id": "e6_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "lauren.rosenberg@theouai.com"
+      }
+    },
+    {
+      "id": "e10_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "alove@dudewipes.com"
+      }
+    },
+    {
+      "id": "e24_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "muneeba@zoyava.co"
+      }
+    },
+    {
+      "id": "e46_1",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e33_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "kpetroff@shopmissa.com"
+      }
+    },
+    {
+      "id": "e33_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "jb@baikbrands.com"
+      }
+    },
+    {
+      "id": "e43_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "anastasia_galkina@vans.com"
+      }
+    },
+    {
+      "id": "e3_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "jessica.bieber@junklessfoods.com"
+      }
+    },
+    {
+      "id": "e29_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "mike@120life.com"
+      }
+    },
+    {
+      "id": "e29_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "adi@120life.com"
+      }
+    },
+    {
+      "id": "e10_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "eli@dudewipes.com"
+      }
+    },
+    {
+      "id": "e3_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "julia.rashty@junklessfoods.com"
+      }
+    },
+    {
+      "id": "e9_0",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e17_0",
+      "status": "complete",
+      "result": {
+        "Work Email": "muzhuoer@insta360.com"
+      }
+    },
+    {
+      "id": "e24_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "tamara@zoyava.co"
+      }
+    },
+    {
+      "id": "e15_0",
+      "status": "complete",
+      "result": {}
+    },
+    {
+      "id": "e23_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "nate@jiyuskin.com"
+      }
+    },
+    {
+      "id": "e31_1",
+      "status": "complete",
+      "result": {
+        "Work Email": "mathias@luckyegg.co"
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "error": {
+    "code": "approval_required",
+    "message": "Approval required for this action. Use details.actionApprovalRequestId as <requestId>: inspect it with `clay approvals get <requestId>`, ask the human to approve or deny it, and run the matching `clay approvals approve <requestId>` or `clay approvals deny <requestId>` command only after their explicit decision. If it shows an offeredRule, offer to always allow it in the same question.",
+    "details": {
+      "actionApprovalRequestId": "aar_0tq4cktUq6BTfcszH2E",
+      "action": "routines.run",
+      "category": "write",
+      "input": {
+        "callerEmail": "tvc.theviralcircle@gmail.com",
+        "workspaceId": 1525520,
+        "userId": 1844603,
+        "authorizationScope": {
+          "workspaceId": 1525520,
+          "allowedRoleGrants": null
+        },
+        "attribution": {
+          "productClient": "cli",
+          "clientOrigin": "user"
+        },
+        "routineId": "function:t_0tq1n3csiAN2adeGFrx",
+        "items": [
+          {
+            "id": "p1",
+            "inputs": {
+              "Company Domain": "glamourmodernfashion.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/glamour-modern-fashion"
+            }
+          },
+          {
+            "id": "p2",
+            "inputs": {
+              "Company Domain": "skillmaticsworld.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/skillmaticsworld"
+            }
+          },
+          {
+            "id": "p3",
+            "inputs": {
+              "Company Domain": "junklessfoods.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/junklessfoods"
+            }
+          },
+          {
+            "id": "p5",
+            "inputs": {
+              "Company Domain": "frodio.com"
+            }
+          },
+          {
+            "id": "p6",
+            "inputs": {
+              "Company Domain": "theouai.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/theouai"
+            }
+          },
+          {
+            "id": "p9",
+            "inputs": {
+              "Company Domain": "anker.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/ankerinnovations"
+            }
+          },
+          {
+            "id": "p10",
+            "inputs": {
+              "Company Domain": "dudewipes.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/dude-products-inc"
+            }
+          },
+          {
+            "id": "p11",
+            "inputs": {
+              "Company Domain": "imfish.com"
+            }
+          },
+          {
+            "id": "p12",
+            "inputs": {
+              "Company Domain": "foursigmatic.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/foursigmatic"
+            }
+          },
+          {
+            "id": "p13",
+            "inputs": {
+              "Company Domain": "yczfragrance.com"
+            }
+          },
+          {
+            "id": "p14",
+            "inputs": {
+              "Company Domain": "potaroma.com"
+            }
+          },
+          {
+            "id": "p15",
+            "inputs": {
+              "Company Domain": "countryoutfitter.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/countryoutfitter-onecountry"
+            }
+          },
+          {
+            "id": "p17",
+            "inputs": {
+              "Company Domain": "insta360.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/insta360"
+            }
+          },
+          {
+            "id": "p23",
+            "inputs": {
+              "Company Domain": "jiyuskin.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/jiyuskin"
+            }
+          },
+          {
+            "id": "p24",
+            "inputs": {
+              "Company Domain": "zoyava.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/zoyava"
+            }
+          },
+          {
+            "id": "p29",
+            "inputs": {
+              "Company Domain": "120life.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/120life"
+            }
+          },
+          {
+            "id": "p31",
+            "inputs": {
+              "Company Domain": "luckyegg.co",
+              "Company Social Profile URL": "https://www.linkedin.com/company/lucky-egg"
+            }
+          },
+          {
+            "id": "p32",
+            "inputs": {
+              "Company Domain": "katchme.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/katchmeuk"
+            }
+          },
+          {
+            "id": "p33",
+            "inputs": {
+              "Company Domain": "shopmissa.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/miss-a"
+            }
+          },
+          {
+            "id": "p40",
+            "inputs": {
+              "Company Domain": "byrosiejane.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/by-rosie-jane"
+            }
+          },
+          {
+            "id": "p43",
+            "inputs": {
+              "Company Domain": "vans.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/vans"
+            }
+          },
+          {
+            "id": "p45",
+            "inputs": {
+              "Company Domain": "oudlash.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/oudlash"
+            }
+          },
+          {
+            "id": "p46",
+            "inputs": {
+              "Company Domain": "justmovesupplements.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/just-move-supplements"
+            }
+          },
+          {
+            "id": "p47",
+            "inputs": {
+              "Company Domain": "joeboots.com",
+              "Company Social Profile URL": "https://www.linkedin.com/company/joe-boots-inc"
+            }
+          }
+        ],
+        "billInvokingUser": true
+      },
+      "display": {
+        "title": "Run tool",
+        "subject": "Find People at Company",
+        "description": "Run \"Find People at Company\" on 24 items.",
+        "consequence": "The tool’s steps can act outside Clay, such as writing to a CRM. Credits are charged for each item.",
+        "link": {
+          "label": "View function",
+          "url": "https://app.clay.com/workspaces/1525520/tables/t_0tq1n3csiAN2adeGFrx"
+        },
+        "actionPhrase": "run Find People at Company",
+        "resource": {
+          "type": "table",
+          "id": "t_0tq1n3csiAN2adeGFrx"
+        }
+      },
+      "creditEstimate": {
+        "credits": 62.400000000000006,
+        "actions": 24,
+        "isVariable": false,
+        "perUnit": {
+          "unit": "run",
+          "noun": "item",
+          "credits": 2.6,
+          "actions": 1
+        },
+        "remainingCredits": 823.1,
+        "approvalReason": null
+      }
+    }
+  }
+}

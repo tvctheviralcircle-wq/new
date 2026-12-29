@@ -1,0 +1,338 @@
+{
+  "workspace": {
+    "id": "1525520",
+    "name": "The’s Workspace"
+  },
+  "id": "aar_0tq4cm6sjinHzj3RizA",
+  "action": "routines.run",
+  "input": {
+    "items": [
+      {
+        "id": "e2_0",
+        "inputs": {
+          "Full Name": "Devanshi Kejriwal",
+          "Company Name": "Skillmatics",
+          "Company Domain": "skillmaticsworld.com",
+          "Social Profile URL": "https://www.linkedin.com/in/devanshi-kejriwal/"
+        }
+      },
+      {
+        "id": "e2_1",
+        "inputs": {
+          "Full Name": "Anand Singh",
+          "Company Name": "Skillmatics",
+          "Company Domain": "skillmaticsworld.com",
+          "Social Profile URL": "https://www.linkedin.com/in/anand-singh-ecom/"
+        }
+      },
+      {
+        "id": "e3_0",
+        "inputs": {
+          "Full Name": "Jessica Bieber",
+          "Company Name": "Junkless Foods",
+          "Company Domain": "junklessfoods.com",
+          "Social Profile URL": "https://www.linkedin.com/in/jessicabieber/"
+        }
+      },
+      {
+        "id": "e3_1",
+        "inputs": {
+          "Full Name": "Julia Rashty",
+          "Company Name": "Junkless Foods",
+          "Company Domain": "junklessfoods.com",
+          "Social Profile URL": "https://www.linkedin.com/in/julialasala/"
+        }
+      },
+      {
+        "id": "e6_0",
+        "inputs": {
+          "Full Name": "Lauren Rosenberg",
+          "Company Name": "THE OUAI",
+          "Company Domain": "theouai.com",
+          "Social Profile URL": "https://www.linkedin.com/in/laurenrosenbergg/"
+        }
+      },
+      {
+        "id": "e6_1",
+        "inputs": {
+          "Full Name": "Keeley Ramseyer",
+          "Company Name": "THE OUAI",
+          "Company Domain": "theouai.com",
+          "Social Profile URL": "https://www.linkedin.com/in/keeleyramseyer/"
+        }
+      },
+      {
+        "id": "e9_0",
+        "inputs": {
+          "Full Name": "Luisa Michels",
+          "Company Name": "AnkerUS",
+          "Company Domain": "anker.com",
+          "Social Profile URL": "https://www.linkedin.com/in/luisa-michels-b00548241/"
+        }
+      },
+      {
+        "id": "e10_0",
+        "inputs": {
+          "Full Name": "Andrew Love",
+          "Company Name": "dudewipes",
+          "Company Domain": "dudewipes.com",
+          "Social Profile URL": "https://www.linkedin.com/in/andrewblove/"
+        }
+      },
+      {
+        "id": "e10_1",
+        "inputs": {
+          "Full Name": "Eli Lyons",
+          "Company Name": "dudewipes",
+          "Company Domain": "dudewipes.com",
+          "Social Profile URL": "https://www.linkedin.com/in/elyonss/"
+        }
+      },
+      {
+        "id": "e12_0",
+        "inputs": {
+          "Full Name": "Tero Isokauppila",
+          "Company Name": "Four Sigmatic",
+          "Company Domain": "foursigmatic.com",
+          "Social Profile URL": "https://www.linkedin.com/in/iamtero/"
+        }
+      },
+      {
+        "id": "e12_1",
+        "inputs": {
+          "Full Name": "Madison Christie-Hamre",
+          "Company Name": "Four Sigmatic",
+          "Company Domain": "foursigmatic.com",
+          "Social Profile URL": "https://www.linkedin.com/in/madison-christie-hamre-ba4140127/"
+        }
+      },
+      {
+        "id": "e15_0",
+        "inputs": {
+          "Full Name": "Brenda Ramsey Randle",
+          "Company Name": "CountryOutfitter",
+          "Company Domain": "countryoutfitter.com",
+          "Social Profile URL": "https://www.linkedin.com/in/brenda-ramsey-randle-30255930"
+        }
+      },
+      {
+        "id": "e17_0",
+        "inputs": {
+          "Full Name": "Zhuoer Mu",
+          "Company Name": "insta360 official",
+          "Company Domain": "insta360.com",
+          "Social Profile URL": "https://www.linkedin.com/in/zhuoer-mu-80b89a78/"
+        }
+      },
+      {
+        "id": "e23_0",
+        "inputs": {
+          "Full Name": "Sora Lee",
+          "Company Name": "JIYU",
+          "Company Domain": "jiyuskin.com",
+          "Social Profile URL": "https://www.linkedin.com/in/soraleesf/"
+        }
+      },
+      {
+        "id": "e23_1",
+        "inputs": {
+          "Full Name": "Nathan Singer",
+          "Company Name": "JIYU",
+          "Company Domain": "jiyuskin.com",
+          "Social Profile URL": "https://www.linkedin.com/in/nate-singer/"
+        }
+      },
+      {
+        "id": "e24_0",
+        "inputs": {
+          "Full Name": "Muneeba Naeem",
+          "Company Name": "Zoyava",
+          "Company Domain": "zoyava.com",
+          "Social Profile URL": "https://www.linkedin.com/in/muneeba-naeem-b50256170/"
+        }
+      },
+      {
+        "id": "e24_1",
+        "inputs": {
+          "Full Name": "Tamara Gittleman",
+          "Company Name": "Zoyava",
+          "Company Domain": "zoyava.com",
+          "Social Profile URL": "https://www.linkedin.com/in/tamaragittleman/"
+        }
+      },
+      {
+        "id": "e29_0",
+        "inputs": {
+          "Full Name": "Adi Malik",
+          "Company Name": "120Life",
+          "Company Domain": "120life.com",
+          "Social Profile URL": "https://www.linkedin.com/in/adimalik"
+        }
+      },
+      {
+        "id": "e29_1",
+        "inputs": {
+          "Full Name": "Michael Hammersley",
+          "Company Name": "120Life",
+          "Company Domain": "120life.com",
+          "Social Profile URL": "https://www.linkedin.com/in/michael-hammersley-5162804b"
+        }
+      },
+      {
+        "id": "e31_0",
+        "inputs": {
+          "Full Name": "Luke Shelley",
+          "Company Name": "Lucky Egg US",
+          "Company Domain": "luckyegg.co",
+          "Social Profile URL": "https://www.linkedin.com/in/luke-t-shelley/"
+        }
+      },
+      {
+        "id": "e31_1",
+        "inputs": {
+          "Full Name": "Mathias Jacobsen",
+          "Company Name": "Lucky Egg US",
+          "Company Domain": "luckyegg.co",
+          "Social Profile URL": "https://www.linkedin.com/in/mathias-jacobsen-76744b173/"
+        }
+      },
+      {
+        "id": "e32_0",
+        "inputs": {
+          "Full Name": "Xiaoying Huang",
+          "Company Name": "KatchMe US",
+          "Company Domain": "katchme.com",
+          "Social Profile URL": "https://www.linkedin.com/in/xiaoying-huang-151473181/"
+        }
+      },
+      {
+        "id": "e33_0",
+        "inputs": {
+          "Full Name": "Kreszentia Petroff",
+          "Company Name": "ShopMissA",
+          "Company Domain": "shopmissa.com",
+          "Social Profile URL": "https://www.linkedin.com/in/krissipetroffsocial/"
+        }
+      },
+      {
+        "id": "e33_1",
+        "inputs": {
+          "Full Name": "Jean Baik",
+          "Company Name": "ShopMissA",
+          "Company Domain": "shopmissa.com",
+          "Social Profile URL": "https://www.linkedin.com/in/jean-baik-376a03134/"
+        }
+      },
+      {
+        "id": "e40_0",
+        "inputs": {
+          "Full Name": "Kristina Arellano",
+          "Company Name": "BY / ROSIE JANE",
+          "Company Domain": "byrosiejane.com",
+          "Social Profile URL": "https://www.linkedin.com/in/kristina-arellano-m-a-0a9641193/"
+        }
+      },
+      {
+        "id": "e40_1",
+        "inputs": {
+          "Full Name": "Rosie Jane",
+          "Company Name": "BY / ROSIE JANE",
+          "Company Domain": "byrosiejane.com",
+          "Social Profile URL": "https://www.linkedin.com/in/rosie-jane-668b036/"
+        }
+      },
+      {
+        "id": "e43_0",
+        "inputs": {
+          "Full Name": "Anastasia Galkina",
+          "Company Name": "vans",
+          "Company Domain": "vans.com",
+          "Social Profile URL": "https://www.linkedin.com/in/anastasia-galkina-909925113/"
+        }
+      },
+      {
+        "id": "e45_0",
+        "inputs": {
+          "Full Name": "Sean J.",
+          "Company Name": "Oudlash",
+          "Company Domain": "oudlash.com",
+          "Social Profile URL": "https://www.linkedin.com/in/seanjosephmt/"
+        }
+      },
+      {
+        "id": "e45_1",
+        "inputs": {
+          "Full Name": "Sami Abdellatif",
+          "Company Name": "Oudlash",
+          "Company Domain": "oudlash.com",
+          "Social Profile URL": "https://www.linkedin.com/in/sami-abdellatif-a5669334b/"
+        }
+      },
+      {
+        "id": "e46_0",
+        "inputs": {
+          "Full Name": "Keaira LaShae",
+          "Company Name": "Just MOVE Supplements",
+          "Company Domain": "justmovesupplements.com",
+          "Social Profile URL": "https://www.linkedin.com/in/keaira-lashae-0854b126a/"
+        }
+      },
+      {
+        "id": "e46_1",
+        "inputs": {
+          "Full Name": "Johnny D. Vaughn III",
+          "Company Name": "Just MOVE Supplements",
+          "Company Domain": "justmovesupplements.com",
+          "Social Profile URL": "https://www.linkedin.com/in/johnnyvaughn3/"
+        }
+      }
+    ],
+    "userId": 1844603,
+    "routineId": "function:t_0tq1n3fP6pRJzHRBjis",
+    "attribution": {
+      "clientOrigin": "user",
+      "productClient": "cli"
+    },
+    "callerEmail": "tvc.theviralcircle@gmail.com",
+    "workspaceId": 1525520,
+    "billInvokingUser": true,
+    "authorizationScope": {
+      "workspaceId": 1525520,
+      "allowedRoleGrants": null
+    }
+  },
+  "display": {
+    "title": "Run tool",
+    "subject": "Work Email",
+    "description": "Run \"Work Email\" on 31 items.",
+    "consequence": "The tool’s steps can act outside Clay, such as writing to a CRM. Credits are charged for each item.",
+    "link": {
+      "label": "View function",
+      "url": "https://app.clay.com/workspaces/1525520/tables/t_0tq1n3fP6pRJzHRBjis"
+    },
+    "actionPhrase": "run Work Email",
+    "resource": {
+      "type": "table",
+      "id": "t_0tq1n3fP6pRJzHRBjis"
+    }
+  },
+  "offeredRule": {
+    "scopeType": "cli_user",
+    "resource": {
+      "id": "function:t_0tq1n3fP6pRJzHRBjis"
+    },
+    "actionLabel": null
+  },
+  "decision": "approved",
+  "decisionReason": null,
+  "result": {
+    "status": 202,
+    "body": {
+      "routine_run_id": "run_0tq4cme7CPmrX7v4fz3",
+      "status": "in_progress"
+    }
+  },
+  "createdAt": "2026-12-16T03:34:54.878Z",
+  "decidedAt": "2026-12-16T03:35:02.626Z",
+  "updatedAt": "2026-12-16T03:35:02.627Z"
+}
