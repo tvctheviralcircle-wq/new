@@ -8,7 +8,8 @@ The pixel **event code already exists** in the build and works correctly
 carry an `eventID`). **Do not change any existing `fbq(...)` call or
 tracking helper.** They are correct — they were just never powered.
 
-Replace `PIXEL_ID_HERE` with the real ID everywhere it appears.
+The pixel ID below (`1008513208475779`) is the live one. No placeholders
+are left to swap.
 
 ---
 
@@ -24,11 +25,11 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', 'PIXEL_ID_HERE');
+fbq('init', '1008513208475779');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=PIXEL_ID_HERE&ev=PageView&noscript=1"/></noscript>
+src="https://www.facebook.com/tr?id=1008513208475779&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
 ```
 
@@ -81,8 +82,10 @@ Project → Settings → Environment Variables (all environments):
 | `META_API_VERSION` | current Graph API version, e.g. `v21.0` — confirm in Events Manager |
 | `META_TEST_EVENT_CODE` | the Test Events code, **while testing only — remove before launch** |
 
-**The token is a server secret.** It must never appear in client code, in
-the repo, or in any `VITE_`/`NEXT_PUBLIC_` prefixed variable.
+**The token is a server secret and is deliberately not written in this
+document.** Generate it in Events Manager and paste it straight into
+Vercel's environment variables. It must never appear in client code, in
+the repo, in chat, or in any `VITE_`/`NEXT_PUBLIC_` prefixed variable.
 
 ## B2. `api/capi.js`
 
