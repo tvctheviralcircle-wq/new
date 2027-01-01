@@ -11,14 +11,14 @@ Insert all merge fields from GHL's picker, never by typing them.
 | 2 | Community Starter Kit | 1 |
 | 3 | Repeat Poster Playbook | 1 |
 | 4 | Assessment | 0 — capture only |
-| 5 | Assessment Completed | **0 — see gap note** |
+| 5 | Assessment Completed | 1 |
 | 6 | Assessment Abandoned | 1 |
 | 7 | Not a Fit | 1 |
 | 8 | Call Booked | 3 |
 | 9 | No Show | 2 |
 | 10 | Call Outcome | 1 |
 
-**11 emails total.**
+**12 emails total.**
 
 ---
 
@@ -95,14 +95,9 @@ voice consistent with the rest.*
 
 ---
 
-# WF5 — Assessment Completed — ⚠️ GAP
+# WF5 — Assessment Completed
 
-**No customer email currently exists.** Someone finishes the assessment,
-qualifies, lands on the booking page — and if they don't book right then,
-they hear nothing from you, ever.
-
-Recommended addition, sent 30 minutes after completion, only if no
-appointment exists:
+*Sends 30 minutes after completion, only if no appointment exists.*
 
 **Subject:** {{contact.first_name}}, your result is saved
 **Preheader:** Community score {{contact.community_score}}/100.
